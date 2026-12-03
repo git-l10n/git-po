@@ -231,13 +231,13 @@ On failure, `msgfmt` prints the line number; fix the PO at that line.
 [git-po-helper](https://github.com/git-l10n/git-po-helper) supports Git l10n with
 **quality checking** (git-l10n PR conventions) and **AI-assisted translation**
 (subcommands for automated workflows). Task 3 (translating) and Task 4
-(reviewing) **require** `git-po-helper` **>= 0.9.1**. Task 1 and Task 2 use
+(reviewing) **require** `git-po-helper` **>= 0.9.3**. Task 1 and Task 2 use
 `make` / gettext tooling instead.
 
 **Version check**: Before Task 3 or Task 4, run:
 
 ```shell
-git-po-helper version --ge 0.9.1
+git-po-helper version --ge 0.9.3
 ```
 
 If the command is missing or the exit status is non-zero, print the error (use
@@ -698,9 +698,20 @@ missing or empty (no batch left to review), or when step 1 finds
      batch).
    - Else go to step 3 (Prepare one batch).
 
-2. **Extract entries**: Run `git-po-helper compare --json` with the desired range
-   and write the output to `po/review-input.json` (use `-o`). See "Comparing PO
-   files for translation and review" under git-po-helper for options.
+2. **Extract entries**: Specify the revisions and PO file as shown below.
+   For a working-tree comparison, use `--since COMMIT` in place of
+   `-r START..END`, or omit the revision option to compare against `HEAD`.
+
+   ```shell
+   git-po-helper compare --json -r START..END \
+       --review-context po/review-context.json -o po/review-input.json po/XX.po
+   ```
+
+   The context file records the compared commits and checks for entries absent
+   from `po/git.pot` and for newly added obsolete entries; the step-8 report
+   shows them. If it reports leftover review artifacts, archive them first.
+   See "Comparing PO files for translation and review" under git-po-helper for
+   options.
 
 3. **Prepare one batch**: Batching keeps each run small so the model can
    complete review within limited context. **Directly execute** the script

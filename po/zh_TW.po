@@ -32,7 +32,7 @@ msgstr ""
 "Project-Id-Version: Git\n"
 "Report-Msgid-Bugs-To: Git Mailing List <git@vger.kernel.org>\n"
 "POT-Creation-Date: 2026-12-02 14:04+0800\n"
-"PO-Revision-Date: 2026-12-04 07:01+0000\n"
+"PO-Revision-Date: 2026-12-04 07:16+0000\n"
 "Last-Translator: Yi-Jyun Pan <pan93412@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://weblate.slat.org/"
 "projects/git-po/git-cli/zh_Hant/>\n"
@@ -7133,7 +7133,7 @@ msgid ""
 "       Use --value=<pattern>, --append or --all to change %s."
 msgstr ""
 "無法用一個值覆蓋多個值\n"
-"       使用 --value=<pattern>、--append 或 --all 來變更 %s。"
+"       請使用 --value=<pattern>, --append 或 --all 變更 %s。"
 
 #: builtin/config.c:1202
 msgid "unset all multi-valued config options"
@@ -8654,8 +8654,8 @@ msgstr "將標記傾印到 <file>"
 #: builtin/fast-import.c:4199
 msgid "are --(import|export)-marks= paths relative to '.git/info/fast-import'?"
 msgstr ""
-"是否以「.git/info/fast-import」為基準解析 --import-marks 與 --export-marks 指"
-"定的相對路徑？"
+"是否以「.git/info/fast-import」為基準解析 --(import|export)-marks= 指定的相對"
+"路徑？"
 
 #: builtin/fast-import.c:4200
 msgid "Submodule rewrite"

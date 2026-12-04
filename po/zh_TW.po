@@ -32,8 +32,8 @@ msgstr ""
 "Project-Id-Version: Git\n"
 "Report-Msgid-Bugs-To: Git Mailing List <git@vger.kernel.org>\n"
 "POT-Creation-Date: 2026-12-02 14:04+0800\n"
-"PO-Revision-Date: 2026-06-28 14:21+0800\n"
-"Last-Translator: Lumynous <lumynou5.tw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 03:26+0000\n"
+"Last-Translator: Yi-Jyun Pan <pan93412@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://weblate.slat.org/"
 "projects/git-po/git-cli/zh_Hant/>\n"
 "Language: zh_TW\n"
@@ -41,7 +41,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Weblate 2026.12\n"
 "X-ZhConverter: 繁化姬 dict-f4bc617e-r910 @ 2019/11/16 20:23:12 | https://"
 "zhconvert.org\n"
 
@@ -823,16 +823,13 @@ msgid "Revision does not refer to a commit"
 msgstr "修訂版指向的不是提交"
 
 #: advice.c:99
-#, fuzzy, c-format
-#| msgid ""
-#| "\n"
-#| "Disable this message with \"git config set advice.%s false\""
+#, c-format
 msgid ""
 "\n"
 "Disable this message with \"git config set --global advice.%s false\""
 msgstr ""
 "\n"
-"請使用「git config set advice.%s false」停用此訊息"
+"請使用「git config set --global advice.%s false」停用此訊息"
 
 #: advice.c:115
 #, c-format
@@ -1741,8 +1738,7 @@ msgid "path is not valid UTF-8: %s"
 msgstr "路徑不是有效的 UTF-8：%s"
 
 #: archive-zip.c:320
-#, fuzzy, c-format
-#| msgid "path too long (%d chars, SHA1: %s): %s"
+#, c-format
 msgid "path too long (%d char, SHA1: %s): %s"
 msgid_plural "path too long (%d chars, SHA1: %s): %s"
 msgstr[0] "路徑太長（%d 個字元，SHA1：%s）：%s"
@@ -2104,16 +2100,14 @@ msgid "could not read file '%s'"
 msgstr "無法讀取「%s」檔案"
 
 #: bisect.c:1024
-#, fuzzy, c-format
-#| msgid "could not read log file '%s'"
+#, c-format
 msgid "could not read bad term from file '%s'"
-msgstr "無法讀取日誌檔案「%s」"
+msgstr "無法從檔案「%s」讀取代表變更後狀態的標記名稱"
 
 #: bisect.c:1028
-#, fuzzy, c-format
-#| msgid "could not read log file '%s'"
+#, c-format
 msgid "could not read good term from file '%s'"
-msgstr "無法讀取日誌檔案「%s」"
+msgstr "無法從檔案「%s」讀取代表變更前狀態的標記名稱"
 
 #: bisect.c:1066
 msgid "reading bisect refs failed"
@@ -2396,16 +2390,12 @@ msgid "empty patch. aborted"
 msgstr "修補檔空白。中止"
 
 #: builtin/add.c:225
-#, fuzzy
-#| msgid "could not initialize health thread"
 msgid "could not initialize apply state"
-msgstr "無法初始化健康檢查執行緒"
+msgstr "無法初始化套用狀態"
 
 #: builtin/add.c:228
-#, fuzzy
-#| msgid "could not apply '%s'"
 msgid "could not check apply state"
-msgstr "無法套用「%s」"
+msgstr "無法檢查套用狀態"
 
 #: builtin/add.c:230
 #, c-format
@@ -2459,10 +2449,8 @@ msgid "renormalize EOL of tracked files (implies -u)"
 msgstr "對已追蹤檔案（隱含 -u）重新標準化 EOL"
 
 #: builtin/add.c:275
-#, fuzzy
-#| msgid "add changes from all tracked and untracked files"
 msgid "add conflict-resolved tracked files"
-msgstr "加入所有已追蹤和未追蹤檔案的變更"
+msgstr "加入解決完衝突的追蹤檔案"
 
 #: builtin/add.c:276
 msgid "record only the fact that the path will be added later"
@@ -2545,24 +2533,23 @@ msgid "adding files failed"
 msgstr "加入檔案失敗"
 
 #: builtin/add.c:393
-#, fuzzy, c-format
-#| msgid "updating files failed"
+#, c-format
 msgid "updating file '%s' failed"
-msgstr "更新檔案失敗"
+msgstr "更新檔案「%s」失敗"
 
 #: builtin/add.c:437
-#, fuzzy, c-format
-#| msgid "The following paths have local changes:\n"
+#, c-format
 msgid ""
 "the following paths still have conflict markers:\n"
 "%s"
-msgstr "如下路徑有本機變更：\n"
+msgstr ""
+"以下路徑仍有衝突標記：\n"
+"%s"
 
 #: builtin/add.c:446
-#, fuzzy, c-format
-#| msgid "cannot stat '%s'"
+#, c-format
 msgid "cannot lstat: '%s'"
-msgstr "不能對 '%s' 呼叫 stat"
+msgstr "無法對「%s」呼叫 lstat"
 
 #: builtin/add.c:485 builtin/add.c:487 builtin/checkout.c:1972
 #: builtin/checkout.c:1974 builtin/commit.c:361 builtin/commit.c:363
@@ -3153,23 +3140,17 @@ msgstr "在回填時包含邊界提交的資料物件"
 #: builtin/shortlog.c:458 bundle.c:524
 #, c-format
 msgid "unrecognized argument: %s"
-msgstr "不認識的引數：%s"
+msgstr "無法辨識引數：%s"
 
 #: builtin/bisect.c:31
-#, fuzzy
-#| msgid ""
-#| "git bisect start [--term-(bad|new)=<term-new> --term-(good|old)=<term-"
-#| "old>]\n"
-#| "                 [--no-checkout] [--first-parent] [<bad> [<good>...]] "
-#| "[--] [<pathspec>...]"
 msgid ""
 "git bisect start [--term-(bad|new)=<term-new> --term-(good|old)=<term-old>]\n"
 "                 [--no-checkout] [--first-parent] [--reset-when-"
 "found[=<where>]] [<bad> [<good>...]] [--] [<pathspec>...]"
 msgstr ""
 "git bisect start [--term-(bad|new)=<term-new> --term-(good|old)=<term-old>]\n"
-"                 [--no-checkout] [--first-parent] [<bad> [<good>...]] [--] "
-"[<pathspec>...]"
+"                 [--no-checkout] [--first-parent] [--reset-when-"
+"found[=<where>]] [<bad> [<good>...]] [--] [<pathspec>...]"
 
 #: builtin/bisect.c:34
 msgid "git bisect (bad|new|<term-new>) [<rev>]"
@@ -3192,10 +3173,8 @@ msgid "git bisect replay <logfile>"
 msgstr "git bisect replay <logfile>"
 
 #: builtin/bisect.c:52
-#, fuzzy
-#| msgid "git bisect run <cmd> [<arg>...]"
 msgid "git bisect run [--reset-when-found[=<where>]] <cmd> [<arg>...]"
-msgstr "git bisect run <cmd> [<arg>...]"
+msgstr "git bisect run [--reset-when-found[=<where>]] <cmd> [<arg>...]"
 
 #: builtin/bisect.c:149
 #, c-format
@@ -3248,10 +3227,9 @@ msgid ""
 msgstr "無法簽出原本的 HEAD「%s」。請嘗試「git bisect reset <commit>」。"
 
 #: builtin/bisect.c:290
-#, fuzzy, c-format
-#| msgid "invalid value for '%s': '%s'"
+#, c-format
 msgid "invalid value for '--reset-when-found': '%s'"
-msgstr "「%s」的值無效：「%s」"
+msgstr "「--reset-when-found」的值無效：「%s」"
 
 #: builtin/bisect.c:386
 #, c-format
@@ -3353,10 +3331,9 @@ msgid "could not open '%s' for appending"
 msgstr "無法開啟「%s」進行附加"
 
 #: builtin/bisect.c:755
-#, fuzzy, c-format
-#| msgid "could not find commit %s"
+#, c-format
 msgid "could not find commit for '%s'"
-msgstr "無法找到提交 %s"
+msgstr "找不到「%s」對應的提交"
 
 #: builtin/bisect.c:855 builtin/bisect.c:868
 msgid "'' is not a valid term"
@@ -3559,16 +3536,14 @@ msgstr ""
 "diff-algorithm 選項有 \"myers\"、\"minimal\"、\"patience\" 和 \"histogram\""
 
 #: builtin/blame.c:978
-#, fuzzy, c-format
-#| msgid "ignoring overly large gitattributes blob '%s'"
+#, c-format
 msgid "ignoring overly large ignore-revs blob '%s'"
-msgstr "忽略過大的 gitattributes 資料物件「%s」"
+msgstr "忽略過大的 ignore-revs 資料物件「%s」"
 
 #: builtin/blame.c:1011
-#, fuzzy, c-format
-#| msgid "ignoring overly large gitattributes file '%s'"
+#, c-format
 msgid "ignoring overly large ignore-revs file '%s'"
-msgstr "忽略過大的 gitattributes 檔案「%s」"
+msgstr "忽略過大的 ignore-revs 檔案「%s」"
 
 #: builtin/blame.c:1063
 #, c-format
@@ -3729,12 +3704,12 @@ msgid "Blaming lines"
 msgstr "溯源文字列"
 
 #: builtin/branch.c:34
-#, fuzzy
-#| msgid "git branch [<options>] [-r | -a] [--merged] [--no-merged]"
 msgid ""
 "git branch [<options>] [-r | -a] [--merged] [--no-merged] [(--forked "
 "<branch>)...]"
-msgstr "git branch [<options>] [-r | -a] [--merged] [--no-merged]"
+msgstr ""
+"git branch [<options>] [-r | -a] [--merged] [--no-merged] [(--forked "
+"<branch>)...]"
 
 #: builtin/branch.c:35
 msgid ""
@@ -3769,11 +3744,10 @@ msgid "git branch [<options>] [-r | -a] [--format]"
 msgstr "git branch [<options>] [-r | -a] [--format]"
 
 #: builtin/branch.c:42
-#, fuzzy
-#| msgid "git branch [<options>] [-l] [<pattern>...]"
 msgid ""
 "git branch [<options>] (--delete-merged <pattern>)... [<branch-pattern>...]"
-msgstr "git branch [<options>] [-l] [<pattern>...]"
+msgstr ""
+"git branch [<options>] (--delete-merged <pattern>)... [<branch-pattern>...]"
 
 #  譯者：保持原換行格式，在輸出時 %s 的替代內容會讓字串變長
 #: builtin/branch.c:186
@@ -3819,10 +3793,9 @@ msgid "cannot use -a with -d"
 msgstr "不能將 -a 和 -d 同時使用"
 
 #: builtin/branch.c:289
-#, fuzzy, c-format
-#| msgid "cannot delete branch '%s' used by worktree at '%s'"
+#, c-format
 msgid "cannot delete branch '%s' used by worktree at '%s' for bisect"
-msgstr "無法刪除被位於「%2$s」的工作區使用的分支「%1$s」"
+msgstr "無法刪除分支「%s」，位於「%s」的工作區正在用它執行 bisect"
 
 #: builtin/branch.c:296
 #, c-format
@@ -3849,16 +3822,14 @@ msgid "branch '%s' not found"
 msgstr "找不到分支「%s」"
 
 #: builtin/branch.c:363
-#, fuzzy, c-format
-#| msgid "Deleted remote-tracking branch %s (was %s).\n"
+#, c-format
 msgid "Would delete remote-tracking branch %s (was %s).\n"
-msgstr "已刪除遠端追蹤分支 %s（曾為 %s）。\n"
+msgstr "將刪除遠端追蹤分支 %s（曾為 %s）。\n"
 
 #: builtin/branch.c:364
-#, fuzzy, c-format
-#| msgid "Deleted branch %s (was %s).\n"
+#, c-format
 msgid "Would delete branch %s (was %s).\n"
-msgstr "已刪除分支 %s（曾為 %s）。\n"
+msgstr "將刪除分支 %s（曾為 %s）。\n"
 
 #: builtin/branch.c:370
 #, c-format
@@ -3945,15 +3916,14 @@ msgid "branch is copied, but update of config-file failed"
 msgstr "分支已複製，但組態檔案更新失敗"
 
 #: builtin/branch.c:717 builtin/branch.c:843
-#, fuzzy, c-format
-#| msgid "'%s' is not a valid branch name"
+#, c-format
 msgid "'%s' is not a valid branch or pattern"
-msgstr "「%s」不是有效的分支名稱"
+msgstr "「%s」不是有效的分支名稱或模式"
 
 #: builtin/branch.c:879
 #, c-format
 msgid "Skipping '%s' (branch.%s.deleteMerged is false)\n"
-msgstr ""
+msgstr "略過「%s」（branch.%s.deleteMerged 為 false）\n"
 
 #: builtin/branch.c:925
 #, c-format
@@ -3968,13 +3938,12 @@ msgstr ""
 
 #: builtin/branch.c:961
 msgid "--set-upstream-to takes a single <remote>/<branch> argument"
-msgstr ""
+msgstr "--set-upstream-to 只接受一個 <remote>/<branch> 引數"
 
 #: builtin/branch.c:963
-#, fuzzy, c-format
-#| msgid "  (use \"git branch --unset-upstream\" to fixup)\n"
+#, c-format
 msgid "Did you mean to use: git branch --set-upstream-to=%s/%s?"
-msgstr "  （使用 \"git branch --unset-upstream\" 來修復）\n"
+msgstr "您是想用：git branch --set-upstream-to=%s/%s 嗎？"
 
 #: builtin/branch.c:993
 msgid "Generic options"
@@ -4088,11 +4057,11 @@ msgstr "pattern"
 
 #: builtin/branch.c:1033
 msgid "delete merged branches whose upstream matches <pattern> (repeatable)"
-msgstr ""
+msgstr "刪除上游分支符合 <pattern> 的已合併分支（可重複指定）"
 
 #: builtin/branch.c:1036
 msgid "with --delete-merged, only print which branches would be deleted"
-msgstr ""
+msgstr "搭配 --delete-merged 使用時，只列出將刪除的分支"
 
 #: builtin/branch.c:1037
 msgid "force creation, move/rename, deletion"
@@ -4117,7 +4086,7 @@ msgstr "branch"
 
 #: builtin/branch.c:1041
 msgid "print only branches whose upstream matches <branch> (repeatable)"
-msgstr ""
+msgstr "只列出上游分支符合 <branch> 的分支（可重複指定）"
 
 #: builtin/branch.c:1043
 msgid "list branches in columns"
@@ -4156,7 +4125,7 @@ msgstr "HEAD 指標不在 /refs/heads 中！"
 
 #: builtin/branch.c:1100
 msgid "--dry-run requires --delete-merged"
-msgstr ""
+msgstr "--dry-run 需要搭配 --delete-merged"
 
 #: builtin/branch.c:1104
 msgid ""
@@ -4431,27 +4400,22 @@ msgid "cannot read object %s '%s'"
 msgstr "無法讀取物件 %s「%s」"
 
 #: builtin/cat-file.c:695
-#, fuzzy
-#| msgid "must supply remote when using --negotiate-only"
 msgid "must supply valid remote when using remote-object-info"
-msgstr "使用 --negotiate-only 時必須提供遠端"
+msgstr "使用 remote-object-info 時必須指定有效的遠端"
 
 #: builtin/cat-file.c:708
 #, c-format
 msgid "remote-object-info does not support short oids, %d characters required"
-msgstr ""
+msgstr "remote-object-info 需要完整的物件 ID（%d 個字元）"
 
 #: builtin/cat-file.c:712
-#, fuzzy, c-format
-#| msgid "not a valid object name: '%s'"
+#, c-format
 msgid "not a valid object name '%s'"
-msgstr "物件名稱無效：「%s」"
+msgstr "物件名稱「%s」無效"
 
 #: builtin/cat-file.c:718
-#, fuzzy
-#| msgid "object filtering requires --objects"
 msgid "remote-object-info requires objects"
-msgstr "物件過濾需要 --objects"
+msgstr "remote-object-info 需要指定物件"
 
 #: builtin/cat-file.c:812
 #, c-format
@@ -4460,23 +4424,22 @@ msgstr "mailmap：無效的布林值「%s」"
 
 #: builtin/cat-file.c:829
 msgid "remote-object-info command too long"
-msgstr ""
+msgstr "remote-object-info 命令過長"
 
 #: builtin/cat-file.c:834
 #, c-format
 msgid "remote-object-info: failed to parse command line: %s"
-msgstr ""
+msgstr "remote-object-info：無法解析命令列：%s"
 
 #: builtin/cat-file.c:837
 #, c-format
 msgid "remote-object-info supports at most %d objects"
-msgstr ""
+msgstr "remote-object-info 最多支援 %d 個物件"
 
 #: builtin/cat-file.c:846
-#, fuzzy, c-format
-#| msgid "Failed to convert object from %s to %s"
+#, c-format
 msgid "failed to get object info from the remote: %s"
-msgstr "無法將物件從 %s 轉換為 %s"
+msgstr "無法從遠端取得物件資訊：%s"
 
 #: builtin/cat-file.c:895
 msgid "flush is only for --buffer mode"
@@ -4971,8 +4934,7 @@ msgstr "已切換至分支「%s」\n"
 
 #  譯者：請維持前導空格
 #: builtin/checkout.c:1136
-#, fuzzy, c-format
-#| msgid " ... and %d more.\n"
+#, c-format
 msgid " ... and %d more.\n"
 msgid_plural " ... and %d more.\n"
 msgstr[0] " …… 及其他 %d 個。\n"
@@ -5036,26 +4998,16 @@ msgstr "如下路徑有本機變更：\n"
 #: builtin/checkout.c:1421 builtin/worktree.c:771
 #, c-format
 msgid "Branch name '%s' appears in multiple remotes:"
-msgstr ""
+msgstr "多個遠端都有名為「%s」的分支："
 
 #  譯者：為保證在輸出中對齊，注意調整句中空格！
 #: builtin/checkout.c:1423 builtin/worktree.c:773
-#, fuzzy, c-format
-#| msgid "  %s\n"
+#, c-format
 msgid "  %s"
-msgstr "  %s\n"
+msgstr "  %s"
 
 #: builtin/checkout.c:1425
-#, fuzzy, c-format
-#| msgid ""
-#| "If you meant to check out a remote tracking branch on, e.g. 'origin',\n"
-#| "you can do so by fully qualifying the name with the --track option:\n"
-#| "\n"
-#| "    git %s --track origin/<name>\n"
-#| "\n"
-#| "If you'd like to always have checkouts of an ambiguous <name> prefer\n"
-#| "one remote, e.g. the 'origin' remote, consider setting\n"
-#| "checkout.defaultRemote=origin in your config."
+#, c-format
 msgid ""
 "If you meant to check out a remote tracking branch on <remote>,\n"
 "you can do so by fully qualifying the name with the --track option:\n"
@@ -5066,14 +5018,13 @@ msgid ""
 "one remote, e.g. the 'origin' remote, consider setting\n"
 "checkout.defaultRemote=origin in your config."
 msgstr ""
-"如果您想要簽出遠端追蹤分支，例如「origin」，\n"
-"您可以使用 --track 選項寫出全名：\n"
+"如果您想簽出 <remote> 上的遠端追蹤分支，\n"
+"可使用 --track 選項指定完整名稱：\n"
 "\n"
-"    git %s --track origin/<name>\n"
+"    git %s --track <remote>/%s\n"
 "\n"
-"如果您平時比較想要使用模糊的簡短分支名稱 <name>，\n"
-"而不太想寫如「origin」的遠端版本庫名稱，\n"
-"可以在組態中設定 checkout.defaultRemote=origin。"
+"如果您希望在名稱有歧義時一律優先使用某個遠端\n"
+"（例如「origin」），可設定 checkout.defaultRemote=origin。"
 
 #: builtin/checkout.c:1448
 #, c-format
@@ -5094,11 +5045,10 @@ msgid "only one reference expected"
 msgstr "預期只有一個引用"
 
 #: builtin/checkout.c:1544
-#, fuzzy, c-format
-#| msgid "only one reference expected, %d given."
+#, c-format
 msgid "only one reference expected, %d given."
 msgid_plural "only one reference expected, %d given."
-msgstr[0] "預期只有一個引用，卻提供了 %d 個。"
+msgstr[0] "預期只有一個引用，卻指定了 %d 個。"
 
 #: builtin/checkout.c:1593 builtin/worktree.c:490 builtin/worktree.c:972
 #, c-format
@@ -5781,17 +5731,13 @@ msgstr "git 目錄和工作區分離"
 
 #: builtin/clone.c:1035 builtin/init-db.c:113 builtin/submodule--helper.c:2072
 #: builtin/submodule--helper.c:3043 builtin/submodule--helper.c:3703
-#, fuzzy
-#| msgid "specify the reference format to use"
 msgid "specify the reference storage format to use"
-msgstr "指定要使用的引用格式"
+msgstr "指定要使用的引用儲存格式"
 
 #: builtin/clone.c:1037 builtin/init-db.c:116 builtin/submodule--helper.c:2075
 #: builtin/submodule--helper.c:3046 builtin/submodule--helper.c:3706
-#, fuzzy
-#| msgid "specify the reference format to use"
 msgid "specify the object storage format to use"
-msgstr "指定要使用的引用格式"
+msgstr "指定要使用的物件儲存格式"
 
 #: builtin/clone.c:1039
 msgid "key=value"
@@ -5853,10 +5799,9 @@ msgstr "未知的引用儲存格式「%s」"
 #: builtin/clone.c:1093 builtin/submodule--helper.c:2110
 #: builtin/submodule--helper.c:3098 builtin/submodule--helper.c:3741
 #: setup.c:2847
-#, fuzzy, c-format
-#| msgid "unknown ref storage format '%s'"
+#, c-format
 msgid "unknown object storage format '%s'"
-msgstr "未知的引用儲存格式「%s」"
+msgstr "未知的物件儲存格式「%s」"
 
 #: builtin/clone.c:1122
 #, c-format
@@ -5940,15 +5885,13 @@ msgid "source repository is shallow, ignoring --local"
 msgstr "來源版本庫是淺拓製，忽略 --local"
 
 #: builtin/clone.c:1409
-#, fuzzy
-#| msgid "cannot perform MIDX compaction with v1 format"
 msgid "cannot perform local clone with non-default object storage format"
-msgstr "無法在 v1 格式下執行 MIDX 緻密化"
+msgstr "使用非預設的物件儲存格式時，無法執行本機拓製"
 
 #: builtin/clone.c:1411
 msgid ""
 "falling back to non-local clone because of non-default object storage format"
-msgstr ""
+msgstr "由於物件儲存格式不是預設格式，改用非本機拓製"
 
 #: builtin/clone.c:1416
 msgid "--local is ignored"
@@ -6079,7 +6022,7 @@ msgstr "無法開啟提交圖鏈「%s」"
 #: builtin/commit-graph.c:154
 #, c-format
 msgid "unrecognized --split argument, %s"
-msgstr "不認識的 --split 參數，%s"
+msgstr "無法辨識 --split 的引數「%s」"
 
 #: builtin/commit-graph.c:169
 #, c-format
@@ -6982,7 +6925,7 @@ msgstr "除了顯示組態值，額外顯示其鍵名"
 #: builtin/config.c:182
 #, c-format
 msgid "unrecognized --type argument, %s"
-msgstr "不認識的 --type 參數，%s"
+msgstr "無法辨識 --type 的引數「%s」"
 
 #: builtin/config.c:194
 msgid "only one type at a time"
@@ -7636,10 +7579,9 @@ msgid "invalid object '%s' given."
 msgstr "提供了無效物件 '%s'。"
 
 #: builtin/diff.c:586
-#, fuzzy, c-format
-#| msgid "unable to load root tree for commit %s"
+#, c-format
 msgid "unable to read tree object for commit '%s'"
-msgstr "無法為提交 %s 載入根樹"
+msgstr "無法讀取提交「%s」的樹狀物件"
 
 #: builtin/diff.c:601
 #, c-format
@@ -7766,10 +7708,8 @@ msgid "no <cmd> given for --extcmd=<cmd>"
 msgstr "沒有為 --extcmd=<命令> 參數提供 <命令>"
 
 #: builtin/fast-export.c:36
-#, fuzzy
-#| msgid "git shortlog [<options>] [<revision-range>] [[--] <path>...]"
 msgid "git fast-export [<options>] [<revision-range>] [[--] <path>...]"
-msgstr "git shortlog [<選項>] [<版本範圍>] [[--] <路徑>...]"
+msgstr "git fast-export [<選項>] [<修訂版範圍>] [[--] <路徑>...]"
 
 #: builtin/fast-export.c:69
 #, c-format
@@ -8597,10 +8537,8 @@ msgid "expected format name:filename for submodule rewrite option"
 msgstr "子模組 rewrite 選項預期格式 name:filename"
 
 #: builtin/fast-import.c:3823
-#, fuzzy
-#| msgid "%s: argument must be a non-negative integer"
 msgid "--max-pack-size: argument must be a non-negative integer"
-msgstr "%s：引數必須是非負整數"
+msgstr "--max-pack-size：引數必須是非負整數"
 
 #: builtin/fast-import.c:3825
 #, c-format
@@ -8612,10 +8550,8 @@ msgid "minimum max-pack-size is 1 MiB"
 msgstr "max-pack-size 的最小值是 1 MiB"
 
 #: builtin/fast-import.c:3839
-#, fuzzy
-#| msgid "%s: argument must be a non-negative integer"
 msgid "--big-file-threshold: argument must be a non-negative integer"
-msgstr "%s：引數必須是非負整數"
+msgstr "--big-file-threshold：引數必須是非負整數"
 
 #: builtin/fast-import.c:3846
 #, c-format
@@ -8628,10 +8564,9 @@ msgid "unknown --signed-tags mode '%s'"
 msgstr "未知的 --signed-tags 模式「%s」"
 
 #: builtin/fast-import.c:3865
-#, fuzzy, c-format
-#| msgid "feature '%s' forbidden in input without --allow-unsafe-features"
+#, c-format
 msgid "option '%s' forbidden in input without --allow-unsafe-features"
-msgstr "沒有 --allow-unsafe-features 時，禁止在輸入中使用 '%s' 功能"
+msgstr "未指定 --allow-unsafe-features 時，禁止在輸入中使用「%s」選項"
 
 #: builtin/fast-import.c:3903
 #, c-format
@@ -8659,148 +8594,118 @@ msgid "this version of fast-import does not support option: %s"
 msgstr "此版本的 fast-import 不支援選項：%s"
 
 #: builtin/fast-import.c:4002
-#, fuzzy
-#| msgid "git fast-export [<rev-list-opts>]"
 msgid "git fast-import [<options>]"
-msgstr "git fast-export [<rev-list-opts>]"
+msgstr "git fast-import [<options>]"
 
 #: builtin/fast-import.c:4161
-#, fuzzy
-#| msgid "Commits"
 msgid "Common"
-msgstr "提交"
+msgstr "常用"
 
 #: builtin/fast-import.c:4163
 msgid "format of the commit/tag dates"
-msgstr ""
+msgstr "提交與標籤的日期格式"
 
 #: builtin/fast-import.c:4166
 msgid "display some basic statistics (objects, packfiles and memory)"
-msgstr ""
+msgstr "顯示基本統計資料（物件、封裝檔案和記憶體）"
 
 #: builtin/fast-import.c:4169
 msgid "disable the output shown by --stats"
-msgstr ""
+msgstr "停用 --stats 的輸出"
 
 #: builtin/fast-import.c:4173
 msgid "force updating modified existing branches"
-msgstr ""
+msgstr "強制更新有變更的既有分支"
 
 #: builtin/fast-import.c:4175
 msgid "require a terminating 'done' command"
-msgstr ""
+msgstr "要求匯入串流以「done」命令結束"
 
 #: builtin/fast-import.c:4177 builtin/pack-objects.c:5195
 msgid "maximum size of each output pack file"
 msgstr "每個輸出包的最大尺寸"
 
 #: builtin/fast-import.c:4180
-#, fuzzy
-#| msgid "maximum size of each output pack file"
 msgid "maximum size of a blob that will be deltified"
-msgstr "每個輸出包的最大尺寸"
+msgstr "要進行增量壓縮的資料物件大小上限"
 
 #: builtin/fast-import.c:4183
-#, fuzzy
-#| msgid "limits the maximum delta depth"
 msgid "maximum delta depth"
-msgstr "限制最大增量深度"
+msgstr "最大增量深度"
 
 #: builtin/fast-import.c:4186
-#, fuzzy
-#| msgid "maximum number of results per file"
 msgid "maximum number of branches to maintain active"
-msgstr "每個檔案的最多結果數"
+msgstr "可同時保持活躍的分支數量上限"
 
 #: builtin/fast-import.c:4188
 msgid "Marks"
-msgstr ""
+msgstr "標記"
 
 #: builtin/fast-import.c:4190
-#, fuzzy
-#| msgid "import marks from this file"
 msgid "import marks from <file>"
-msgstr "從這個檔案匯入標記"
+msgstr "從 <file> 匯入標記"
 
 #: builtin/fast-import.c:4193
-#, fuzzy
-#| msgid "import marks from this file if it exists"
 msgid "import marks from <file> if it exists"
-msgstr "如果這個檔案存在，則從檔案匯入標記"
+msgstr "如果 <file> 存在，從中匯入標記"
 
 #: builtin/fast-import.c:4196
-#, fuzzy
-#| msgid "dump marks to this file"
 msgid "dump marks to <file>"
-msgstr "把標記傾印到這個檔案"
+msgstr "將標記傾印到 <file>"
 
 #: builtin/fast-import.c:4199
 msgid "are --(import|export)-marks= paths relative to '.git/info/fast-import'?"
 msgstr ""
+"是否以「.git/info/fast-import」為基準，解析 --import-marks 與 --export-marks "
+"指定的相對路徑？"
 
 #: builtin/fast-import.c:4200
-#, fuzzy
-#| msgid "submodule"
 msgid "Submodule rewrite"
-msgstr "子模組"
+msgstr "子模組改寫"
 
 #: builtin/fast-import.c:4201 builtin/fast-import.c:4204
-#, fuzzy
-#| msgid "named-pipe name"
 msgid "name:filename"
-msgstr "有命名管道的名稱"
+msgstr "name:filename"
 
 #: builtin/fast-import.c:4202
-#, fuzzy
-#| msgid "use object IDs instead of filenames"
 msgid "rewrite object IDs for submodule <name> from <filename>"
-msgstr "使用物件 ID 取代檔名"
+msgstr "使用 <filename> 中的原始標記來改寫子模組 <name> 的物件 ID"
 
 #: builtin/fast-import.c:4205
-#, fuzzy
-#| msgid "use object IDs instead of filenames"
 msgid "rewrite object IDs for submodule <name> to <filename>"
-msgstr "使用物件 ID 取代檔名"
+msgstr "將子模組 <name> 的物件 ID 改為 <filename> 中標記所對應的值"
 
 #: builtin/fast-import.c:4207
 msgid "Signing"
-msgstr ""
+msgstr "簽章"
 
 #: builtin/fast-import.c:4209
-#, fuzzy
-#| msgid "select handling of signed commits"
 msgid "how to handle signed commits"
-msgstr "選擇如何處理簽名提交"
+msgstr "已簽署提交的處理方式"
 
 #: builtin/fast-import.c:4212
-#, fuzzy
-#| msgid "how to handle empty patches"
 msgid "how to handle signed tags"
-msgstr "空白修補檔的處理方式"
+msgstr "已簽署標籤的處理方式"
 
 #: builtin/fast-import.c:4214
 msgid "Advanced"
-msgstr ""
+msgstr "進階"
 
 #: builtin/fast-import.c:4216
-#, fuzzy
-#| msgid "only one import-marks command allowed per stream"
 msgid "allow unsafe mark commands from the stream"
-msgstr "每個流僅限一個 import-marks 命令"
+msgstr "允許使用串流中的不安全標記命令"
 
 #: builtin/fast-import.c:4219
-#, fuzzy
-#| msgid "dump marks to this file"
 msgid "dump edge commits to <file>"
-msgstr "把標記傾印到這個檔案"
+msgstr "將邊界提交傾印到 <file>"
 
 #: builtin/fast-import.c:4222
 msgid "fd"
-msgstr ""
+msgstr "fd"
 
 #: builtin/fast-import.c:4223
 msgid "write some responses to <fd> instead of stdout"
-msgstr ""
+msgstr "將部分回應寫入 <fd>，而非標準輸出"
 
 #: builtin/fast-import.c:4304
 #, c-format
@@ -8837,16 +8742,13 @@ msgid "fetch.parallel cannot be negative"
 msgstr "fetch.parallel 不能為負數"
 
 #: builtin/fetch.c:193
-#, fuzzy
-#| msgid "missing value for '%s'"
 msgid "missing value for 'fetch.followRemoteHEAD'"
-msgstr "%s 的取值缺少"
+msgstr "缺少「fetch.followRemoteHEAD」的值"
 
 #: builtin/fetch.c:202
-#, fuzzy, c-format
-#| msgid "unrecognized followRemoteHEAD value '%s' ignored"
+#, c-format
 msgid "unrecognized fetch.followRemoteHEAD value '%s' ignored"
-msgstr "已經忽略不認識的「%s」數值"
+msgstr "無法辨識 fetch.followRemoteHEAD 的設定值「%s」，已忽略"
 
 #: builtin/fetch.c:603
 msgid "couldn't find remote ref HEAD"
@@ -8984,13 +8886,7 @@ msgid "ignoring %s because the protocol does not support it"
 msgstr "忽略了 %s，因為通訊協定不支援之"
 
 #: builtin/fetch.c:1745
-#, fuzzy, c-format
-#| msgid ""
-#| "Run 'git remote set-head %s %s' to follow the change, or set\n"
-#| "'remote.%s.followRemoteHEAD' configuration option to a different value\n"
-#| "if you do not want to see this message. Specifically running\n"
-#| "'git config set remote.%s.followRemoteHEAD warn-if-not-branch-%s'\n"
-#| "will disable the warning until the remote changes HEAD to something else."
+#, c-format
 msgid ""
 "Run 'git remote set-head %s %s' to follow the change, or modify\n"
 "either of the 'remote.%s.followRemoteHEAD' or 'fetch.followRemoteHEAD'\n"
@@ -9002,28 +8898,17 @@ msgid ""
 "\n"
 "will suppress the warning until the remote changes HEAD to something else."
 msgstr ""
-"執行「git remote set-head %s %s」來追蹤此差異，或者\n"
-"如果您不想看到這則訊息，請將「remote.%s.followRemoteHEAD」組態選項\n"
-"設定成別的值。更具體些來說，執行\n"
-"「git config set remote.%s.followRemoteHEAD warn-if-not-branch-%s」\n"
-"會停用這個警告，直到遠端將 HEAD 改為指向其他東西。"
+"執行「git remote set-head %s %s」以跟隨這項變更，或調整\n"
+"「remote.%s.followRemoteHEAD」或「fetch.followRemoteHEAD」設定變數，\n"
+"改用其他方式處理。\n"
+"\n"
+"使用以下設定\n"
+"\n"
+"    git config set remote.%s.followRemoteHEAD warn-if-not-%s\n"
+"\n"
+"會停用警告，直到遠端再次變更 HEAD 的指向。"
 
 #: builtin/fetch.c:1871
-#, fuzzy
-#| msgid ""
-#| "You're on a case-insensitive filesystem, and the remote you are\n"
-#| "trying to fetch from has references that only differ in casing. It\n"
-#| "is impossible to store such references with the 'files' backend. You\n"
-#| "can either accept this as-is, in which case you won't be able to\n"
-#| "store all remote references on disk. Or you can alternatively\n"
-#| "migrate your repository to use the 'reftable' backend with the\n"
-#| "following command:\n"
-#| "\n"
-#| "    git refs migrate --ref-format=reftable\n"
-#| "\n"
-#| "Please keep in mind that not all implementations of Git support this\n"
-#| "new format yet. So if you use tools other than Git to access this\n"
-#| "repository it may not be an option to migrate to reftables.\n"
 msgid ""
 "You're on a case-insensitive filesystem, and the remote you are\n"
 "trying to fetch from has references that only differ in casing. It\n"
@@ -9039,15 +8924,15 @@ msgid ""
 "new format yet. So if you use tools other than Git to access this\n"
 "repository it may not be an option to migrate to reftables.\n"
 msgstr ""
-"檔案系統不區分大小寫，但嘗試抓取的遠端上有引用只差在大小寫，不可能\n"
-"以「file」後端儲存這些引用。你可以按原樣接受，這表示你不能在硬碟上儲存\n"
-"所有遠端引用；抑或你可以令版本庫改為使用「reftable」後端，透過執行以下\n"
-"命令：\n"
+"您的檔案系統不區分大小寫，而抓取來源的遠端含有僅大小寫不同的引用。\n"
+"「files」後端無法儲存這類引用。如果接受現況，將無法在磁碟上儲存所有遠端引用"
+"。\n"
+"您也可以執行以下命令，將版本庫遷移至「reftable」後端：\n"
 "\n"
-"    git refs migrate --ref-format=reftable\n"
+"    git refs migrate --ref-storage-format=reftable\n"
 "\n"
-"請注意並非所有 Git 實作都支援這個新格式。因此若你還使用 Git 之外的工具\n"
-"來存取此版本庫，遷移至 reftable 可能不是個好選擇。\n"
+"部分 Git 實作尚未支援這個新格式。如果您會使用其他工具存取這個版本庫，\n"
+"就可能不適合遷移至 reftable。\n"
 
 #: builtin/fetch.c:1884
 #, c-format
@@ -9410,10 +9295,8 @@ msgid "read reference patterns from stdin"
 msgstr "從 stdin 讀取引用模式"
 
 #: builtin/for-each-ref.c:51
-#, fuzzy
-#| msgid "also include HEAD ref and pseudorefs"
 msgid "also include root refs"
-msgstr "包含 HEAD 引用和偽引用"
+msgstr "也包含根層級引用"
 
 #: builtin/for-each-ref.c:75
 msgid "cannot use --start-after with custom sort options"
@@ -9527,8 +9410,7 @@ msgid "Checking %s"
 msgstr "正在檢查 %s"
 
 #: builtin/fsck.c:381
-#, fuzzy, c-format
-#| msgid "Checking connectivity (%d objects)"
+#, c-format
 msgid "Checking connectivity (%d object)"
 msgid_plural "Checking connectivity (%d objects)"
 msgstr[0] "正在檢查連通性（%d 個物件）"
@@ -9916,7 +9798,7 @@ msgstr "不允許 --no-schedule"
 #: builtin/gc.c:776
 #, c-format
 msgid "unrecognized --schedule argument '%s'"
-msgstr "不認識的 --schedule 引數 '%s'"
+msgstr "無法辨識 --schedule 的引數「%s」"
 
 #: builtin/gc.c:891
 msgid "failed to write commit-graph"
@@ -10092,7 +9974,7 @@ msgstr "無法執行 systemctl"
 #: builtin/gc.c:2932
 #, c-format
 msgid "unrecognized --scheduler argument '%s'"
-msgstr "不認識的 --scheduler 引數 '%s'"
+msgstr "無法辨識 --scheduler 的引數「%s」"
 
 #: builtin/gc.c:2957
 msgid "neither systemd timers nor crontab are available"
@@ -10516,7 +10398,7 @@ msgstr "git help [[-i|--info] [-m|--man] [-w|--web]] [<command>|<doc>]"
 #: builtin/help.c:241
 #, c-format
 msgid "unrecognized help format '%s'"
-msgstr "不認識的協助格式 '%s'"
+msgstr "無法辨識說明格式「%s」"
 
 #: builtin/help.c:267
 msgid "Failed to start emacsclient."
@@ -10597,62 +10479,44 @@ msgid "'git help config' for more information"
 msgstr "'git help config' 取得更多訊息"
 
 #: builtin/history.c:33
-#, fuzzy
-#| msgid ""
-#| "git history fixup <commit> [--dry-run] [--update-refs=(branches|head)] [--"
-#| "reedit-message] [--empty=(drop|keep|abort)]"
 msgid ""
 "git history drop <commit> [--dry-run] [--update-refs=(branches|head)] [--"
 "empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 msgstr ""
-"git history fixup <commit> [--dry-run] [--update-refs=(branches|head)] [--"
-"reedit-message] [--empty=(drop|keep|abort)]"
+"git history drop <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 
 #: builtin/history.c:35
-#, fuzzy
-#| msgid ""
-#| "git history fixup <commit> [--dry-run] [--update-refs=(branches|head)] [--"
-#| "reedit-message] [--empty=(drop|keep|abort)]"
 msgid ""
 "git history fixup <commit> [--dry-run] [--update-refs=(branches|head)] [--"
 "reedit-message] [--empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 msgstr ""
 "git history fixup <commit> [--dry-run] [--update-refs=(branches|head)] [--"
-"reedit-message] [--empty=(drop|keep|abort)]"
+"reedit-message] [--empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 
 #: builtin/history.c:37
-#, fuzzy
-#| msgid ""
-#| "git history reword <commit> [--dry-run] [--update-refs=(branches|head)]"
 msgid ""
 "git history reword <commit> [--dry-run] [--update-refs=(branches|head)] [--"
 "[no-]gpg-sign[=<key-id>]]"
 msgstr ""
-"git history reword <commit> [--dry-run] [--update-refs=(branches|head)]"
+"git history reword <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<key-id>]]"
 
 #: builtin/history.c:39
-#, fuzzy
-#| msgid ""
-#| "git history split <commit> [--dry-run] [--update-refs=(branches|head)] "
-#| "[--] [<pathspec>...]"
 msgid ""
 "git history split <commit> [--dry-run] [--update-refs=(branches|head)] [--"
 "[no-]gpg-sign[=<key-id>]] [--] [<pathspec>...]"
 msgstr ""
-"git history split <commit> [--dry-run] [--update-refs=(branches|head)] [--] "
-"[<pathspec>...]"
+"git history split <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<key-id>]] [--] [<pathspec>...]"
 
 #: builtin/history.c:41
-#, fuzzy
-#| msgid ""
-#| "git history split <commit> [--dry-run] [--update-refs=(branches|head)] "
-#| "[--] [<pathspec>...]"
 msgid ""
 "git history squash [--dry-run] [--update-refs=(branches|head)] [--[no-]edit] "
 "[--[no-]gpg-sign[=<key-id>]] <revision-range>"
 msgstr ""
-"git history split <commit> [--dry-run] [--update-refs=(branches|head)] [--] "
-"[<pathspec>...]"
+"git history squash [--dry-run] [--update-refs=(branches|head)] [--[no-]edit] "
+"[--[no-]gpg-sign[=<key-id>]] <revision-range>"
 
 #: builtin/history.c:59
 #, c-format
@@ -10676,10 +10540,8 @@ msgid "Aborting commit as launching the editor failed.\n"
 msgstr "中止提交，因為無法開啟編輯器。\n"
 
 #: builtin/history.c:132
-#, fuzzy
-#| msgid "GPG-sign commits"
 msgid "GPG-sign rewritten commits"
-msgstr "使用 GPG 簽名提交"
+msgstr "用 GPG 為改寫後的提交簽章"
 
 #: builtin/history.c:214
 #, c-format
@@ -10732,8 +10594,7 @@ msgstr "無法提交引用事務：%s"
 msgid ""
 "unrecognized '--empty=' action '%s'; valid values are \"drop\", \"keep\", "
 "and \"abort\"."
-msgstr ""
-"無法辨識「--empty=」動作「%s」；有效值為「drop」、「keep」、和「abort」。"
+msgstr "無法辨識「--empty=」指定的動作「%s」。有效值為「drop」、「keep」和「abort」。"
 
 #: builtin/history.c:570 builtin/history.c:761 builtin/history.c:1630
 #: builtin/history.c:1781
@@ -10820,10 +10681,9 @@ msgid "failed writing reworded commit"
 msgstr "無法寫入改寫說明後的提交"
 
 #: builtin/history.c:837
-#, fuzzy, c-format
-#| msgid "unable to read tree %s"
+#, c-format
 msgid "unable to parse tree %s"
-msgstr "無法讀取 %s 樹狀物件"
+msgstr "無法解析樹狀物件 %s"
 
 #: builtin/history.c:843
 msgid "unable to populate index with tree"
@@ -10872,153 +10732,127 @@ msgstr "無法拆分合併提交"
 #: builtin/history.c:1121
 #, c-format
 msgid "ignoring %s (%s): message body is empty"
-msgstr ""
+msgstr "略過 %s（%s）：說明內文為空"
 
 #: builtin/history.c:1132
 #, c-format
 msgid ""
 "squashing %s (%s) would overwrite 'squash!' message, please combine them "
 "using '--edit'"
-msgstr ""
+msgstr "壓縮 %s（%s）會覆寫「squash!」說明，請使用「--edit」合併兩則說明"
 
 #: builtin/history.c:1150 builtin/history.c:1190
 #, c-format
 msgid "cannot squash %s (%s) that does not target base commit without '--edit'"
-msgstr ""
+msgstr "若 %s（%s）的目標不是基底提交，必須使用「--edit」才能壓縮"
 
 #: builtin/history.c:1181
 #, c-format
 msgid ""
 "squashing %s (%s) would discard its message, please combine them using '--"
 "edit'"
-msgstr ""
+msgstr "壓縮 %s（%s）會捨棄其說明，請使用「--edit」合併說明"
 
 #: builtin/history.c:1276
 #, c-format
 msgid "cannot squash %s (%s): its target is not being squashed"
-msgstr ""
+msgstr "無法壓縮 %s（%s）：其目標提交未納入壓縮"
 
 #: builtin/history.c:1343
 msgid "ignoring rev-list options that would change how the range is walked"
-msgstr ""
+msgstr "忽略會改變修訂版範圍走訪方式的 rev-list 選項"
 
 #: builtin/history.c:1364
-#, fuzzy
-#| msgid "not a valid revision: %s"
 msgid "not a '<base>..<tip>' revision range"
-msgstr "不是有效的修訂版：%s"
+msgstr "不是「<base>..<tip>」形式的修訂版範圍"
 
 #: builtin/history.c:1407
-#, fuzzy
-#| msgid "cannot squash merge commit into another commit"
 msgid "cannot squash down to root commit"
-msgstr "無法將一個合併提交壓扁進其他提交"
+msgstr "無法壓縮到根提交"
 
 #: builtin/history.c:1416
-#, fuzzy
-#| msgid "cannot parse commit %s"
 msgid "cannot parse commit"
-msgstr "無法解析提交 %s"
+msgstr "無法解析提交"
 
 #: builtin/history.c:1432
 #, c-format
 msgid "parent %s of commit %s is outside the revision range"
-msgstr ""
+msgstr "提交 %2$s 的父提交 %1$s 不在修訂版範圍內"
 
 #: builtin/history.c:1463
-#, fuzzy
-#| msgid "The current patch is empty."
 msgid "the revision range is empty"
-msgstr "目前的修補檔為空。"
+msgstr "修訂版範圍是空的"
 
 #: builtin/history.c:1466
 msgid "the revision range contains more than one tip commit"
-msgstr ""
+msgstr "修訂版範圍內有多個末端提交"
 
 #: builtin/history.c:1470
 msgid "the revision range holds a single commit; nothing to squash"
-msgstr ""
+msgstr "修訂版範圍內只有一個提交，沒有可壓縮的提交"
 
 #: builtin/history.c:1481
-#, fuzzy
-#| msgid "could not read ref %s"
 msgid "could not filter refs"
-msgstr "無法讀取引用 %s"
+msgstr "無法過濾引用"
 
 #: builtin/history.c:1507
 #, c-format
 msgid ""
 "the following branches cannot be rewritten as descendants of the squashed "
 "commit:%s"
-msgstr ""
+msgstr "以下分支無法改寫為壓縮後提交的後代：%s"
 
 #: builtin/history.c:1510
 msgid ""
 "Use --update-refs=head to rewrite only the current branch and leave such "
 "branches untouched."
-msgstr ""
+msgstr "使用 --update-refs=head 以只改寫目前的分支，而保留上述分支。"
 
 #: builtin/history.c:1567
-#, fuzzy
-#| msgid "could not read commit message: %s"
 msgid "could not prepare the squash message"
-msgstr "無法讀取提交說明：%s"
+msgstr "無法準備壓縮後的提交說明"
 
 #: builtin/history.c:1635 builtin/revert.c:128
 msgid "edit the commit message"
 msgstr "編輯提交說明"
 
 #: builtin/history.c:1650
-#, fuzzy
-#| msgid "command expects a single revision"
 msgid "command expects a revision range"
-msgstr "命令預期只有一個修訂版"
+msgstr "命令需要指定修訂版範圍"
 
 #: builtin/history.c:1680
-#, fuzzy
-#| msgid "failed writing second commit"
 msgid "failed writing squashed commit"
-msgstr "無法寫入第二個提交"
+msgstr "無法寫入壓縮後的提交"
 
 #: builtin/history.c:1749
-#, fuzzy
-#| msgid "could not resolve HEAD commit"
 msgid "cannot resolve HEAD commit"
 msgstr "無法解析 HEAD 提交"
 
 #: builtin/history.c:1754
-#, fuzzy
-#| msgid "cannot get tree for HEAD"
 msgid "cannot resolve tree for HEAD"
-msgstr "無法取得 HEAD 的樹狀物件"
+msgstr "無法解析 HEAD 的樹狀物件"
 
 #: builtin/history.c:1786
-#, fuzzy
-#| msgid "how to handle commits that become empty"
 msgid "how to handle descendants that become empty"
-msgstr "處理空白提交的方式"
+msgstr "如何處理變成空提交的後代提交"
 
 #: builtin/history.c:1821
-#, fuzzy, c-format
-#| msgid "cannot parse commit %s"
+#, c-format
 msgid "cannot drop merge commit: %s"
-msgstr "無法解析提交 %s"
+msgstr "無法捨棄合併提交：%s"
 
 #: builtin/history.c:1854
 msgid "dropping this commit would overwrite local changes; aborting"
-msgstr ""
+msgstr "捨棄此提交會覆寫本機變更，已中止"
 
 #: builtin/history.c:1863
-#, fuzzy
-#| msgid "failed to look up reference"
 msgid "failed to update references"
-msgstr "無法查詢引用"
+msgstr "無法更新引用"
 
 #: builtin/history.c:1868
-#, fuzzy, c-format
-#| msgid "could not parse parent commit %s"
+#, c-format
 msgid "could not update working tree to new commit %s"
-msgstr "無法解析親代提交 %s"
+msgstr "無法將工作區更新至新提交 %s"
 
 #: builtin/hook.c:11
 msgid ""
@@ -11394,13 +11228,6 @@ msgid "fsck error in pack objects"
 msgstr "在打包物件中 fsck 檢查發生錯誤"
 
 #: builtin/init-db.c:58
-#, fuzzy
-#| msgid ""
-#| "git init [-q | --quiet] [--bare] [--template=<template-directory>]\n"
-#| "         [--separate-git-dir <git-dir>] [--object-format=<format>]\n"
-#| "         [--ref-format=<format>]\n"
-#| "         [-b <branch-name> | --initial-branch=<branch-name>]\n"
-#| "         [--shared[=<permissions>]] [<directory>]"
 msgid ""
 "git init [-q | --quiet] [--bare] [--template=<template-directory>]\n"
 "         [--separate-git-dir <git-dir>] [--object-format=<format>]\n"
@@ -11410,7 +11237,7 @@ msgid ""
 msgstr ""
 "git init [-q | --quiet] [--bare] [--template=<template-directory>]\n"
 "         [--separate-git-dir <git-dir>] [--object-format=<format>]\n"
-"         [--ref-format=<format>]\n"
+"         [--ref-storage-format=<format>] [--object-storage-format=<format>]\n"
 "         [-b <branch-name> | --initial-branch=<branch-name>]\n"
 "         [--shared[=<permissions>]] [<directory>]"
 
@@ -11991,14 +11818,12 @@ msgid "show changes against <refspec> in cover letter or single patch"
 msgstr "在附函或單個修補檔中顯示和 <refspec> 的差異"
 
 #: builtin/log.c:2141
-#, fuzzy
-#| msgid "notes"
 msgid "note"
 msgstr "註解"
 
 #: builtin/log.c:2142
 msgid "override notes behavior for the range diff"
-msgstr ""
+msgstr "覆寫範圍差異的備註顯示設定"
 
 #: builtin/log.c:2145 builtin/range-diff.c:53
 msgid "percentage by which creation is weighted"
@@ -12209,11 +12034,6 @@ msgstr ""
 "--format 無法和 -s、-o、-k、-t、--resolve-undo、--deduplicate、--eol 一起使用"
 
 #: builtin/ls-remote.c:13
-#, fuzzy
-#| msgid ""
-#| "git ls-remote [--branches] [--tags] [--refs] [--upload-pack=<exec>]\n"
-#| "              [-q | --quiet] [--exit-code] [--get-url] [--sort=<key>]\n"
-#| "              [--symref] [<repository> [<patterns>...]]"
 msgid ""
 "git ls-remote [--branches] [--tags] [--refs] [--upload-pack=<exec>]\n"
 "              [-q | --quiet] [--exit-code] [--get-url] [--sort=<key>]\n"
@@ -12222,7 +12042,8 @@ msgid ""
 msgstr ""
 "git ls-remote [--branches] [--tags] [--refs] [--upload-pack=<exec>]\n"
 "              [-q | --quiet] [--exit-code] [--get-url] [--sort=<key>]\n"
-"              [--symref] [<repository> [<patterns>...]]"
+"              [--symref] [--show-object-format]\n"
+"              [<repository> [<patterns>...]]"
 
 #: builtin/ls-remote.c:69
 msgid "do not print remote URL"
@@ -12265,10 +12086,8 @@ msgid "show underlying ref in addition to the object pointed by it"
 msgstr "除了顯示指向的物件外，顯示指向的引用名"
 
 #: builtin/ls-remote.c:95
-#, fuzzy
-#| msgid "borrow the objects from reference repositories"
 msgid "show the object format used by the remote repository"
-msgstr "從引用的版本庫借用物件"
+msgstr "顯示遠端版本庫使用的物件格式"
 
 #: builtin/ls-tree.c:22
 msgid "git ls-tree [<options>] <tree-ish> [<path>...]"
@@ -13002,7 +12821,7 @@ msgstr "git multi-pack-index [<選項>] repack [--batch-size=<大小>]"
 #: builtin/multi-pack-index.c:93
 #, c-format
 msgid "object directory is not an alternate of the current repository: '%s'"
-msgstr ""
+msgstr "物件目錄並非目前版本庫的備用物件目錄：「%s」"
 
 #: builtin/multi-pack-index.c:100
 msgid "directory"
@@ -13163,16 +12982,12 @@ msgid "destination directory does not exist"
 msgstr "找不到目的地目錄"
 
 #: builtin/mv.c:454
-#, fuzzy
-#| msgid "reading from '%s' beyond a symbolic link"
 msgid "destination is beyond a symbolic link"
-msgstr "讀取符號連結背後的「%s」"
+msgstr "目的路徑的某個上層目錄是符號連結"
 
 #: builtin/mv.c:479
-#, fuzzy
-#| msgid "destination '%s' is not a directory"
 msgid "destination is not a directory"
-msgstr "目的地「%s」不是目錄"
+msgstr "目的地不是目錄"
 
 #: builtin/mv.c:492
 msgid "destination exists in the index"
@@ -13194,10 +13009,9 @@ msgid "Renaming %s to %s\n"
 msgstr "重新命名 %s 至 %s\n"
 
 #: builtin/mv.c:593
-#, fuzzy, c-format
-#| msgid "renaming pack to '%s' failed"
+#, c-format
 msgid "renaming '%s' to '%s' failed"
-msgstr "無法將包重新命名為「%s」"
+msgstr "無法將「%s」重新命名為「%s」"
 
 #: builtin/name-rev.c:564
 msgid "git name-rev [<options>] <commit>..."
@@ -14689,16 +14503,14 @@ msgid "could not push to %s"
 msgstr "無法推送到 %s"
 
 #: builtin/push.c:683
-#, fuzzy, c-format
-#| msgid "'%s' is not a valid term"
+#, c-format
 msgid "'%s' is not a valid push target"
-msgstr "「%s」不是有效的措詞"
+msgstr "「%s」不是有效的推送目標"
 
 #: builtin/push.c:685
-#, fuzzy, c-format
-#| msgid "did you mean \"git config set %s %s\"?"
+#, c-format
 msgid "Did you mean to use: git push %s %s?"
-msgstr "您是想用「git config set %s %s」嗎？"
+msgstr "您是想用：git push %s %s 嗎？"
 
 #: builtin/push.c:709 builtin/submodule--helper.c:3700
 msgid "repository"
@@ -15083,7 +14895,7 @@ msgstr "--empty=ask 已棄用。請改用「--empty=stop」。"
 msgid ""
 "unrecognized empty type '%s'; valid values are \"drop\", \"keep\", and "
 "\"stop\"."
-msgstr "不認識空類型「%s」；有效的數值有「drop」、「keep」跟「stop」。"
+msgstr "無法辨識空提交的處理方式「%s」。有效值為「drop」、「keep」和「stop」。"
 
 #: builtin/rebase.c:1051
 msgid ""
@@ -15680,11 +15492,10 @@ msgid "cannot commit reflog update: %s"
 msgstr "無法提交引用日誌更新：%s"
 
 #: builtin/refs.c:13
-#, fuzzy
-#| msgid "git refs migrate --ref-format=<format> [--no-reflog] [--dry-run]"
 msgid ""
 "git refs migrate --ref-storage-format=<format> [--no-reflog] [--dry-run]"
-msgstr "git refs migrate --ref-format=<format> [--no-reflog] [--dry-run]"
+msgstr ""
+"git refs migrate --ref-storage-format=<format> [--no-reflog] [--dry-run]"
 
 #: builtin/refs.c:16
 msgid "git refs verify [--strict] [--verbose]"
@@ -15703,28 +15514,28 @@ msgid ""
 "git refs create [--message=<reason>] [--no-deref] [--create-reflog] <ref> "
 "<new-value>"
 msgstr ""
+"git refs create [--message=<reason>] [--no-deref] [--create-reflog] <ref> "
+"<new-value>"
 
 #: builtin/refs.c:28
 msgid "git refs delete [--message=<reason>] [--no-deref] <ref> [<old-value>]"
-msgstr ""
+msgstr "git refs delete [--message=<reason>] [--no-deref] <ref> [<old-value>]"
 
 #: builtin/refs.c:31
 msgid ""
 "git refs update [--message=<reason>] [--no-deref] [--create-reflog] <ref> "
 "<new-value> [<old-value>]"
 msgstr ""
+"git refs update [--message=<reason>] [--no-deref] [--create-reflog] <ref> "
+"<new-value> [<old-value>]"
 
 #: builtin/refs.c:34
-#, fuzzy
-#| msgid "git remote rename [--[no-]progress] <old> <new>"
 msgid "git refs rename [--message=<reason>] <old-ref> <new-ref>"
-msgstr "git remote rename [--[no-]progress] <old> <new>"
+msgstr "git refs rename [--message=<reason>] <old-ref> <new-ref>"
 
 #: builtin/refs.c:48
-#, fuzzy
-#| msgid "specify the reference format to convert to"
 msgid "specify the reference storage format to convert to"
-msgstr "指定要轉換成的引用格式"
+msgstr "指定遷移後的引用儲存格式"
 
 #: builtin/refs.c:52
 msgid "perform a non-destructive dry-run"
@@ -15735,10 +15546,8 @@ msgid "drop reflogs entirely during the migration"
 msgstr "在遷移過程中完全拋棄 reflog"
 
 #: builtin/refs.c:66
-#, fuzzy
-#| msgid "missing --ref-format=<format>"
 msgid "missing --ref-storage-format=<format>"
-msgstr "缺少 --ref-format=<格式>"
+msgstr "缺少 --ref-storage-format=<格式>"
 
 #: builtin/refs.c:75
 #, c-format
@@ -15790,138 +15599,100 @@ msgid "create a reflog"
 msgstr "建立引用日誌"
 
 #: builtin/refs.c:216
-#, fuzzy
-#| msgid "dereference tags into object IDs"
 msgid "create requires reference name and an object ID"
-msgstr "轉換標籤到物件 ID"
+msgstr "create 需要指定引用名稱與物件 ID"
 
 #: builtin/refs.c:219 builtin/refs.c:264 builtin/refs.c:312 builtin/refs.c:354
-#, fuzzy
-#| msgid "allow rebasing commits with empty messages"
 msgid "refusing to perform update with empty message"
-msgstr "允許針對空提交說明的提交重定基底"
+msgstr "更新說明為空，拒絕執行更新"
 
 #: builtin/refs.c:225
-#, fuzzy, c-format
-#| msgid "invalid old object ID: '%s'"
+#, c-format
 msgid "invalid object ID: '%s'"
-msgstr "無效的舊物件 ID：「%s」"
+msgstr "無效的物件 ID：「%s」"
 
 #: builtin/refs.c:227
-#, fuzzy
-#| msgid "cannot select preferred pack %s with no objects"
 msgid "cannot create reference with null new object ID"
-msgstr "無法選取偏好，沒有物件的 %s 包"
+msgstr "新物件 ID 為空值，無法建立引用"
 
 #: builtin/refs.c:261
 msgid "delete requires reference name and an optional old object ID"
-msgstr ""
+msgstr "delete 需要指定引用名稱，也可指定舊物件 ID"
 
 #: builtin/refs.c:273
-#, fuzzy
-#| msgid "cannot select preferred pack %s with no objects"
 msgid "cannot delete reference with null old object ID"
-msgstr "無法選取偏好，沒有物件的 %s 包"
+msgstr "舊物件 ID 為空值，無法刪除引用"
 
 #: builtin/refs.c:309
 msgid "update requires reference name, new value and an optional old value"
-msgstr ""
+msgstr "update 需要指定引用名稱與新值，也可指定舊值"
 
 #: builtin/refs.c:352
-#, fuzzy
-#| msgid "'git refs exists' requires a reference"
 msgid "rename requires old and new reference name"
-msgstr "「git refs exists」需要指定引用"
+msgstr "rename 需要指定舊引用名稱及新引用名稱"
 
 #: builtin/refs.c:362 builtin/refs.c:364
-#, fuzzy, c-format
-#| msgid "invalid ref format: %s"
+#, c-format
 msgid "invalid ref format: '%s'"
-msgstr "無效的引用格式：%s"
+msgstr "無效的引用格式：「%s」"
 
 #: builtin/refs.c:367
-#, fuzzy, c-format
-#| msgid "reference does not exist"
+#, c-format
 msgid "reference does not exist: '%s'"
-msgstr "引用不存在"
+msgstr "引用不存在：「%s」"
 
 #: builtin/refs.c:369
-#, fuzzy, c-format
-#| msgid "replace ref '%s' already exists"
+#, c-format
 msgid "reference already exists: '%s'"
-msgstr "取代引用 '%s' 已經存在"
+msgstr "引用已存在：「%s」"
 
 #: builtin/refs.c:397
-#, fuzzy
-#| msgid "References"
 msgid "Reference database"
-msgstr "引用"
+msgstr "引用資料庫"
 
 #: builtin/refs.c:399
-#, fuzzy
-#| msgid "use the 'reference' format to refer to commits"
 msgid "migrate the reference database to a different format"
-msgstr "請使用「reference」格式參考提交"
+msgstr "將引用資料庫遷移至另一種格式"
 
 #: builtin/refs.c:401
-#, fuzzy
-#| msgid "write the object into the object database"
 msgid "verify the consistency of the reference database"
-msgstr "將物件寫入物件資料庫"
+msgstr "驗證引用資料庫的一致性"
 
 #: builtin/refs.c:403
-#, fuzzy
-#| msgid "specify the reference format to use"
 msgid "optimize the reference database"
-msgstr "指定要使用的引用格式"
+msgstr "最佳化引用資料庫"
 
 #: builtin/refs.c:404
-#, fuzzy
-#| msgid "Renaming remote references"
 msgid "Reading references"
-msgstr "正在重新命名遠端引用"
+msgstr "讀取引用"
 
 #: builtin/refs.c:406
-#, fuzzy
-#| msgid "invalid reference: %s"
 msgid "list references"
-msgstr "無效引用：%s"
+msgstr "列出引用"
 
 #: builtin/refs.c:408
-#, fuzzy
-#| msgid "check for reference existence without resolving"
 msgid "check whether a reference exists"
-msgstr "檢查引用是否存在但不解析"
+msgstr "檢查引用是否存在"
 
 #: builtin/refs.c:409
-#, fuzzy
-#| msgid "Counting references"
 msgid "Writing references"
-msgstr "正在計算引用數量"
+msgstr "寫入引用"
 
 #: builtin/refs.c:411
-#, fuzzy
-#| msgid "create a new branch"
 msgid "create a new reference"
-msgstr "建立一個新分支"
+msgstr "建立新引用"
 
 #: builtin/refs.c:413
-#, fuzzy
-#| msgid "delete the reference"
 msgid "delete a reference"
 msgstr "刪除引用"
 
 #: builtin/refs.c:415
-#, fuzzy
-#| msgid "Counting references"
 msgid "update an existing reference"
-msgstr "正在計算引用數量"
+msgstr "更新既有引用"
 
 #: builtin/refs.c:417
-#, fuzzy
-#| msgid "Invalid back reference"
 msgid "rename a reference"
-msgstr "反向引用無效"
+msgstr "重新命名引用"
 
 #: builtin/remote.c:26
 msgid ""
@@ -16493,11 +16264,6 @@ msgid "be verbose; must be placed before a subcommand"
 msgstr "詳細輸出；必須置於子指令之前"
 
 #: builtin/repack.c:42
-#, fuzzy
-#| msgid ""
-#| "git repack [-a] [-A] [-d] [-f] [-F] [-l] [-n] [-q] [-b] [-m]\n"
-#| "[--window=<n>] [--depth=<n>] [--threads=<n>] [--keep-pack=<pack-name>]\n"
-#| "[--write-midx[=<mode>]] [--name-hash-version=<n>] [--path-walk]"
 msgid ""
 "git repack [-a] [-A] [-d] [-f] [-F] [-l] [-n] [-q] [-b] [-m]\n"
 "[--window=<n>] [--depth=<n>] [--threads=<n>] [--keep-pack=<pack-name>]\n"
@@ -16506,7 +16272,8 @@ msgid ""
 msgstr ""
 "git repack [-a] [-A] [-d] [-f] [-F] [-l] [-n] [-q] [-b] [-m]\n"
 "[--window=<n>] [--depth=<n>] [--threads=<n>] [--keep-pack=<pack-name>]\n"
-"[--write-midx[=<mode>]] [--name-hash-version=<n>] [--path-walk]"
+"[--write-midx[=<mode>]] [--name-hash-version=<n>] [--path-walk]\n"
+"[--filter=<filter-spec>] [--drop-filtered [--dry-run]]"
 
 #: builtin/repack.c:50
 msgid ""
@@ -16636,48 +16403,44 @@ msgstr "將前綴進行包裝，儲存為包含已過濾物件的封裝"
 
 #: builtin/repack.c:262
 msgid "delete filtered out objects (requires --filter)"
-msgstr ""
+msgstr "刪除遭過濾排除的物件（需要 --filter）"
 
 #: builtin/repack.c:264
-#, fuzzy
-#| msgid "control which refs should be updated"
 msgid "only show which objects would be dropped"
-msgstr "控制要更新的引用"
+msgstr "只列出將刪除的物件"
 
 #: builtin/repack.c:290
-#, fuzzy
-#| msgid "--raw only makes sense with --edit"
 msgid "--dry-run only takes effect with --drop-filtered"
-msgstr "--raw 只有和 --edit 共用才有意義"
+msgstr "--dry-run 只有搭配 --drop-filtered 才會生效"
 
 #: builtin/repack.c:294
 msgid "--drop-filtered requires --filter"
-msgstr ""
+msgstr "--drop-filtered 需要搭配 --filter"
 
 #: builtin/repack.c:297
 msgid "--drop-filtered requires -a"
-msgstr ""
+msgstr "--drop-filtered 需要搭配 -a"
 
 #: builtin/repack.c:304
 msgid "--drop-filtered only supports --filter=blob:limit=<n> for now"
-msgstr ""
+msgstr "--drop-filtered 目前僅支援 --filter=blob:limit=<n>"
 
 #: builtin/repack.c:321
-#, fuzzy
-#| msgid "--default requires an argument"
 msgid "--drop-filtered requires a promisor remote"
-msgstr "--default 需要 1 個引數"
+msgstr "--drop-filtered 需要承諾者遠端"
 
 #: builtin/repack.c:342
 msgid ""
 "--drop-filtered cannot be used while another operation (merge, rebase, am, "
 "cherry-pick, revert, or bisect) is in progress"
 msgstr ""
+"執行其他操作（merge、rebase、am、cherry-pick、revert 或 bisect）期間，無法使"
+"用 --drop-filtered"
 
 #: builtin/repack.c:382
 #, c-format
 msgid "cannot drop '%s' (%s): it is referenced by the current index"
-msgstr ""
+msgstr "無法捨棄「%s」（%s）：目前的索引仍引用此物件"
 
 #: builtin/repack.c:405
 msgid "cannot delete packs in a precious-objects repo"
@@ -16939,19 +16702,14 @@ msgid "invalid %s value: '%s'"
 msgstr "無效的 %s 值：「%s」"
 
 #: builtin/replay.c:86
-#, fuzzy
-#| msgid ""
-#| "(EXPERIMENTAL!) git replay ([--contained] --onto=<newbase> | --"
-#| "advance=<branch> | --revert=<branch>)\n"
-#| "[--ref=<ref>] [--ref-action=<mode>] <revision-range>"
 msgid ""
 "(EXPERIMENTAL!) git replay ([--contained] --onto=<newbase> | --"
 "advance=<branch> | --revert=<branch>)\n"
 "[--ref=<ref>] [--ref-action=<mode>] [--linearize] <revision-range>"
 msgstr ""
-"（實驗功能！）git replay ([--contained] --onto=<newbase> | --"
+"（實驗性功能！）git replay ([--contained] --onto=<newbase> | --"
 "advance=<branch> | --revert=<branch>)\n"
-"[--ref=<ref>] [--ref-action=<mode>] <revision-range>"
+"[--ref=<ref>] [--ref-action=<mode>] [--linearize] <revision-range>"
 
 #: builtin/replay.c:93
 msgid "update all branches that point at commits in <revision-range>"
@@ -16978,10 +16736,8 @@ msgid "control ref update behavior (update|print)"
 msgstr "控制引用的更新行為（update|print）"
 
 #: builtin/replay.c:115
-#, fuzzy
-#| msgid "cannot squash merge commit into another commit"
 msgid "drop merge commits, replaying only non-merge commits"
-msgstr "無法將一個合併提交壓扁進其他提交"
+msgstr "捨棄合併提交，只重放非合併提交"
 
 #: builtin/replay.c:124
 msgid "exactly one of --onto, --advance, or --revert is required"
@@ -16996,16 +16752,12 @@ msgid ""
 msgstr "將覆寫部分修訂版遍歷選項，強制使用「struct rev_info」的「%s」位元"
 
 #: builtin/repo.c:86 builtin/repo.c:97
-#, fuzzy
-#| msgid "unable to get current working directory"
 msgid "unable to get common directory"
-msgstr "不能取得目前工作目錄"
+msgstr "無法取得共同目錄"
 
 #: builtin/repo.c:118 builtin/repo.c:129
-#, fuzzy
-#| msgid "unable to create directory %s"
 msgid "unable to get git directory"
-msgstr "無法建立 %s 目錄"
+msgstr "無法取得 Git 目錄"
 
 #: builtin/repo.c:280
 #, c-format
@@ -17138,7 +16890,7 @@ msgstr "在索引中註冊乾淨的解決方案"
 
 #: builtin/rerere.c:69
 msgid "skip gc while another process holds the lock"
-msgstr ""
+msgstr "其他處理程序持有鎖時，略過垃圾回收"
 
 #: builtin/rerere.c:93
 msgid "'git rerere forget' without paths is deprecated"
@@ -17290,10 +17042,9 @@ msgid "Could not write new index file."
 msgstr "無法寫入新的索引檔案。"
 
 #: builtin/rev-list.c:63
-#, fuzzy, c-format
-#| msgid "unknown --signed-commits mode '%s'"
+#, c-format
 msgid "unknown --connectivity-check mode '%s'"
-msgstr "未知的 --signed-commits 模式「%s」"
+msgstr "未知的 --connectivity-check 模式「%s」"
 
 #: builtin/rev-list.c:175
 #, c-format
@@ -17302,7 +17053,7 @@ msgstr "無法取得 %s 的磁碟用量"
 
 #: builtin/rev-list.c:824
 msgid "--missing-only requires --missing=print or --missing=print-info"
-msgstr ""
+msgstr "--missing-only 需要搭配 --missing=print 或 --missing=print-info"
 
 #: builtin/rev-list.c:922
 #, c-format
@@ -17324,7 +17075,7 @@ msgstr "標記計數 (marked counting) 與「%s」不得同時使用"
 
 #: builtin/rev-list.c:1044
 msgid "connectivity check failed"
-msgstr ""
+msgstr "連通性檢查失敗"
 
 #: builtin/rev-parse.c:434
 msgid "git rev-parse --parseopt [<options>] -- [<args>...]"
@@ -18266,10 +18017,8 @@ msgid "cannot apply a stash in the middle of a merge"
 msgstr "無法在合併過程套用貯存"
 
 #: builtin/stash.c:640
-#, fuzzy
-#| msgid "%s: index file open failed"
 msgid "index merge failed"
-msgstr "%s：開啟索引檔案失敗"
+msgstr "合併索引失敗"
 
 #: builtin/stash.c:643
 msgid "conflicts in index. Try without --index."
@@ -19852,19 +19601,15 @@ msgstr "要提出的 URL 部件"
 
 #: builtin/var.c:25
 msgid "git var [-z] -l"
-msgstr ""
+msgstr "git var [-z] -l"
 
 #: builtin/var.c:26
-#, fuzzy
-#| msgid "git tag -d <tagname>..."
 msgid "git var [-z] <variable>..."
-msgstr "git tag -d <標籤名>..."
+msgstr "git var [-z] <variable>..."
 
 #: builtin/var.c:337
-#, fuzzy
-#| msgid "%s isn't available"
 msgid "list all variables"
-msgstr "%s 不可用"
+msgstr "列出所有變數"
 
 #: builtin/verify-commit.c:18
 msgid "git verify-commit [-v | --verbose] [--raw] <commit>..."
@@ -20071,16 +19816,7 @@ msgstr ""
 "故停止。使用「add -f」先覆蓋或抓取遠端"
 
 #: builtin/worktree.c:775
-#, fuzzy, c-format
-#| msgid ""
-#| "If you meant to check out a remote tracking branch on, e.g. 'origin',\n"
-#| "you can do so by fully qualifying the name with the --track option:\n"
-#| "\n"
-#| "    git %s --track origin/<name>\n"
-#| "\n"
-#| "If you'd like to always have checkouts of an ambiguous <name> prefer\n"
-#| "one remote, e.g. the 'origin' remote, consider setting\n"
-#| "checkout.defaultRemote=origin in your config."
+#, c-format
 msgid ""
 "If you meant to create a worktree from a remote tracking branch on\n"
 "<remote>, you can do so by:\n"
@@ -20090,14 +19826,13 @@ msgid ""
 "If you'd like to always prefer some remote, e.g. 'origin',\n"
 "consider setting checkout.defaultRemote=origin in your config."
 msgstr ""
-"如果您想要簽出遠端追蹤分支，例如「origin」，\n"
-"您可以使用 --track 選項寫出全名：\n"
+"如果您想從 <remote> 上的遠端追蹤分支建立工作區，\n"
+"可以執行：\n"
 "\n"
-"    git %s --track origin/<name>\n"
+"    git worktree add -b %s %s <remote>/%s\n"
 "\n"
-"如果您平時比較想要使用模糊的簡短分支名稱 <name>，\n"
-"而不太想寫如「origin」的遠端版本庫名稱，\n"
-"可以在組態中設定 checkout.defaultRemote=origin。"
+"如果您希望一律優先使用某個遠端（例如「origin」），\n"
+"可以在組態檔中設定 checkout.defaultRemote=origin。"
 
 #: builtin/worktree.c:837
 msgid "checkout <branch> even if already checked out in other worktree"
@@ -20341,7 +20076,7 @@ msgstr "無法儲存最大的建立權杖"
 #: bundle-uri.c:731
 #, c-format
 msgid "unrecognized bundle mode from URI '%s'"
-msgstr "不認識從 URI「%s」取回的套件包模式"
+msgstr "無法辨識從 URI「%s」取得的套件包模式"
 
 #: bundle-uri.c:775
 #, c-format
@@ -20364,10 +20099,9 @@ msgid "file at URI '%s' is not a bundle or bundle list"
 msgstr "位於 URI「%s」的檔案不是套件包或套件包清單"
 
 #: bundle-uri.c:963
-#, fuzzy, c-format
-#| msgid "%s takes no value"
+#, c-format
 msgid "config '%s' has no value"
-msgstr "%s 不取值"
+msgstr "設定「%s」沒有值"
 
 #: bundle-uri.c:976
 #, c-format
@@ -20393,7 +20127,7 @@ msgstr "bundle-uri: 列有空鍵或空值"
 #: bundle.c:59
 #, c-format
 msgid "unrecognized bundle hash algorithm: %s"
-msgstr "不認識的套件包雜湊演算法：%s"
+msgstr "無法辨識套件包的雜湊演算法：%s"
 
 #: bundle.c:67
 #, c-format
@@ -20408,7 +20142,7 @@ msgstr "「%s」不像是一個 v2 或 v3 版本的套件包檔案"
 #: bundle.c:137
 #, c-format
 msgid "unrecognized header: %s%s (%d)"
-msgstr "不認識的標頭：%s%s (%d)"
+msgstr "無法辨識標頭：%s%s（%d）"
 
 #: bundle.c:234
 msgid "Repository lacks these prerequisite commits:"
@@ -20828,10 +20562,8 @@ msgid "Instantly browse your working repository in gitweb"
 msgstr "在 gitweb 中即時瀏覽您的工作版本庫"
 
 #: command-list.h:125
-#, fuzzy
-#| msgid "Add or parse structured information in commit messages"
 msgid "Add or parse metadata in commit messages"
-msgstr "新增或解析提交說明中的結構化訊息"
+msgstr "新增或解析提交說明中的中介資料"
 
 #: command-list.h:126
 msgid "EXPERIMENTAL: Show when files were last modified"
@@ -21201,7 +20933,7 @@ msgstr "適合 CVS 使用者的 Git 協助"
 
 #: command-list.h:217
 msgid "Git's core data model"
-msgstr ""
+msgstr "Git 的核心資料模型"
 
 #: command-list.h:218
 msgid "Tweaking diff output"
@@ -21260,11 +20992,8 @@ msgid "Map author/committer names and/or E-Mail addresses"
 msgstr "映射作者或提交者的名稱和（或）電子信箱地址"
 
 #: command-list.h:232
-#, fuzzy
-#| msgid "Recreated %d merge conflict"
-#| msgid_plural "Recreated %d merge conflicts"
 msgid "Guide to handling merge conflicts"
-msgstr "重新建立了 %d 個合併衝突"
+msgstr "合併衝突處理指南"
 
 #: command-list.h:233
 msgid "Defining submodule properties"
@@ -21308,7 +21037,7 @@ msgstr "指定 Git 的版本和版本範圍"
 
 #: command-list.h:243
 msgid "Git's security boundary"
-msgstr ""
+msgstr "Git 的安全邊界"
 
 #: command-list.h:244
 msgid "Mounting one repository inside another"
@@ -21316,7 +21045,7 @@ msgstr "在某個版本庫掛載某個版本庫"
 
 #: command-list.h:245
 msgid "Introduction to Git for beginners"
-msgstr ""
+msgstr "Git 入門"
 
 #: command-list.h:246
 msgid "Git web interface (web frontend to Git repositories)"
@@ -21639,13 +21368,11 @@ msgstr "無法解析提交 %s"
 
 #: commit-reach.c:928
 msgid "commit ancestry contains a cycle"
-msgstr ""
+msgstr "提交的祖先關係中有循環"
 
 #: commit-reach.c:951
-#, fuzzy
-#| msgid "failed to make %s readable"
 msgid "failed to check reachability"
-msgstr "無法讓 %s 能夠寫入"
+msgstr "無法檢查可達性"
 
 #: commit.c:63 object.c:178 tree-verify.c:143 tree-verify.c:169
 #, c-format
@@ -22292,10 +22019,9 @@ msgid "no multi-line comment allowed: '%s'"
 msgstr "不允許多列備註：「%s」"
 
 #: config.c:3104
-#, fuzzy, c-format
-#| msgid "file %s is not writable by user"
+#, c-format
 msgid "file %s unwritable"
-msgstr "檔案 %s 使用者不可寫"
+msgstr "無法寫入檔案 %s"
 
 #: config.c:3116 config.c:3463
 #, c-format
@@ -22404,16 +22130,14 @@ msgid "protocol error: unexpected '%s'"
 msgstr "協定錯誤：意外的 '%s'"
 
 #: connect.c:432 connect.c:464
-#, fuzzy, c-format
-#| msgid "promisor remote '%s' advertised invalid filter '%s': %s"
+#, c-format
 msgid "remote advertised invalid symref-target '%s', ignoring"
-msgstr "承諾者遠端「%s」宣告了無效的篩選器「%s」：%s"
+msgstr "遠端宣告了無效的符號引用目標「%s」，已忽略"
 
 #: connect.c:447
-#, fuzzy, c-format
-#| msgid "promisor remote '%s' advertised invalid filter '%s': %s"
+#, c-format
 msgid "remote advertised invalid ref name '%s', ignoring"
-msgstr "承諾者遠端「%s」宣告了無效的篩選器「%s」：%s"
+msgstr "遠端宣告了無效的引用名稱「%s」，已忽略"
 
 #: connect.c:515
 #, c-format
@@ -22552,7 +22276,7 @@ msgstr "無法 fork"
 #: connected.c:104
 #, c-format
 msgid "unknown transfer.connectivityCheck algorithm '%s', using 'full'"
-msgstr ""
+msgstr "未知的 transfer.connectivityCheck 演算法「%s」，改用「full」"
 
 #: connected.c:195
 msgid "Could not run 'git rev-list'"
@@ -22807,8 +22531,7 @@ msgid "island regex from config has too many capture groups (max=%d)"
 msgstr "來自 config 的資料島常規表示式有太多的擷取群組（最多 %d 個）"
 
 #: delta-islands.c:499
-#, fuzzy, c-format
-#| msgid "Marked %d islands, done.\n"
+#, c-format
 msgid "Marked %d island, done.\n"
 msgid_plural "Marked %d islands, done.\n"
 msgstr[0] "已標記 %d 個資料島，結束。\n"
@@ -23034,10 +22757,9 @@ msgid "invalid argument to %s"
 msgstr "%s 的參數無效"
 
 #: diff.c:5740
-#, fuzzy, c-format
-#| msgid "invalid argument to %s"
+#, c-format
 msgid "invalid argument to --follow: '%s'"
-msgstr "%s 的參數無效"
+msgstr "--follow 的引數無效：「%s」"
 
 #: diff.c:5842
 #, c-format
@@ -23283,8 +23005,6 @@ msgid "use empty blobs as rename source"
 msgstr "使用空的資料物件做為重新命名的來源"
 
 #: diff.c:6157
-#, fuzzy
-#| msgid "merge"
 msgid "merges"
 msgstr "合併"
 
@@ -23293,14 +23013,10 @@ msgid "continue listing the history of a file beyond renames"
 msgstr "繼續列出檔案重新命名以外的歷史記錄"
 
 #: diff.c:6161
-#, fuzzy
-#| msgid ""
-#| "prevent rename/copy detection if the number of rename/copy targets "
-#| "exceeds given limit"
 msgid ""
 "limit to cheap rename/copy detection if the number of rename/copy targets "
 "exceeds this value"
-msgstr "如果重新命名/複製的目標數量超出提供的限度，則防止檢測重新命名/複製"
+msgstr "如果重新命名或複製的目標數量超過此值，只執行成本較低的偵測"
 
 #: diff.c:6163
 msgid "Diff algorithm options"
@@ -23544,12 +23260,12 @@ msgstr "路徑規格 '%s' 未符合任何 git 已知檔案"
 #: dir.c:824 dir.c:831 dir.c:860 dir.c:875
 #, c-format
 msgid "unrecognized pattern: '%s'"
-msgstr "不認識樣式：「%s」"
+msgstr "無法辨識模式：「%s」"
 
 #: dir.c:890 dir.c:908
 #, c-format
 msgid "unrecognized negative pattern: '%s'"
-msgstr "不認識反向模式：「%s」"
+msgstr "無法辨識否定模式：「%s」"
 
 #: dir.c:924
 #, c-format
@@ -23679,10 +23395,9 @@ msgid "must be one of nothing, matching, simple, upstream or current"
 msgstr "必須是其中之一：nothing、matching、simple、upstream 或 current"
 
 #: environment.c:753
-#, fuzzy, c-format
-#| msgid "value for %s exceeds %<PRIdMAX>"
+#, c-format
 msgid "value for '%s' exceeds maximum of %d"
-msgstr "%s 的值超過 %<PRIdMAX>"
+msgstr "「%s」的值超過上限 %d"
 
 #: exec-cmd.c:392
 #, c-format
@@ -23695,72 +23410,57 @@ msgstr "無法將請求寫到遠端"
 
 #: fetch-object-info.c:75
 msgid "object-info capability is not enabled on the server"
-msgstr ""
+msgstr "伺服器未啟用 object-info 功能"
 
 #: fetch-object-info.c:94 transport-helper.c:799
-#, fuzzy
-#| msgid "--negotiate-only requires protocol v2"
 msgid "object-info requires protocol v2"
-msgstr "--negotiate-only 需要 v2 版協定"
+msgstr "object-info 需要 v2 版協定"
 
 #: fetch-object-info.c:104
-#, fuzzy, c-format
-#| msgid "short read (expected %<PRIuMAX> bytes, read %<PRIuMAX>)"
+#, c-format
 msgid "object-info: expected %<PRIuMAX> attributes, got %<PRIuMAX>"
-msgstr "讀取過短（預期有 %<PRIuMAX> 位元組，只讀到 %<PRIuMAX>）"
+msgstr "object-info：預期有 %<PRIuMAX> 個屬性，實際收到 %<PRIuMAX> 個"
 
 #: fetch-object-info.c:110
-#, fuzzy
-#| msgid "object-info: expected flush after arguments"
 msgid "object-info: unrequested 'size' attribute"
-msgstr "object-info：引數後預期要有 flush"
+msgstr "object-info：收到未要求的「size」屬性"
 
 #: fetch-object-info.c:112
-#, fuzzy
-#| msgid "object-info: expected flush after arguments"
 msgid "object-info: duplicate 'size' attribute"
-msgstr "object-info：引數後預期要有 flush"
+msgstr "object-info：「size」屬性重複"
 
 #: fetch-object-info.c:117
-#, fuzzy
-#| msgid "object-info: expected flush after arguments"
 msgid "object-info: unrequested 'type' attribute"
-msgstr "object-info：引數後預期要有 flush"
+msgstr "object-info：收到未要求的「type」屬性"
 
 #: fetch-object-info.c:119
-#, fuzzy
-#| msgid "object-info: expected flush after arguments"
 msgid "object-info: duplicate 'type' attribute"
-msgstr "object-info：引數後預期要有 flush"
+msgstr "object-info：「type」屬性重複"
 
 #: fetch-object-info.c:123
-#, fuzzy, c-format
-#| msgid "unknown variable '%s'"
+#, c-format
 msgid "object-info: unknown attribute '%s'"
-msgstr "未知變數 '%s'"
+msgstr "object-info：未知的屬性「%s」"
 
 #: fetch-object-info.c:132
-#, fuzzy, c-format
-#| msgid "short read (expected %<PRIuMAX> bytes, read %<PRIuMAX>)"
+#, c-format
 msgid "object-info: expected %<PRIuMAX> objects, got %<PRIuMAX>"
-msgstr "讀取過短（預期有 %<PRIuMAX> 位元組，只讀到 %<PRIuMAX>）"
+msgstr "object-info：預期有 %<PRIuMAX> 個物件，實際收到 %<PRIuMAX> 個"
 
 #: fetch-object-info.c:139
-#, fuzzy, c-format
-#| msgid "object %s: expected type %s, found %s"
+#, c-format
 msgid "object-info: expected OID: %s, got %s"
-msgstr "物件 %s：應為類型 %s，卻是 %s"
+msgstr "object-info：預期的物件 ID 為 %s，實際收到 %s"
 
 #: fetch-object-info.c:177
 #, c-format
 msgid "object-info: object %s has invalid type '%s'"
-msgstr ""
+msgstr "object-info：物件 %s 的類型「%s」無效"
 
 #: fetch-object-info.c:187
-#, fuzzy, c-format
-#| msgid "object-info: expected flush after arguments"
+#, c-format
 msgid "object-info: expected flush after %<PRIuMAX> objects"
-msgstr "object-info：引數後預期要有 flush"
+msgstr "object-info：預期在 %<PRIuMAX> 個物件之後收到 flush"
 
 #: fetch-pack.c:130
 #, c-format
@@ -24120,10 +23820,9 @@ msgid "no config key given for --config-env\n"
 msgstr "未傳入設定鍵至 --config-env\n"
 
 #: git.c:308
-#, fuzzy, c-format
-#| msgid "no directory given for '%s' option\n"
+#, c-format
 msgid "no file given for '%s' option\n"
-msgstr "未傳入目錄至「%s」選項\n"
+msgstr "未為「%s」選項指定檔案\n"
 
 #: git.c:344
 #, c-format
@@ -24716,14 +24415,12 @@ msgid "name consists only of disallowed characters: %s"
 msgstr "姓名中僅包含停用字元：%s"
 
 #: imap-send.c:57
-#, fuzzy
-#| msgid ""
-#| "git imap-send [-v] [-q] [--[no-]curl] [(--folder|-f) <folder>] < <mbox>"
 msgid ""
 "git imap-send [-v] [-q] [--[no-]curl] [--[no-]draft] [(--folder|-f) "
 "<folder>] < <mbox>"
 msgstr ""
-"git imap-send [-v] [-q] [--[no-]curl] [(--folder|-f) <folder>] < <mbox>"
+"git imap-send [-v] [-q] [--[no-]curl] [--[no-]draft] [(--folder|-f) <folder>"
+"] < <mbox>"
 
 #: imap-send.c:1847
 msgid "no IMAP host specified"
@@ -24816,7 +24513,7 @@ msgstr "無法解析 %s 中的稀疏過濾器資料"
 
 #: list-objects-filter.c:849
 msgid "filter_oidset: only blob:limit filters are supported"
-msgstr ""
+msgstr "filter_oidset：僅支援 blob:limit 過濾器"
 
 #: list-objects.c:125
 #, c-format
@@ -24891,16 +24588,14 @@ msgid "failed to write loose object index %s"
 msgstr "寫入鬆散物件索引 %s 失敗"
 
 #: loose.c:290 loose.c:302
-#, fuzzy, c-format
-#| msgid "failed to write loose object index %s"
+#, c-format
 msgid "unable to read loose object index %s"
-msgstr "寫入鬆散物件索引 %s 失敗"
+msgstr "無法讀取鬆散物件索引 %s"
 
 #: loose.c:297
-#, fuzzy, c-format
-#| msgid "unable to open %s"
+#, c-format
 msgid "unable to lock %s"
-msgstr "不能開啟 %s"
+msgstr "無法鎖定 %s"
 
 #: ls-refs.c:188
 #, c-format
@@ -24921,10 +24616,9 @@ msgid "unable to format message: %s"
 msgstr "無法格式化訊息：%s"
 
 #: merge-ll.c:184
-#, fuzzy, c-format
-#| msgid "unable to open %s"
+#, c-format
 msgid "unable to close %s"
-msgstr "不能開啟 %s"
+msgstr "無法關閉 %s"
 
 #: merge-ll.c:438 merge-ll.c:468
 #, c-format
@@ -24937,10 +24631,9 @@ msgid "Could not parse object '%s'"
 msgstr "無法解析物件「%s」"
 
 #: merge-ort.c:1089
-#, fuzzy, c-format
-#| msgid "unordered stage entries for '%s'"
+#, c-format
 msgid "tree has duplicate entries for '%s'"
-msgstr "'%s' 的未排序暫存條目"
+msgstr "樹狀物件中有重複的「%s」項目"
 
 #: merge-ort.c:1885
 #, c-format
@@ -25483,10 +25176,9 @@ msgid "multi-pack-index large offset out of bounds"
 msgstr "多包索引的最大偏移超出邊界"
 
 #: midx.c:592
-#, fuzzy, c-format
-#| msgid "bad pack-int-id: %u (%u total packs)"
+#, c-format
 msgid "bad pack-int-id: %<PRIu32> (%<PRIu32> total packs)"
-msgstr "錯的 pack-int-id：%u（共有 %u 個包）"
+msgstr "無效的 pack-int-id：%<PRIu32>（共有 %<PRIu32> 個封裝）"
 
 #: midx.c:873
 #, c-format
@@ -25729,34 +25421,27 @@ msgid "unable to create '%s'"
 msgstr "不能建立 '%s'"
 
 #: object-file.c:1255
-#, fuzzy, c-format
-#| msgid "unable to write %s"
+#, c-format
 msgid "unable to write '%s'"
-msgstr "不能寫 %s"
+msgstr "無法寫入「%s」"
 
 #: object-file.c:1262
-#, fuzzy, c-format
-#| msgid "unable to open '%s'"
+#, c-format
 msgid "unable to close '%s'"
-msgstr "無法開啟「%s」"
+msgstr "無法關閉「%s」"
 
 #: object-file.c:1346
-#, fuzzy
-#| msgid "unable to open %s"
 msgid "unable to lock packfiles"
-msgstr "不能開啟 %s"
+msgstr "無法鎖定封裝檔案"
 
 #: object-file.c:1353
-#, fuzzy
-#| msgid "unable to create temporary object directory"
 msgid "unable to migrate temporary objects"
-msgstr "無法建立暫存物件目錄"
+msgstr "無法遷移暫存物件"
 
 #: object-file.c:1555
-#, fuzzy, c-format
-#| msgid "unable to create temporary object directory"
+#, c-format
 msgid "unable to create temporary object directory in %s"
-msgstr "無法建立暫存物件目錄"
+msgstr "無法在 %s 建立暫存物件目錄"
 
 #. TRANSLATORS: This is a line of ambiguous object
 #. output shown when we cannot look up or parse the
@@ -25992,10 +25677,9 @@ msgid "replacement %s not found for %s"
 msgstr "找不到 %2$s 的替代 %1$s"
 
 #: odb.c:359
-#, fuzzy, c-format
-#| msgid "local object %s is corrupt"
+#, c-format
 msgid "object %s is corrupt"
-msgstr "本機物件 %s 已損壞"
+msgstr "物件 %s 已損壞"
 
 #: odb.c:382 odb.c:436
 #, c-format
@@ -26014,7 +25698,7 @@ msgstr "%s 不是一個有效的 '%s' 物件"
 
 #: odb.c:777
 msgid "primary object source does not support generating packfiles"
-msgstr ""
+msgstr "主要物件來源不支援產生封裝檔案"
 
 #: odb/source-files.c:122
 msgid "unable to fdopen alternates lockfile"
@@ -26025,16 +25709,12 @@ msgid "unable to read alternates file"
 msgstr "無法讀取替代檔案"
 
 #: odb/source-files.c:158
-#, fuzzy
-#| msgid "unable to read alternates file"
 msgid "unable to write alternates file"
-msgstr "無法讀取替代檔案"
+msgstr "無法寫入 alternates 檔案"
 
 #: odb/source-files.c:163
-#, fuzzy
-#| msgid "unable to read alternates file"
 msgid "unable to commit alternates file"
-msgstr "無法讀取替代檔案"
+msgstr "無法提交 alternates 檔案的變更"
 
 #: odb/source-files.c:240
 #, c-format
@@ -26047,10 +25727,9 @@ msgid "unable to normalize alternate object path: %s"
 msgstr "無法規範化備用物件路徑：%s"
 
 #: odb/source-files.c:338
-#, fuzzy, c-format
-#| msgid "unable to read alternates file"
+#, c-format
 msgid "unable to read alternates file '%s'"
-msgstr "無法讀取替代檔案"
+msgstr "無法讀取 alternates 檔案「%s」"
 
 #: odb/source-files.c:387
 #, c-format
@@ -26063,22 +25742,17 @@ msgid ""
 msgstr "有太多無法取得的鬆散物件，執行「git prune」刪除它們。"
 
 #: odb/source-files.c:1112
-#, fuzzy, c-format
-#| msgid "pack-objects died"
+#, c-format
 msgid "pack-objects died of signal %d"
-msgstr "pack-objects 終止"
+msgstr "pack-objects 因訊號 %d 而終止"
 
 #: odb/source-files.c:1195
-#, fuzzy
-#| msgid "Could not spawn pack-objects"
 msgid "could not spawn pack-objects"
-msgstr "無法 spawn pack-objects 處理程序"
+msgstr "無法啟動 pack-objects 處理程序"
 
 #: odb/source-files.c:1214
-#, fuzzy
-#| msgid "fsck error in pack objects"
 msgid "error writing to pack-objects"
-msgstr "在打包物件中 fsck 檢查發生錯誤"
+msgstr "寫入 pack-objects 時發生錯誤"
 
 #: odb/source-loose.c:151
 #, c-format
@@ -26200,28 +25874,20 @@ msgid "invalid rev-index for pack '%s'"
 msgstr "「%s」封裝的修訂版索引 (rev-index) 無效"
 
 #: odb/transaction.c:13
-#, fuzzy
-#| msgid "reftable: transaction failure: %s"
 msgid "object database transaction already pending"
-msgstr "引用表：事務失敗：%s"
+msgstr "已有物件資料庫事務待處理"
 
 #: odb/transaction.h:128
-#, fuzzy
-#| msgid "failed to commit ref transaction: %s"
 msgid "failed to start object transaction"
-msgstr "無法提交引用事務：%s"
+msgstr "無法開始物件事務"
 
 #: odb/transaction.h:149
-#, fuzzy
-#| msgid "failed to commit ref transaction: %s"
 msgid "failed to commit object transaction"
-msgstr "無法提交引用事務：%s"
+msgstr "無法提交物件事務"
 
 #: odb/transaction.h:151
-#, fuzzy
-#| msgid "failed to begin ref transaction: %s"
 msgid "failed to finalize object transaction"
-msgstr "無法開始引用事務：%s"
+msgstr "無法完成物件事務"
 
 #: pack-bitmap-write.c:205
 #, c-format
@@ -26316,10 +25982,8 @@ msgid "could not open pack %s"
 msgstr "無法開啟封包 %s"
 
 #: pack-bitmap.c:527
-#, fuzzy
-#| msgid "could not find base MIDX '%s'"
 msgid "could not open bitmap for base MIDX"
-msgstr "無法找到基礎 MIDX「%s」"
+msgstr "無法開啟基礎 MIDX 的位圖"
 
 #: pack-bitmap.c:831
 msgid "corrupt bitmap lookup table: triplet position out of index"
@@ -26996,7 +26660,7 @@ msgstr "延後抓取已被停用；某些物件可能無法使用"
 msgid ""
 "too many nested lazy fetches (%d); is a promisor remote pointing at the "
 "repository itself?"
-msgstr ""
+msgstr "延後抓取的巢狀層數過多（%d）。是否有承諾者遠端指向版本庫本身？"
 
 #: promisor-remote.c:371
 #, c-format
@@ -27013,55 +26677,42 @@ msgstr "不支援「%2$s」組態中的「%1$s」欄位"
 msgid ""
 "invalid remote name '%s' before '=' sign in '%s' from "
 "promisor.acceptFromServerUrl config"
-msgstr ""
+msgstr "promisor.acceptFromServerUrl 設定值「%2$s」中，等號前的遠端名稱「%1$s」無效"
 
 #: promisor-remote.c:755 promisor-remote.c:766
 #, c-format
 msgid ""
 "invalid url pattern '%s' in '%s' from promisor.acceptFromServerUrl config"
-msgstr ""
+msgstr "promisor.acceptFromServerUrl 設定值「%2$s」中的 URL 模式「%1$s」無效"
 
 #: promisor-remote.c:892
-#, fuzzy, c-format
-#| msgid ""
-#| "server advertised a promisor remote without a name or URL: '%s', ignoring "
-#| "this remote"
+#, c-format
 msgid ""
 "couldn't generate a valid remote name from advertised url '%s', ignoring "
 "this remote"
-msgstr "伺服器公告了一個沒有名稱或 URL 的承諾者遠端：「%s」，將忽略此遠端"
+msgstr "無法從宣告的 URL「%s」產生有效的遠端名稱，將忽略此遠端"
 
 #: promisor-remote.c:900
-#, fuzzy, c-format
-#| msgid ""
-#| "known remote named '%s' but with URL '%s' instead of '%s', ignoring this "
-#| "remote"
+#, c-format
 msgid ""
 "generated remote name '%s' from advertised url '%s' is invalid, ignoring "
 "this remote"
-msgstr "已知名為「%s」的遠端，但其 URL 為「%s」而非「%s」，將忽略此遠端"
+msgstr "從宣告的 URL「%2$s」產生的遠端名稱「%1$s」無效，將忽略此遠端"
 
 #: promisor-remote.c:915
-#, fuzzy, c-format
-#| msgid ""
-#| "known remote named '%s' but with URL '%s' instead of '%s', ignoring this "
-#| "remote"
+#, c-format
 msgid "couldn't normalize advertised url '%s', ignoring this remote"
-msgstr "已知名為「%s」的遠端，但其 URL 為「%s」而非「%s」，將忽略此遠端"
+msgstr "無法正規化宣告的 URL「%s」，將忽略此遠端"
 
 #: promisor-remote.c:955
-#, fuzzy, c-format
-#| msgid "accepted promisor remote '%s' not found"
+#, c-format
 msgid "Auto-creating promisor remote '%s' for URL '%s'\n"
-msgstr "找不到接受的承諾者遠端「%s」"
+msgstr "正在為 URL「%2$s」自動建立承諾者遠端「%1$s」\n"
 
 #: promisor-remote.c:1020
-#, fuzzy, c-format
-#| msgid ""
-#| "known remote named '%s' but with URL '%s' instead of '%s', ignoring this "
-#| "remote"
+#, c-format
 msgid "too many remotes accepted with name like '%s-X', ignoring this remote"
-msgstr "已知名為「%s」的遠端，但其 URL 為「%s」而非「%s」，將忽略此遠端"
+msgstr "已接受的遠端中，名稱形如「%s-X」的遠端太多，將忽略此遠端"
 
 #: promisor-remote.c:1097
 #, c-format
@@ -27246,7 +26897,7 @@ msgstr "無法列舉多出來的近期物件"
 #: read-cache.c:102
 #, c-format
 msgid "index entry path is too long (%<PRIuMAX> bytes)"
-msgstr ""
+msgstr "索引項目的路徑過長（%<PRIuMAX> 位元組）"
 
 #: read-cache.c:782
 #, c-format
@@ -27455,17 +27106,14 @@ msgstr ""
 "或者您可以用 'git rebase --abort' 終止重定基底。\n"
 
 #: rebase-interactive.c:36
-#, fuzzy
-#| msgid ""
-#| "unrecognized setting %s for option rebase.missingCommitsCheck. Ignoring."
 msgid "missing value for option rebase.missingCommitsCheck. Ignoring."
-msgstr "選項 rebase.missingCommitsCheck 的值 %s 不認識。已忽略。"
+msgstr "選項 rebase.missingCommitsCheck 缺少值。已忽略。"
 
 #: rebase-interactive.c:46
 #, c-format
 msgid ""
 "unrecognized setting %s for option rebase.missingCommitsCheck. Ignoring."
-msgstr "選項 rebase.missingCommitsCheck 的值 %s 不認識。已忽略。"
+msgstr "無法辨識 rebase.missingCommitsCheck 的設定值「%s」，已忽略。"
 
 #: rebase-interactive.c:55
 msgid ""
@@ -27626,7 +27274,7 @@ msgstr "%%(%.*s) 不取引數"
 #: ref-filter.c:275
 #, c-format
 msgid "unrecognized %%(%.*s) argument: %s"
-msgstr "不認識的 %%(%.*s) 引數：%s"
+msgstr "無法辨識 %%(%.*s) 的引數：%s"
 
 #: ref-filter.c:388
 #, c-format
@@ -27636,7 +27284,7 @@ msgstr "期望的格式：%%(color:<顏色>)"
 #: ref-filter.c:390
 #, c-format
 msgid "unrecognized color: %%(color:%s)"
-msgstr "不認識的顏色：%%(color:%s)"
+msgstr "無法辨識顏色：%%(color:%s)"
 
 #: ref-filter.c:412
 #, c-format
@@ -27696,17 +27344,17 @@ msgstr "期望的格式：%%(align:<寬度>,<位置>)"
 #: ref-filter.c:843
 #, c-format
 msgid "unrecognized position:%s"
-msgstr "不認識的位置：%s"
+msgstr "無法辨識位置：%s"
 
 #: ref-filter.c:850
 #, c-format
 msgid "unrecognized width:%s"
-msgstr "不認識的寬度：%s"
+msgstr "無法辨識寬度：%s"
 
 #: ref-filter.c:859
 #, c-format
 msgid "unrecognized %%(%s) argument: %s"
-msgstr "不認識的 %%(%s) 參數：%s"
+msgstr "無法辨識 %%(%s) 的引數：%s"
 
 #: ref-filter.c:867
 #, c-format
@@ -28394,12 +28042,12 @@ msgstr "提供了一個以上的 uploadpack，使用第一個"
 #: remote.c:610
 #, c-format
 msgid "unrecognized followRemoteHEAD value '%s' ignored"
-msgstr "已經忽略不認識的「%s」數值"
+msgstr "無法辨識 followRemoteHEAD 的設定值「%s」，已忽略"
 
 #: remote.c:784
 #, c-format
 msgid "unrecognized value transfer.credentialsInUrl: '%s'"
-msgstr "數值 transfer.credentialsInUrl 不認識：「%s」"
+msgstr "無法辨識 transfer.credentialsInUrl 的設定值：「%s」"
 
 #: remote.c:800 remote.c:802
 #, c-format
@@ -28620,10 +28268,9 @@ msgstr[0] "您的分支落後 '%s' 共 %d 個提交，並且可以快轉。\n"
 
 #  譯者：請維持前導空格
 #: remote.c:2508
-#, fuzzy, c-format
-#| msgid "  (use \"git pull\" to update your local branch)\n"
+#, c-format
 msgid "  (use \"git pull %s %s\" to update your local branch)\n"
-msgstr "  （使用 \"git pull\" 來更新您的本機分支）\n"
+msgstr "  （使用 \"git pull %s %s\" 更新您的本機分支）\n"
 
 #  譯者：請維持前導空格
 #: remote.c:2512
@@ -28644,14 +28291,11 @@ msgstr[0] ""
 
 #  譯者：請維持前導空格
 #: remote.c:2527
-#, fuzzy, c-format
-#| msgid ""
-#| "  (use \"git pull\" if you want to integrate the remote branch with "
-#| "yours)\n"
+#, c-format
 msgid ""
 "  (use \"git pull %s %s\" if you want to integrate the remote branch with "
 "yours)\n"
-msgstr "  （使用「git pull」來將遠端分支整合進您的分支）\n"
+msgstr "  （若要將遠端分支整合到您的分支，請使用「git pull %s %s」）\n"
 
 #  譯者：請維持前導空格
 #: remote.c:2531
@@ -28811,10 +28455,9 @@ msgid "'%s' is not a valid commit-ish for %s"
 msgstr "「%s」不是 %s 有效的提交指示元"
 
 #: replay.c:47
-#, fuzzy, c-format
-#| msgid "'%s' does not point to a commit"
+#, c-format
 msgid "'%s' does not point to a commit for %s"
-msgstr "'%s' 沒有指向一個提交"
+msgstr "「%s」未指向 %s 所需的提交"
 
 #: replay.c:209
 #, c-format
@@ -28837,10 +28480,9 @@ msgid "all positive revisions given must be references"
 msgstr "提供的所有正向修訂集必須為引用"
 
 #: replay.c:341
-#, fuzzy, c-format
-#| msgid "fstat on %s failed"
+#, c-format
 msgid "merge of %s onto %s failed"
-msgstr "對 %s 呼叫 fstat 失敗"
+msgstr "將 %s 合併至 %s 失敗"
 
 #: replay.c:359
 #, c-format
@@ -28848,10 +28490,8 @@ msgid "commit %s became empty after replay"
 msgstr "提交 %s 重放之後變成空了"
 
 #: replay.c:418
-#, fuzzy
-#| msgid "'--ref' cannot be used with multiple revision ranges"
 msgid "'--linearize' cannot be used with multiple branches"
-msgstr "「--ref」不能與多個修訂版本範圍一起使用"
+msgstr "「--linearize」無法搭配多個分支使用"
 
 #: replay.c:426
 msgid "'--ref' cannot be used with multiple revision ranges"
@@ -28895,10 +28535,9 @@ msgid "Staged '%s' using previous resolution."
 msgstr "使用之前的解決方案暫存 '%s'。"
 
 #: rerere.c:756
-#, fuzzy, c-format
-#| msgid "could not parse log for '%s'"
+#, c-format
 msgid "could not copy resolution for '%s'"
-msgstr "無法解析「%s」的日誌"
+msgstr "無法複製「%s」的衝突解法"
 
 #: rerere.c:761
 #, c-format
@@ -28978,7 +28617,7 @@ msgstr "%s 存在但屬於符號連結"
 
 #: revision.c:2003
 msgid "--merge requires an ongoing merge, cherry-pick, revert or rebase"
-msgstr ""
+msgstr "只有正在執行 merge、cherry-pick、revert 或 rebase 時，才能使用 --merge"
 
 #: revision.c:2446
 #, c-format
@@ -30159,7 +29798,7 @@ msgstr ""
 
 #: sequencer.c:4905
 msgid "could not apply autostash; your changes are safe in the stash"
-msgstr ""
+msgstr "無法套用自動貯存的變更，您的變更已保留為貯存項目"
 
 #: sequencer.c:4909
 #, c-format
@@ -30422,10 +30061,9 @@ msgid "no path in gitfile: %s"
 msgstr "在 gitfile 中沒有路徑：%s"
 
 #: setup.c:944
-#, fuzzy, c-format
-#| msgid "Does not point to a valid commit '%s'"
+#, c-format
 msgid "gitfile does not point to a valid repository: %s"
-msgstr "沒有指向一個有效的提交 '%s'"
+msgstr "gitfile 未指向有效的版本庫：%s"
 
 #: setup.c:1157
 #, c-format
@@ -30448,10 +30086,9 @@ msgid "failed to stat '%*s%s%s'"
 msgstr "取得 '%*s%s%s' 狀態（stat）失敗"
 
 #: setup.c:1440 upload-pack.c:1360
-#, fuzzy, c-format
-#| msgid "safe.directory '%s' not absolute"
+#, c-format
 msgid "%s '%s' not absolute"
-msgstr "safe.directory「%s」不是絕對路徑"
+msgstr "%s「%s」不是絕對路徑"
 
 #: setup.c:1517 setup.c:2033
 #, c-format
@@ -30510,10 +30147,9 @@ msgid "unknown ref storage format: '%s'"
 msgstr "未知的引用儲存格式：「%s」"
 
 #: setup.c:2158
-#, fuzzy, c-format
-#| msgid "unknown ref storage format: '%s'"
+#, c-format
 msgid "unknown object storage format: '%s'"
-msgstr "未知的引用儲存格式：「%s」"
+msgstr "未知的物件儲存格式：「%s」"
 
 #: setup.c:2232
 #, c-format
@@ -30579,10 +30215,8 @@ msgid "re-init: ignored --initial-branch=%s"
 msgstr "re-init: 忽略 --initial-branch=%s"
 
 #: setup.c:2773
-#, fuzzy
-#| msgid "failed to find object %s"
 msgid "failed creating object database"
-msgstr "找不到物件 %s"
+msgstr "無法建立物件資料庫"
 
 #: setup.c:2789
 #, c-format
@@ -30599,28 +30233,24 @@ msgid "attempt to reinitialize repository with different hash"
 msgstr "嘗試以不同的雜湊值重新初始化版本庫"
 
 #: setup.c:2944
-#, fuzzy, c-format
-#| msgid "unknown ref storage format: '%s'"
+#, c-format
 msgid "unknown ref storage format specified via command line: '%s'"
-msgstr "未知的引用儲存格式：「%s」"
+msgstr "透過命令列指定的引用儲存格式未知：「%s」"
 
 #: setup.c:2949 setup.c:2954 setup.c:2962 setup.c:2967
-#, fuzzy, c-format
-#| msgid "unknown ref storage format: '%s'"
+#, c-format
 msgid "unknown ref storage format specified via %s: '%s'"
-msgstr "未知的引用儲存格式：「%s」"
+msgstr "透過 %s 指定的引用儲存格式未知：「%s」"
 
 #: setup.c:2999
-#, fuzzy, c-format
-#| msgid "unknown ref storage format: '%s'"
+#, c-format
 msgid "unknown object storage format specified via command line: '%s'"
-msgstr "未知的引用儲存格式：「%s」"
+msgstr "透過命令列指定的物件儲存格式未知：「%s」"
 
 #: setup.c:3004 setup.c:3012
-#, fuzzy, c-format
-#| msgid "unknown ref storage format: '%s'"
+#, c-format
 msgid "unknown object storage format specified via %s: '%s'"
-msgstr "未知的引用儲存格式：「%s」"
+msgstr "透過 %s 指定的物件儲存格式未知：「%s」"
 
 #: setup.c:3028
 msgid ""
@@ -30628,27 +30258,18 @@ msgid ""
 msgstr "嘗試以不同的引用儲存格式重新初始化版本庫"
 
 #: setup.c:3032
-#, fuzzy
-#| msgid ""
-#| "attempt to reinitialize repository with different reference storage format"
 msgid ""
 "attempt to reinitialize repository with different reference storage payload"
-msgstr "嘗試以不同的引用儲存格式重新初始化版本庫"
+msgstr "重新初始化版本庫時，引用儲存後端的附加設定必須與原設定相同"
 
 #: setup.c:3034
-#, fuzzy
-#| msgid ""
-#| "attempt to reinitialize repository with different reference storage format"
 msgid "attempt to reinitialize repository with different object storage format"
-msgstr "嘗試以不同的引用儲存格式重新初始化版本庫"
+msgstr "嘗試以不同的物件儲存格式重新初始化版本庫"
 
 #: setup.c:3038
-#, fuzzy
-#| msgid ""
-#| "attempt to reinitialize repository with different reference storage format"
 msgid ""
 "attempt to reinitialize repository with different object storage payload"
-msgstr "嘗試以不同的引用儲存格式重新初始化版本庫"
+msgstr "重新初始化版本庫時，物件儲存後端的附加設定必須與原設定相同"
 
 #: setup.c:3075 setup.c:3078
 #, c-format
@@ -30656,10 +30277,9 @@ msgid "%s already exists"
 msgstr "%s 已經存在"
 
 #: sideband.c:78
-#, fuzzy, c-format
-#| msgid "unrecognized value for '%s': '%s'"
+#, c-format
 msgid "unrecognized value for '%s': '%.*s'"
-msgstr "無法辨識「%s」的值：「%s」"
+msgstr "無法辨識「%s」的值：「%.*s」"
 
 #: sparse-index.c:425
 #, c-format
@@ -30967,10 +30587,9 @@ msgstr ""
 "'%s'\n"
 
 #: submodule.c:2653
-#, fuzzy, c-format
-#| msgid "could not start ls-files in .."
+#, c-format
 msgid "could not start ls-files in %s"
-msgstr "無法在 .. 中啟動 ls-files"
+msgstr "無法在 %s 中啟動 ls-files"
 
 #: submodule.c:2692
 #, c-format
@@ -31081,10 +30700,8 @@ msgid "could not find MIDX with checksum %s"
 msgstr "找不到總和檢查碼為 %s 的 MIDX"
 
 #: t/helper/test-read-midx.c:95
-#, fuzzy
-#| msgid "failed to load pack entry for oid[%d] = %s"
 msgid "failed to load pack entry"
-msgstr "為 oid[%d] = %s 載入包條目失敗"
+msgstr "無法載入封裝項目"
 
 #: t/helper/test-read-midx.c:139
 msgid "could not determine MIDX preferred pack"
@@ -31278,10 +30895,8 @@ msgid "%s also locked %s"
 msgstr "%s 也鎖定了 %s"
 
 #: transport-helper.c:492
-#, fuzzy
-#| msgid "can't dup helper output fd"
 msgid "could not dup helper output fd"
-msgstr "無法再製協助工具輸出檔案句柄"
+msgstr "無法複製輔助程式輸出的檔案描述子"
 
 #: transport-helper.c:521
 msgid "couldn't run fast-import"
@@ -31385,10 +31000,9 @@ msgid "error while running fast-export"
 msgstr "執行 fast-export 時發生錯誤"
 
 #: transport-helper.c:1201
-#, fuzzy, c-format
-#| msgid "could not set '%s' to '%s'"
+#, c-format
 msgid "could not rename '%s' to '%s'"
-msgstr "無法將「%s」設為「%s」"
+msgstr "無法將「%s」重新命名為「%s」"
 
 #: transport-helper.c:1219
 #, c-format
@@ -31472,10 +31086,8 @@ msgid "server options require protocol version 2 or later"
 msgstr "服務端選項需要版本 2 協定或更高"
 
 #: transport.c:475
-#, fuzzy
-#| msgid "server does not support wait-for-done"
 msgid "remote does not support object-info"
-msgstr "伺服器不支援「等待完成」(wait-for-done) 功能"
+msgstr "遠端不支援 object-info"
 
 #: transport.c:537
 msgid "server does not support wait-for-done"
@@ -31553,28 +31165,22 @@ msgid "operation not supported by protocol"
 msgstr "協定不支援該動作"
 
 #: tree-verify.c:119
-#, fuzzy, c-format
-#| msgid "missing %s %s"
+#, c-format
 msgid "missing %s object %s"
-msgstr "缺少 %s %s"
+msgstr "缺少 %s 物件 %s"
 
 #: tree-verify.c:120
-#, fuzzy, c-format
-#| msgid "unable to parse object: %s"
+#, c-format
 msgid "unable to read %s object %s"
-msgstr "不能解析物件：%s"
+msgstr "無法讀取 %s 物件 %s"
 
 #: tree-verify.c:290
-#, fuzzy
-#| msgid "pack exceeds maximum allowed size"
 msgid "exceeded maximum allowed tree depth"
-msgstr "包超過了最大允許值"
+msgstr "超出樹狀物件允許的最大深度"
 
 #: tree-verify.c:414
-#, fuzzy
-#| msgid "Verifying commits in commit graph"
 msgid "cycle detected in incoming commit graph"
-msgstr "正在驗證提交圖中的提交"
+msgstr "在傳入的提交圖中偵測到循環"
 
 #: tree-walk.c:25
 msgid "too-short tree object"
@@ -31906,24 +31512,12 @@ msgid "warning: "
 msgstr "警告: "
 
 #: usage.c:389
-#, fuzzy, c-format
-#| msgid "'%s' filter reported error"
+#, c-format
 msgid "'%s' will be removed soon.\n"
-msgstr "「%s」過濾器回報錯誤"
+msgstr "「%s」即將移除。\n"
 
 #: usage.c:395
-#, fuzzy, c-format
-#| msgid ""
-#| "If you still use this command, here's what you can do:\n"
-#| "\n"
-#| "- read https://git-scm.com/docs/BreakingChanges.html\n"
-#| "- check if anyone has discussed this on the mailing\n"
-#| "  list and if they came up with something that can\n"
-#| "  help you: https://lore.kernel.org/git/?q=%s\n"
-#| "- send an email to <git@vger.kernel.org> to let us\n"
-#| "  know that you still use this command and were unable\n"
-#| "  to determine a suitable replacement\n"
-#| "\n"
+#, c-format
 msgid ""
 "If you need a replacement:\n"
 "\n"
@@ -31936,14 +31530,14 @@ msgid ""
 "  suggestions by others do not work for you.\n"
 "\n"
 msgstr ""
-"如果您仍然使用此命令，以下是您可以採取的措施：\n"
+"如果您需要替代方案：\n"
 "\n"
-"- 閱讀 https://git-scm.com/docs/BreakingChanges.html\n"
-"- 確認是否有人在郵件列表上討論過這個問題，\n"
-"  以及他們是否有想出能幫助您的解決方案：\n"
+"- 閱讀 https://git-scm.com/docs/BreakingChanges.html。\n"
+"\n"
+"- 查看郵件論壇上其他人建議的替代方案：\n"
 "  https://lore.kernel.org/git/?q=%s\n"
-"- 寄送電子郵件至 <git@vger.kernel.org> 告知我們\n"
-"  您仍在使用此命令，且無法找到合適的替代方案\n"
+"\n"
+"- 只有在他人建議的方案都不適用時，才寄信至 <git@vger.kernel.org> 求助。\n"
 "\n"
 
 #: usage.c:405
@@ -32292,10 +31886,8 @@ msgstr "您有尚未合併的路徑。"
 
 #  譯者：請維持前導空格
 #: wt-status.c:1276
-#, fuzzy
-#| msgid "  (fix conflicts and run \"git revert --continue\")"
 msgid "  (fix conflicts and run \"git merge --continue\")"
-msgstr "  （解決衝突並執行 \"git revert --continue\"）"
+msgstr "  （解決衝突並執行「git merge --continue」）"
 
 #  譯者：請維持前導空格
 #: wt-status.c:1278
@@ -32308,10 +31900,8 @@ msgstr "所有衝突已解決但您仍處於合併中。"
 
 #  譯者：請維持前導空格
 #: wt-status.c:1285
-#, fuzzy
-#| msgid "  (use \"git merge --abort\" to abort the merge)"
 msgid "  (use \"git merge --continue\" to conclude the merge)"
-msgstr "  （使用 \"git merge --abort\" 終止合併）"
+msgstr "  （使用「git merge --continue」完成合併）"
 
 #: wt-status.c:1296
 msgid "You are in the middle of an am session."
@@ -32885,10 +32475,9 @@ msgstr ""
 "\n"
 
 #: git-send-email.perl:866
-#, fuzzy, perl-format
-#| msgid "No subject line in %s?"
+#, perl-format
 msgid "No 'Subject:' line in '%s'\n"
-msgstr "在 %s 中沒有標題行？"
+msgstr "「%s」中沒有「Subject:」行\n"
 
 #: git-send-email.perl:877
 #, perl-format

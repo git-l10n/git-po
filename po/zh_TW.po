@@ -32,7 +32,7 @@ msgstr ""
 "Project-Id-Version: Git\n"
 "Report-Msgid-Bugs-To: Git Mailing List <git@vger.kernel.org>\n"
 "POT-Creation-Date: 2026-12-02 14:04+0800\n"
-"PO-Revision-Date: 2026-12-04 06:16+0000\n"
+"PO-Revision-Date: 2026-12-04 07:01+0000\n"
 "Last-Translator: Yi-Jyun Pan <pan93412@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://weblate.slat.org/"
 "projects/git-po/git-cli/zh_Hant/>\n"
@@ -3109,7 +3109,7 @@ msgstr ""
 #: builtin/backfill.c:94 builtin/backfill.c:97
 #, c-format
 msgid "'%s' cannot be used with 'git backfill'"
-msgstr "「%s」不能與「git backfill」同時使用"
+msgstr "「%s」無法與「git backfill」同時使用"
 
 #: builtin/backfill.c:100
 msgid "cannot backfill with these filter options"
@@ -3526,7 +3526,7 @@ msgstr "%s 的取值缺少"
 #: builtin/blame.c:826 diff.c:467 diff.c:507 merge-ort.c:5502 transport.c:1131
 #, c-format
 msgid "unknown value for config '%s': %s"
-msgstr "設定「%s」的取值未知：%s"
+msgstr "組態項目「%s」的取值未知：%s"
 
 #: builtin/blame.c:901 builtin/merge-file.c:54 diff.c:5646
 msgid ""
@@ -5499,7 +5499,7 @@ msgstr "clean.requireForce 是 true 且未給定 -f 選項：拒絕清理"
 #: builtin/clone.c:173
 #, c-format
 msgid "info: Could not add alternate for '%s': %s\n"
-msgstr "info: 不能為「%s」新增一個備用：%s\n"
+msgstr "資訊：無法將「%s」的物件儲存區加入備用清單：%s\n"
 
 #: builtin/clone.c:274 builtin/diff.c:96 builtin/rm.c:144 grep.c:1959
 #: setup.c:197
@@ -5515,7 +5515,7 @@ msgstr "%s 存在且不是目錄"
 #: builtin/clone.c:310
 #, c-format
 msgid "'%s' is a symlink, refusing to clone with --local"
-msgstr "「%s」是符號連結，故不能使用 --local 拓製"
+msgstr "「%s」是符號連結，故無法使用 --local 拓製"
 
 #: builtin/clone.c:314
 #, c-format
@@ -5579,7 +5579,7 @@ msgstr "遠端沒有傳送所有必需的物件"
 #: builtin/clone.c:610
 #, c-format
 msgid "unable to update %s"
-msgstr "不能更新 %s"
+msgstr "無法更新 %s"
 
 #: builtin/clone.c:674
 msgid "failed to initialize sparse-checkout"
@@ -5591,7 +5591,7 @@ msgstr "遠端 HEAD 指向不存在的引用，無法簽出"
 
 #: builtin/clone.c:738
 msgid "unable to checkout working tree"
-msgstr "不能簽出工作區"
+msgstr "無法簽出工作區"
 
 #: builtin/clone.c:837
 msgid "unable to write parameters to config file"
@@ -5744,7 +5744,7 @@ msgstr "key=value"
 
 #: builtin/clone.c:1040
 msgid "set config inside the new repository"
-msgstr "在新版本庫中設定設定訊息"
+msgstr "在新版本庫中設定組態"
 
 #: builtin/clone.c:1042 builtin/fetch.c:2674 builtin/ls-remote.c:96
 #: builtin/pull.c:998 builtin/push.c:741 builtin/send-pack.c:199
@@ -5782,7 +5782,7 @@ msgstr "git clone [<options>] [--] <repo> [<dir>]"
 
 #: builtin/clone.c:1072
 msgid "Too many arguments."
-msgstr "太多參數。"
+msgstr "太多引數。"
 
 #: builtin/clone.c:1076 scalar.c:488
 msgid "You must specify a repository to clone."
@@ -5877,7 +5877,7 @@ msgstr "本機拓製會忽略 --filter。請改用 file:// 協定。"
 
 #: builtin/clone.c:1394 fetch-pack.c:1261 fetch-pack.c:1603
 msgid "source repository is shallow, reject to clone."
-msgstr "來源版本庫是淺版本庫 (shallow)。拒絕拓製。"
+msgstr "來源版本庫是淺版本庫，拒絕拓製。"
 
 #: builtin/clone.c:1396
 msgid "source repository is shallow, ignoring --local"
@@ -5937,7 +5937,7 @@ msgstr "git column [<選項>]"
 
 #: builtin/column.c:32
 msgid "lookup config vars"
-msgstr "尋找設定變數"
+msgstr "尋找組態變數"
 
 #: builtin/column.c:33 builtin/column.c:34
 msgid "layout to use"
@@ -5966,7 +5966,7 @@ msgstr "%s 不得為負數"
 
 #: builtin/column.c:58
 msgid "--command must be the first argument"
-msgstr "--command 必須是第一個參數"
+msgstr "--command 必須是第一個引數"
 
 #: builtin/commit-graph.c:19
 msgid ""
@@ -6001,7 +6001,7 @@ msgstr "儲存圖的物件目錄"
 
 #: builtin/commit-graph.c:73
 msgid "if the commit-graph is split, only verify the tip file"
-msgstr "如果提交圖被分割，只驗證頭一個檔案"
+msgstr "提交圖分層儲存時，只驗證末端層的檔案"
 
 #: builtin/commit-graph.c:94 builtin/commit-graph.c:291
 #, c-format
@@ -6044,7 +6044,7 @@ msgstr "開始遍歷所有引用"
 
 #: builtin/commit-graph.c:240
 msgid "scan pack-indexes listed by stdin for commits"
-msgstr "從標準輸入中的包索引檔案列表中掃描提交"
+msgstr "在標準輸入所列的封裝檔案索引中掃描提交"
 
 #: builtin/commit-graph.c:242
 msgid "start walk at commits listed by stdin"
@@ -6060,7 +6060,7 @@ msgstr "啟用已變更路徑的計算"
 
 #: builtin/commit-graph.c:249
 msgid "allow writing an incremental commit-graph file"
-msgstr "允許寫一個增量提交圖檔案"
+msgstr "允許寫入增量提交圖檔案"
 
 #: builtin/commit-graph.c:253
 msgid "maximum number of commits in a non-base split commit-graph"
@@ -6080,7 +6080,7 @@ msgstr "變更路徑的布隆過濾器要計算的最大量"
 
 #: builtin/commit-graph.c:280
 msgid "use at most one of --reachable, --stdin-commits, or --stdin-packs"
-msgstr "不能同時使用 --reachable、--stdin-commits 或 --stdin-packs"
+msgstr "--reachable、--stdin-commits 和 --stdin-packs 最多只能指定一個"
 
 #: builtin/commit-graph.c:313
 msgid "Collecting commits from input"
@@ -6245,7 +6245,7 @@ msgstr "參數 --include/--only 不跟路徑沒有意義。"
 
 #: builtin/commit.c:403
 msgid "unable to create temporary index"
-msgstr "不能建立暫時索引"
+msgstr "無法建立暫時索引"
 
 #: builtin/commit.c:412
 msgid "interactive add failed"
@@ -6257,19 +6257,19 @@ msgstr "無法更新暫時索引"
 
 #: builtin/commit.c:430
 msgid "Failed to update main cache tree"
-msgstr "不能更新樹的主快取"
+msgstr "無法更新樹的主快取"
 
 #: builtin/commit.c:520
 msgid "cannot do a partial commit during a merge."
-msgstr "在合併過程中不能做部分提交。"
+msgstr "在合併過程中無法執行部分提交。"
 
 #: builtin/commit.c:522
 msgid "cannot do a partial commit during a cherry-pick."
-msgstr "在揀選過程中不能做部分提交。"
+msgstr "在揀選過程中無法執行部分提交。"
 
 #: builtin/commit.c:524
 msgid "cannot do a partial commit during a rebase."
-msgstr "在重定基底過程中不能做部分提交。"
+msgstr "在重定基底過程中無法執行部分提交。"
 
 #: builtin/commit.c:532
 msgid "cannot read the index"
@@ -6277,7 +6277,7 @@ msgstr "無法讀取索引"
 
 #: builtin/commit.c:551
 msgid "unable to write temporary index file"
-msgstr "無法寫暫時索引檔案"
+msgstr "無法寫入暫存索引檔案"
 
 #: builtin/commit.c:650
 #, c-format
@@ -6464,11 +6464,11 @@ msgstr "無效的未追蹤檔案參數「%s」"
 
 #: builtin/commit.c:1298
 msgid "You are in the middle of a merge -- cannot reword."
-msgstr "正在合併中——不能改寫說明。"
+msgstr "正在合併中——無法改寫說明。"
 
 #: builtin/commit.c:1300
 msgid "You are in the middle of a cherry-pick -- cannot reword."
-msgstr "正在揀選中——不能改寫說明。"
+msgstr "正在揀選中——無法改寫說明。"
 
 #: builtin/commit.c:1303
 #, c-format
@@ -6516,11 +6516,11 @@ msgstr "以簡潔的格式顯示狀態"
 
 #: builtin/commit.c:1552 builtin/commit.c:1752
 msgid "show branch information"
-msgstr "顯示分支訊息"
+msgstr "顯示分支資訊"
 
 #: builtin/commit.c:1554
 msgid "show stash information"
-msgstr "顯示貯存區訊息"
+msgstr "顯示貯存區資訊"
 
 #: builtin/commit.c:1556 builtin/commit.c:1754
 msgid "compute full ahead/behind values"
@@ -6545,7 +6545,7 @@ msgstr "條目以 NUL 字元結尾"
 
 #: builtin/commit.c:1571 builtin/commit.c:1770
 msgid "show untracked files, optional modes: all, normal, no. (Default: all)"
-msgstr "顯示未追蹤的檔案，「模式」的可選參數：all、normal、no。（預設值：all）"
+msgstr "顯示未追蹤的檔案，「模式」的可選值：all、normal、no。（預設值：all）"
 
 #: builtin/commit.c:1580
 msgid ""
@@ -6563,8 +6563,7 @@ msgstr "何時"
 msgid ""
 "ignore changes to submodules, optional when: all, dirty, untracked. "
 "(Default: all)"
-msgstr ""
-"忽略子模組的更改，「何時」的可選參數：all、dirty、untracked。（預設值：all）"
+msgstr "忽略子模組的更改，「何時」的可選值：all、dirty、untracked。（預設值：all）"
 
 #: builtin/commit.c:1593
 msgid "list untracked files in columns"
@@ -6580,7 +6579,7 @@ msgstr "檢測重新命名，可以設定索引相似度"
 
 #: builtin/commit.c:1619
 msgid "Unsupported combination of ignored and untracked-files arguments"
-msgstr "不支援已忽略和未追蹤檔案參數的組合"
+msgstr "不支援已忽略和未追蹤檔案引數的組合"
 
 #: builtin/commit.c:1704
 msgid "suppress summary after successful commit"
@@ -6829,27 +6828,27 @@ msgstr ""
 
 #: builtin/config.c:68
 msgid "Config file location"
-msgstr "設定檔案位置"
+msgstr "組態檔案位置"
 
 #: builtin/config.c:69
 msgid "use global config file"
-msgstr "使用全域設定檔案"
+msgstr "使用全域級別的組態檔案"
 
 #: builtin/config.c:70
 msgid "use system config file"
-msgstr "使用系統級設定檔案"
+msgstr "使用系統級別的組態檔案"
 
 #: builtin/config.c:71
 msgid "use repository config file"
-msgstr "使用版本庫級設定檔案"
+msgstr "使用版本庫級別的組態檔案"
 
 #: builtin/config.c:72
 msgid "use per-worktree config file"
-msgstr "使用工作區級別的設定檔案"
+msgstr "使用工作區級別的組態檔案"
 
 #: builtin/config.c:73 builtin/gc.c:1721 builtin/gc.c:1787
 msgid "use given config file"
-msgstr "使用指定的設定檔案"
+msgstr "使用指定的組態檔案"
 
 #: builtin/config.c:74
 msgid "blob-id"
@@ -6857,7 +6856,7 @@ msgstr "資料物件 ID"
 
 #: builtin/config.c:74
 msgid "read config from given blob object"
-msgstr "從提供的資料物件讀取設定"
+msgstr "從提供的資料物件讀取組態"
 
 #: builtin/config.c:102
 msgid "Type"
@@ -6909,13 +6908,13 @@ msgstr "只顯示變數名"
 
 #: builtin/config.c:115
 msgid "show origin of config (file, standard input, blob, command line)"
-msgstr "顯示設定的來源（檔案、標準輸入、資料物件，或命令列）"
+msgstr "顯示組態的來源（檔案、標準輸入、資料物件，或命令列）"
 
 #: builtin/config.c:116
 msgid "show scope of config (worktree, local, global, system, command)"
 msgstr ""
-"顯示設定檔的作用域 (工作區 worktree、本機 local、全域 global、系統 system、指"
-"令 command)"
+"顯示組態的作用域（工作區 worktree、本機 local、全域 global、系統 system、指"
+"令 command）"
 
 #: builtin/config.c:117
 msgid "show config keys in addition to their values"
@@ -6933,12 +6932,12 @@ msgstr "一次只能一個類型"
 #: builtin/config.c:207
 #, c-format
 msgid "wrong number of arguments, should be %d"
-msgstr "錯誤的參數個數，應該為 %d 個"
+msgstr "錯誤的引數個數，應該為 %d 個"
 
 #: builtin/config.c:209
 #, c-format
 msgid "wrong number of arguments, should be from %d to %d"
-msgstr "錯誤的參數個數，應該為從 %d 個到 %d 個"
+msgstr "錯誤的引數個數，應該為從 %d 個到 %d 個"
 
 #: builtin/config.c:221 builtin/config.c:225
 #, c-format
@@ -6968,7 +6967,7 @@ msgstr "無效模式：%s"
 #: builtin/config.c:621
 #, c-format
 msgid "failed to format default config value: %s"
-msgstr "格式化預設設定值失敗：%s"
+msgstr "格式化預設組態值失敗：%s"
 
 #: builtin/config.c:691
 #, c-format
@@ -6985,11 +6984,11 @@ msgstr "不在 git 版本庫中"
 
 #: builtin/config.c:818
 msgid "writing to stdin is not supported"
-msgstr "不支援寫到標準輸入"
+msgstr "不支援寫進標準輸入"
 
 #: builtin/config.c:821
 msgid "writing config blobs is not supported"
-msgstr "不支援寫到設定資料物件"
+msgstr "不支援寫入組態資料物件"
 
 #: builtin/config.c:919
 #, c-format
@@ -7008,7 +7007,7 @@ msgstr ""
 
 #: builtin/config.c:939
 msgid "only one config file at a time"
-msgstr "一次只能有一個設定檔案"
+msgstr "一次只能有一個組態檔案"
 
 #: builtin/config.c:945
 msgid "--local can only be used inside a git repository"
@@ -7032,8 +7031,8 @@ msgid ""
 "extension worktreeConfig is enabled. Please read \"CONFIGURATION FILE\"\n"
 "section in \"git help worktree\" for details"
 msgstr ""
-"不能和多個工作區一起使用 --worktree，除非啟用 worktreeConfig 設定擴充部分。\n"
-"詳情請閱讀「git help worktree」的「CONFIGURATION FILE」小節"
+"無法和多個工作區一起使用 --worktree，除非啟用 worktreeConfig 組態擴充功能。\n"
+"詳細資訊請閱讀「git help worktree」的〈CONFIGURATION FILE〉小節"
 
 #: builtin/config.c:1046 builtin/config.c:1091 builtin/config.c:1146
 #: builtin/config.c:1389
@@ -7047,11 +7046,11 @@ msgstr "查詢時引用 include 指令遞迴尋找"
 #: builtin/config.c:1064 builtin/config.c:1504
 #, c-format
 msgid "unable to read config file '%s'"
-msgstr "無法讀取設定檔案「%s」"
+msgstr "無法讀取組態檔案「%s」"
 
 #: builtin/config.c:1067 builtin/config.c:1507
 msgid "error processing config file(s)"
-msgstr "處理設定檔案發生錯誤"
+msgstr "處理組態檔案發生錯誤"
 
 #: builtin/config.c:1084
 msgid "Filter options"
@@ -7161,7 +7160,7 @@ msgstr "不支援編輯資料物件"
 #: builtin/config.c:1314
 #, c-format
 msgid "cannot create configuration file %s"
-msgstr "不能建立設定檔案 %s"
+msgstr "無法建立組態檔案 %s"
 
 #: builtin/config.c:1373
 msgid "Action"
@@ -7217,11 +7216,11 @@ msgstr "開啟一個編輯器"
 
 #: builtin/config.c:1386
 msgid "find the color configured: slot [<default>]"
-msgstr "獲得設定的顏色：設定 [<預設值>]"
+msgstr "獲得設定的顏色：欄位 [<預設值>]"
 
 #: builtin/config.c:1387
 msgid "find the color setting: slot [<stdout-is-tty>]"
-msgstr "獲得顏色設定：設定 [<stdout-is-tty>]"
+msgstr "獲得顏色組態：欄位 [<stdout-is-tty>]"
 
 #: builtin/config.c:1391
 msgid "with --get, use default value when missing entry"
@@ -7381,12 +7380,12 @@ msgstr "找到 %i 個標籤；在 %s 放棄搜尋\n"
 #: builtin/describe.c:536
 #, c-format
 msgid "cannot search for blob '%s' on an unborn branch"
-msgstr "不能在未誕生的分支上搜尋資料物件「%s」"
+msgstr "無法在未誕生的分支上搜尋資料物件「%s」"
 
 #: builtin/describe.c:558
 #, c-format
 msgid "blob '%s' not reachable from HEAD"
-msgstr "從 HEAD 無法到達資料物件「%s」"
+msgstr "資料物件「%s」不在 HEAD 的可達範圍內"
 
 #: builtin/describe.c:568
 #, c-format
@@ -7820,7 +7819,7 @@ msgstr "標籤 %s 在不支援的物件上；使用 --tag-of-filtered-object=<mo
 
 #: builtin/fast-export.c:991
 msgid "cannot export nested tags unless --mark-tags is specified."
-msgstr "除非指定 --mark-tags，否則不能匯出巢狀標籤。"
+msgstr "除非指定 --mark-tags，否則無法匯出巢狀標籤。"
 
 #: builtin/fast-export.c:1047
 #, c-format
@@ -7862,7 +7861,7 @@ msgstr "物件未找到：%s"
 #: builtin/fast-export.c:1256
 #, c-format
 msgid "not a commit? can't happen: %s"
-msgstr "不是提交？不能發生：%s"
+msgstr "不是提交？這不可能發生：%s"
 
 #: builtin/fast-export.c:1261
 #, c-format
@@ -7871,7 +7870,7 @@ msgstr "物件 %s 已有標記"
 
 #: builtin/fast-export.c:1302
 msgid "--anonymize-map token cannot be empty"
-msgstr "--anonymize-map 的鍵不能空白"
+msgstr "--anonymize-map 的鍵不得為空"
 
 #: builtin/fast-export.c:1325
 msgid "show progress after <n> objects"
@@ -7992,7 +7991,7 @@ msgstr "無法寫入保留檔案"
 
 #: builtin/fast-import.c:852
 msgid "cannot store pack file"
-msgstr "無法儲存包檔案"
+msgstr "無法儲存封裝檔案"
 
 #: builtin/fast-import.c:856
 msgid "cannot store index file"
@@ -8039,7 +8038,7 @@ msgstr "%s 中有損壞的模式"
 
 #: builtin/fast-import.c:1447
 msgid "root cannot be a non-directory"
-msgstr "根不能不是目錄"
+msgstr "根必須是目錄"
 
 #: builtin/fast-import.c:1470 builtin/fast-import.c:1624
 msgid "empty path component found in input"
@@ -8047,7 +8046,7 @@ msgstr "輸入中有空的路徑部分"
 
 #: builtin/fast-import.c:1472
 msgid "non-directories cannot have subtrees"
-msgstr "非目錄者不能有子樹"
+msgstr "只有目錄可以包含子樹"
 
 #: builtin/fast-import.c:1670
 #, c-format
@@ -8062,13 +8061,13 @@ msgstr "分支 %s 缺少提交。"
 #: builtin/fast-import.c:1700
 #, c-format
 msgid "not updating %s (new tip %s does not contain %s)"
-msgstr "沒有更新 %s（提示：%s 不包含 %s）"
+msgstr "未更新 %s（新的末端提交 %s 不包含 %s）"
 
 #: builtin/fast-import.c:1777 builtin/sparse-checkout.c:503 commit-graph.c:2113
 #: midx-write.c:1308 repack-midx.c:1002 sequencer.c:4538
 #, c-format
 msgid "unable to create leading directories of %s"
-msgstr "不能為 %s 建立先導目錄"
+msgstr "無法為 %s 建立先導目錄"
 
 #: builtin/fast-import.c:1783
 #, c-format
@@ -8083,7 +8082,7 @@ msgstr "無法寫入標記檔案 %s：%s"
 #: builtin/fast-import.c:1799 object-file.c:437
 #, c-format
 msgid "unable to write file %s"
-msgstr "無法寫檔案 %s"
+msgstr "無法寫入檔案 %s"
 
 #: builtin/fast-import.c:1945
 #, c-format
@@ -8203,7 +8202,7 @@ msgstr "SHA1 值後缺少空格：%s"
 #: builtin/fast-import.c:2444
 #, c-format
 msgid "Git links cannot be specified 'inline': %s"
-msgstr "Git 連結不能指定「inline」：%s"
+msgstr "Git 連結無法指定「inline」：%s"
 
 #: builtin/fast-import.c:2448
 #, c-format
@@ -8213,7 +8212,7 @@ msgstr "不是提交（而是 %s）：%s"
 #: builtin/fast-import.c:2457
 #, c-format
 msgid "directories cannot be specified 'inline': %s"
-msgstr "目錄不能指定「inline」：%s"
+msgstr "目錄無法指定「inline」：%s"
 
 #: builtin/fast-import.c:2475
 #, c-format
@@ -8236,7 +8235,7 @@ msgstr "分支中沒有路徑 %s"
 
 #: builtin/fast-import.c:2584
 msgid "can't add a note on empty branch."
-msgstr "不能在空分支上附加註記。"
+msgstr "無法在空分支上附加註記。"
 
 #: builtin/fast-import.c:2590 builtin/fast-import.c:2700
 #: builtin/fast-import.c:2767
@@ -8274,7 +8273,7 @@ msgstr "提交 %s 損壞"
 #: builtin/fast-import.c:2690
 #, c-format
 msgid "can't create a branch from itself: %s"
-msgstr "不能從分支自身建立分支：%s"
+msgstr "無法從分支自身建立分支：%s"
 
 #: builtin/fast-import.c:2804
 #, c-format
@@ -8420,7 +8419,7 @@ msgstr "預期「from」命令，卻收到「%s」"
 
 #: builtin/fast-import.c:3259
 msgid "can't tag an empty branch."
-msgstr "空分支上不能有標籤。"
+msgstr "無法為空分支建立標籤。"
 
 #: builtin/fast-import.c:3274 builtin/merge.c:371
 #, c-format
@@ -8524,12 +8523,12 @@ msgstr "%s：引數必須是非負整數"
 #: builtin/fast-import.c:3757
 #, c-format
 msgid "--depth cannot exceed %u"
-msgstr "--depth 不能超過 %u"
+msgstr "--depth 不得超過 %u"
 
 #: builtin/fast-import.c:3777
 #, c-format
 msgid "--cat-blob-fd cannot exceed %d"
-msgstr "--cat-blob-fd 不能超過 %d"
+msgstr "--cat-blob-fd 不得超過 %d"
 
 #: builtin/fast-import.c:3800
 msgid "expected format name:filename for submodule rewrite option"
@@ -8622,7 +8621,7 @@ msgstr "要求匯入串流以「done」命令結束"
 
 #: builtin/fast-import.c:4177 builtin/pack-objects.c:5195
 msgid "maximum size of each output pack file"
-msgstr "每個輸出包的最大尺寸"
+msgstr "每個輸出封裝檔案的大小上限"
 
 #: builtin/fast-import.c:4180
 msgid "maximum size of a blob that will be deltified"
@@ -8738,7 +8737,7 @@ msgstr "git fetch --all [<選項>]"
 
 #: builtin/fetch.c:161
 msgid "fetch.parallel cannot be negative"
-msgstr "fetch.parallel 不能為負數"
+msgstr "fetch.parallel 不得為負數"
 
 #: builtin/fetch.c:193
 msgid "missing value for 'fetch.followRemoteHEAD'"
@@ -8747,7 +8746,7 @@ msgstr "缺少「fetch.followRemoteHEAD」的值"
 #: builtin/fetch.c:202
 #, c-format
 msgid "unrecognized fetch.followRemoteHEAD value '%s' ignored"
-msgstr "無法辨識 fetch.followRemoteHEAD 的設定值「%s」，已忽略"
+msgstr "無法辨識 fetch.followRemoteHEAD 的值「%s」，已忽略"
 
 #: builtin/fetch.c:603
 msgid "couldn't find remote ref HEAD"
@@ -8782,7 +8781,7 @@ msgstr "[標籤更新]"
 #: builtin/fetch.c:1019 builtin/fetch.c:1066 builtin/fetch.c:1098
 #: builtin/fetch.c:1118
 msgid "unable to update local ref"
-msgstr "不能更新本機引用"
+msgstr "無法更新本機引用"
 
 #: builtin/fetch.c:1029
 msgid "would clobber existing tag"
@@ -8812,7 +8811,7 @@ msgstr "非快轉"
 #: sequencer.c:3634
 #, c-format
 msgid "cannot open '%s'"
-msgstr "不能開啟「%s」"
+msgstr "無法開啟「%s」"
 
 #: builtin/fetch.c:1236
 msgid ""
@@ -8820,7 +8819,7 @@ msgid ""
 "but that check has been disabled; to re-enable, use '--show-forced-updates'\n"
 "flag or run 'git config fetch.showForcedUpdates true'"
 msgstr ""
-"取得 (fetch) 動作通常會指示哪些分支發生了強制更新，但該檢查已被停用。\n"
+"抓取通常會指出哪些分支曾被強制更新，但這項檢查已停用。\n"
 "要重新啟用，請使用「--show-forced-updates」選項，或執行\n"
 "「git config fetch.showForcedUpdates true」"
 
@@ -8898,10 +8897,10 @@ msgid ""
 "will suppress the warning until the remote changes HEAD to something else."
 msgstr ""
 "執行「git remote set-head %s %s」以跟隨這項變更，或調整\n"
-"「remote.%s.followRemoteHEAD」或「fetch.followRemoteHEAD」設定變數，\n"
+"「remote.%s.followRemoteHEAD」或「fetch.followRemoteHEAD」組態變數，\n"
 "改用其他方式處理。\n"
 "\n"
-"使用以下設定\n"
+"採用以下組態\n"
 "\n"
 "    git config set remote.%s.followRemoteHEAD warn-if-not-%s\n"
 "\n"
@@ -8939,8 +8938,8 @@ msgid ""
 "some local refs could not be updated; try running\n"
 " 'git remote prune %s' to remove any old, conflicting branches"
 msgstr ""
-"一些本機引用不能被更新；嘗試執行\n"
-" 「git remote prune %s」來刪除舊的、有衝突的分支"
+"無法更新部分本機引用。請試著執行\n"
+"「git remote prune %s」移除發生衝突的舊分支"
 
 #: builtin/fetch.c:1892
 #, c-format
@@ -9040,7 +9039,7 @@ msgstr "抓取所有的標籤和關聯物件"
 
 #: builtin/fetch.c:2622
 msgid "do not fetch all tags (--no-tags)"
-msgstr "不抓取任何標籤(--no-tags)"
+msgstr "不抓取任何標籤（--no-tags）"
 
 #: builtin/fetch.c:2624
 msgid "number of submodules fetched in parallel"
@@ -9048,7 +9047,7 @@ msgstr "並行取得的子模組數量"
 
 #: builtin/fetch.c:2626
 msgid "modify the refspec to place all refs within refs/prefetch/"
-msgstr "修改引用規格 (refspec) 以便將所有引用 (refs) 放置在 refs/prefetch/ 中"
+msgstr "修改引用規格，將所有引用放在 refs/prefetch/ 下"
 
 #: builtin/fetch.c:2628 builtin/pull.c:966
 msgid "prune remote-tracking branches no longer on remote"
@@ -9104,7 +9103,7 @@ msgstr "在子模組路徑輸出的前面加上此目錄"
 msgid ""
 "default for recursive fetching of submodules (lower priority than config "
 "files)"
-msgstr "遞迴取得子模組的預設值（比設定檔案優先度低）"
+msgstr "遞迴取得子模組的預設值（比組態檔案優先度低）"
 
 #: builtin/fetch.c:2671 builtin/pull.c:992
 msgid "accept refs that update .git/shallow"
@@ -9125,7 +9124,7 @@ msgstr "revision"
 
 #: builtin/fetch.c:2677 builtin/pull.c:1008
 msgid "report that we have only objects reachable from this object"
-msgstr "報告我們只擁有從該物件開始可以取得的物件"
+msgstr "回報目前僅有從這個物件可達的物件"
 
 #: builtin/fetch.c:2680 builtin/pull.c:1012
 msgid "ensure this ref is always sent as a negotiation have"
@@ -9133,11 +9132,11 @@ msgstr "確保始終在磋商中發送此引用"
 
 #: builtin/fetch.c:2682
 msgid "do not fetch a packfile; instead, print ancestors of negotiation tips"
-msgstr "不取得 packfile，而是輸出協商的祖先提交"
+msgstr "不抓取封裝檔案，只列出協商用末端提交的祖先"
 
 #: builtin/fetch.c:2685 builtin/fetch.c:2687
 msgid "run 'maintenance --auto' after fetching"
-msgstr "取得 (fetch) 後執行「maintenance --auto」"
+msgstr "抓取後執行「maintenance --auto」"
 
 #: builtin/fetch.c:2689 builtin/pull.c:1015
 msgid "check for forced-updates on all updated branches"
@@ -9166,7 +9165,7 @@ msgstr "無法自「%s」抓取套件包"
 
 #: builtin/fetch.c:2815
 msgid "fetch --all does not take a repository argument"
-msgstr "fetch --all 不能帶一個版本庫參數"
+msgstr "fetch --all 無法帶一個版本庫引數"
 
 #: builtin/fetch.c:2817
 msgid "fetch --all does not make sense with refspecs"
@@ -9202,7 +9201,7 @@ msgstr "只可以將 --filter 用於在 extensions.partialclone 中設定的遠�
 
 #: builtin/fetch.c:2906
 msgid "--atomic can only be used when fetching from one remote"
-msgstr "--atomic 只能在擷取 (fetch) 一個遠端時使用"
+msgstr "只有從單一遠端抓取時才能使用 --atomic"
 
 #: builtin/fetch.c:2910
 msgid "--stdin can only be used when fetching from one remote"
@@ -9319,11 +9318,11 @@ msgstr "git for-each-repo --config=<config> [--] <arguments>"
 
 #: builtin/for-each-repo.c:45
 msgid "config"
-msgstr "組態"
+msgstr "config"
 
 #: builtin/for-each-repo.c:46
 msgid "config key storing a list of repository paths"
-msgstr "儲存版本庫路徑清單的設定鍵"
+msgstr "儲存版本庫路徑清單的組態鍵"
 
 #: builtin/for-each-repo.c:48
 msgid "keep going even if command fails in a repository"
@@ -9331,7 +9330,7 @@ msgstr "命令在版本庫中失敗時仍繼續執行"
 
 #: builtin/for-each-repo.c:56
 msgid "missing --config=<config>"
-msgstr "缺少 --config=<設定>"
+msgstr "缺少 --config=<組態>"
 
 #: builtin/for-each-repo.c:60
 #, c-format
@@ -9380,7 +9379,7 @@ msgstr "缺少 %s %s"
 #: builtin/fsck.c:284
 #, c-format
 msgid "unreachable %s %s"
-msgstr "無法取得 %s %s"
+msgstr "不可達的 %s %s"
 
 #: builtin/fsck.c:304
 #, c-format
@@ -9436,7 +9435,7 @@ msgstr "根 %s"
 #: builtin/fsck.c:440
 #, c-format
 msgid "tagged %s %s (%s) in %s"
-msgstr "已標記 %s %s (%s) 於 %s"
+msgstr "已標記 %s %s （%s） 於 %s"
 
 #: builtin/fsck.c:472
 #, c-format
@@ -9504,7 +9503,7 @@ msgstr ""
 
 #: builtin/fsck.c:856
 msgid "show unreachable objects"
-msgstr "顯示無法取得的物件"
+msgstr "顯示不可達的物件"
 
 #: builtin/fsck.c:857
 msgid "show dangling objects"
@@ -9548,7 +9547,7 @@ msgstr "顯示進度"
 
 #: builtin/fsck.c:869
 msgid "show verbose names for reachable objects"
-msgstr "顯示可以取得物件的詳細名稱"
+msgstr "顯示可達物件的詳細名稱"
 
 #: builtin/fsck.c:870
 msgid "check reference database consistency"
@@ -9697,7 +9696,7 @@ msgstr "無法解析「%s」值「%s」"
 #: builtin/gc.c:506 setup.c:2398
 #, c-format
 msgid "cannot stat '%s'"
-msgstr "不能對「%s」呼叫 stat"
+msgstr "無法對「%s」呼叫 stat"
 
 #: builtin/gc.c:522
 #, c-format
@@ -9817,7 +9816,7 @@ msgstr "無法完成「git pack-objects」處理程序"
 
 #: builtin/gc.c:1144
 msgid "failed to write multi-pack-index"
-msgstr "無法寫入多包索引"
+msgstr "無法寫入跨封裝檔案索引"
 
 #: builtin/gc.c:1163
 msgid "'git multi-pack-index expire' failed"
@@ -9855,7 +9854,7 @@ msgstr "「%s」非有效作業"
 #: builtin/gc.c:1642
 #, c-format
 msgid "task '%s' cannot be selected multiple times"
-msgstr "不能多次選取「%s」作業"
+msgstr "無法多次選取「%s」作業"
 
 #: builtin/gc.c:1659 builtin/gc.c:3081
 msgid "run tasks based on the state of the repository"
@@ -10024,7 +10023,7 @@ msgstr "無法設定維護排程"
 
 #: builtin/gc.c:3046
 msgid "failed to add repo to global config"
-msgstr "無法將版本庫加至全域設定"
+msgstr "無法將版本庫加至全域組態"
 
 #: builtin/gc.c:3083
 msgid "check a specific task"
@@ -10046,7 +10045,7 @@ msgstr "grep：無法建立執行緒：%s"
 #: builtin/grep.c:309
 #, c-format
 msgid "invalid number of threads specified (%d) for %s"
-msgstr "為 %2$s 設定的執行緒數 (%1$d) 無效"
+msgstr "為 %2$s 設定的執行緒數（%1$d） 無效"
 
 #. #-#-#-#-#  grep.c.po  #-#-#-#-#
 #. TRANSLATORS: %s is the configuration
@@ -10269,12 +10268,12 @@ msgstr "未提供符合模式"
 
 #: builtin/grep.c:1267
 msgid "--no-index or --untracked cannot be used with revs"
-msgstr "--no-index 或 --untracked 不能和版本同時使用"
+msgstr "--no-index 或 --untracked 無法和版本同時使用"
 
 #: builtin/grep.c:1275
 #, c-format
 msgid "unable to resolve revision: %s"
-msgstr "不能解析版本：%s"
+msgstr "無法解析版本：%s"
 
 #: builtin/grep.c:1306
 msgid "--untracked not supported with --recurse-submodules"
@@ -10388,7 +10387,7 @@ msgstr "輸出檔案格式、通訊協定和其他開發者介面的清單"
 
 #: builtin/help.c:88
 msgid "print all configuration variable names"
-msgstr "列印所有設定變數名稱"
+msgstr "列印所有組態變數名稱"
 
 #: builtin/help.c:102
 msgid "git help [[-i|--info] [-m|--man] [-w|--web]] [<command>|<doc>]"
@@ -10456,7 +10455,7 @@ msgstr "「%s」是「%s」的別名"
 #: builtin/help.c:614 git.c:416
 #, c-format
 msgid "bad alias.%s string: %s"
-msgstr "壞的 alias.%s 字串：%s"
+msgstr "無效的 alias.%s 字串：%s"
 
 #: builtin/help.c:655
 #, c-format
@@ -10475,7 +10474,7 @@ msgstr "用法：%s%s"
 
 #: builtin/help.c:732
 msgid "'git help config' for more information"
-msgstr "「git help config」取得更多訊息"
+msgstr "「git help config」取得更多資訊"
 
 #: builtin/history.c:33
 msgid ""
@@ -10964,7 +10963,7 @@ msgstr "包太大超過了目前 off_t 的定義"
 #: builtin/index-pack.c:354
 #, c-format
 msgid "pack exceeds maximum allowed size (%s)"
-msgstr "包超過了最大允許大小 (%s)"
+msgstr "包超過了最大允許大小（%s）"
 
 #: builtin/index-pack.c:387
 msgid "pack signature mismatch"
@@ -11004,13 +11003,13 @@ msgstr "未知物件類型 %d"
 
 #: builtin/index-pack.c:612
 msgid "cannot pread pack file"
-msgstr "無法讀取包檔案"
+msgstr "無法讀取封裝檔案"
 
 #: builtin/index-pack.c:614
 #, c-format
 msgid "premature end of pack file, %<PRIuMAX> byte missing"
 msgid_plural "premature end of pack file, %<PRIuMAX> bytes missing"
-msgstr[0] "包檔案過早結束，缺少 %<PRIuMAX> 位元組"
+msgstr[0] "封裝檔案過早結束，缺少 %<PRIuMAX> 位元組"
 
 #: builtin/index-pack.c:640
 msgid "serious inflate inconsistency"
@@ -11025,12 +11024,12 @@ msgstr "發現 %s 出現 SHA1 衝突！"
 #: builtin/index-pack.c:912
 #, c-format
 msgid "cannot read existing object info %s"
-msgstr "不能讀取現存物件訊息 %s"
+msgstr "無法讀取現存物件資訊 %s"
 
 #: builtin/index-pack.c:921
 #, c-format
 msgid "cannot read existing object %s"
-msgstr "不能讀取現存物件 %s"
+msgstr "無法讀取現存物件 %s"
 
 #: builtin/index-pack.c:935
 #, c-format
@@ -11049,7 +11048,7 @@ msgstr "無效的 %s"
 #: builtin/index-pack.c:959
 #, c-format
 msgid "Not all child objects of %s are reachable"
-msgstr "%s 的所有子物件並非都可以取得"
+msgstr "%s 的子物件並非全都可達"
 
 #: builtin/index-pack.c:1022 builtin/index-pack.c:1069
 msgid "failed to apply delta"
@@ -11069,7 +11068,7 @@ msgstr "包衝突（SHA1 不符合）"
 
 #: builtin/index-pack.c:1303
 msgid "cannot fstat packfile"
-msgstr "不能對 packfile 呼叫 fstat"
+msgstr "無法對封裝檔案呼叫 fstat"
 
 #: builtin/index-pack.c:1306
 msgid "pack has junk at the end"
@@ -11087,7 +11086,7 @@ msgstr "處理 delta 中"
 #: builtin/pack-objects.c:3566
 #, c-format
 msgid "unable to create thread: %s"
-msgstr "不能建立執行緒：%s"
+msgstr "無法建立執行緒：%s"
 
 #: builtin/index-pack.c:1386
 msgid "confusion beyond insanity"
@@ -11113,7 +11112,7 @@ msgstr[0] "包有 %d 個未解決的 delta"
 #: builtin/index-pack.c:1433
 #, c-format
 msgid "unable to deflate appended object (%d)"
-msgstr "不能壓縮附加物件（%d）"
+msgstr "無法壓縮附加物件（%d）"
 
 #: builtin/index-pack.c:1529
 #, c-format
@@ -11123,7 +11122,7 @@ msgstr "本機物件 %s 已損壞"
 #: builtin/index-pack.c:1551
 #, c-format
 msgid "packfile name '%s' does not end with '.%s'"
-msgstr "packfile 名稱「%s」的結尾不是「.%s」"
+msgstr "封裝檔案名稱「%s」的結尾不是「.%s」"
 
 #: builtin/index-pack.c:1575
 #, c-format
@@ -11142,7 +11141,7 @@ msgstr "無法將「*.%s」暫存檔的檔名更改為「%s」"
 
 #: builtin/index-pack.c:1623
 msgid "error while closing pack file"
-msgstr "關閉包檔案時發生錯誤"
+msgstr "關閉封裝檔案時發生錯誤"
 
 #: builtin/index-pack.c:1673 builtin/pack-objects.c:3757
 #, c-format
@@ -11152,12 +11151,12 @@ msgstr "無效的 pack.indexVersion=%<PRIu32>"
 #: builtin/index-pack.c:1748
 #, c-format
 msgid "Cannot open existing pack file '%s'"
-msgstr "無法開啟現有包檔案「%s」"
+msgstr "無法開啟現有封裝檔案「%s」"
 
 #: builtin/index-pack.c:1750
 #, c-format
 msgid "Cannot open existing pack idx file for '%s'"
-msgstr "無法為 %s 開啟包索引檔案"
+msgstr "無法開啟 %s 既有的封裝檔案索引"
 
 #: builtin/index-pack.c:1798
 #, c-format
@@ -11199,7 +11198,7 @@ msgstr "無效的 --pack_header：%s"
 #: builtin/index-pack.c:1995 builtin/index-pack.c:1999
 #, c-format
 msgid "bad %s"
-msgstr "錯誤選項 %s"
+msgstr "無效的選項 %s"
 
 #: builtin/index-pack.c:2005 builtin/init-db.c:168 setup.c:2821 setup.c:2905
 #, c-format
@@ -11208,7 +11207,7 @@ msgstr "未知的「%s」雜湊算法"
 
 #: builtin/index-pack.c:2026
 msgid "--promisor cannot be used with a pack name"
-msgstr "--promisor 不能與封包名稱一起使用"
+msgstr "--promisor 無法與封包名稱一起使用"
 
 #: builtin/index-pack.c:2028
 msgid "--stdin requires a git repository"
@@ -11216,7 +11215,7 @@ msgstr "--stdin 需要一個 git 版本庫"
 
 #: builtin/index-pack.c:2054
 msgid "--verify with no packfile name given"
-msgstr "--verify 沒有提供 packfile 名稱參數"
+msgstr "使用 --verify 時未指定封裝檔案名稱"
 
 #: builtin/index-pack.c:2131
 msgid "cannot perform queued object checks outside of a repository"
@@ -11263,12 +11262,12 @@ msgstr "指定要使用的雜湊算法"
 #: builtin/init-db.c:145 builtin/init-db.c:150
 #, c-format
 msgid "cannot mkdir %s"
-msgstr "不能建立目錄 %s"
+msgstr "無法建立目錄 %s"
 
 #: builtin/init-db.c:154 builtin/init-db.c:206
 #, c-format
 msgid "cannot chdir to %s"
-msgstr "不能切換目錄到 %s"
+msgstr "無法切換目錄到 %s"
 
 #: builtin/init-db.c:178
 #, c-format
@@ -11280,7 +11279,7 @@ msgstr "不允許 %s（或 --work-tree=<目錄>）而沒有指定 %s（或 --git
 #: builtin/init-db.c:231
 #, c-format
 msgid "Cannot access work tree '%s'"
-msgstr "不能存取工作區「%s」"
+msgstr "無法存取工作區「%s」"
 
 #: builtin/init-db.c:233
 msgid "--separate-git-dir incompatible with bare repository"
@@ -11431,7 +11430,7 @@ msgstr "列以 NUL 字元分隔"
 
 #: builtin/log.c:64
 msgid "git log [<options>] [<revision-range>] [[--] <path>...]"
-msgstr "git log [<選項>] [<版本範圍>] [[--] <路徑>...]"
+msgstr "git log [<選項>] [<修訂版範圍>] [[--] <路徑>...]"
 
 #: builtin/log.c:65
 msgid "git show [<options>] <object>..."
@@ -11474,7 +11473,7 @@ msgstr "追蹤 <開始>,<結束> 範圍中橫列或 <檔案> 中> :<函數名稱
 
 #: builtin/log.c:326
 msgid "-L<range>:<file> cannot be used with pathspec"
-msgstr "-L<範圍>:<檔案> 和 pathspec 不能同時使用"
+msgstr "-L<範圍>:<檔案> 和 pathspec 無法同時使用"
 
 #: builtin/log.c:562
 msgid ""
@@ -11519,7 +11518,7 @@ msgstr "format.headers 沒有值"
 #: builtin/log.c:1128 config.c:1332
 #, c-format
 msgid "bad boolean config value '%s' for '%s'"
-msgstr "「%2$s」的「%1$s」布林設定值無效"
+msgstr "「%2$s」的「%1$s」布林組態值無效"
 
 #: builtin/log.c:1130
 #, c-format
@@ -11568,7 +11567,7 @@ msgstr "不正常的 in-reply-to：%s"
 
 #: builtin/log.c:1577
 msgid "git format-patch [<options>] [<since> | <revision-range>]"
-msgstr "git format-patch [<選項>] [<從> | <版本範圍>]"
+msgstr "git format-patch [<選項>] [<從> | <修訂版範圍>]"
 
 #: builtin/log.c:1645
 msgid "two output directories?"
@@ -11794,7 +11793,7 @@ msgstr "基礎提交"
 
 #: builtin/log.c:2129
 msgid "add prerequisite tree info to the patch series"
-msgstr "為修補檔列表新增前置樹訊息"
+msgstr "為修補檔列表新增前置樹資訊"
 
 #: builtin/log.c:2132
 msgid "add a signature from a file"
@@ -11979,7 +11978,7 @@ msgstr "顯示未合併的檔案"
 
 #: builtin/ls-files.c:635
 msgid "show resolve-undo information"
-msgstr "顯示 resolve-undo 訊息"
+msgstr "顯示 resolve-undo 資訊"
 
 #: builtin/ls-files.c:637
 msgid "skip files matching pattern"
@@ -11987,7 +11986,7 @@ msgstr "符合排除檔案的模式"
 
 #: builtin/ls-files.c:640
 msgid "read exclude patterns from <file>"
-msgstr "從 <檔案> 讀取排除模式 (pattern)"
+msgstr "從 <檔案> 讀取排除模式"
 
 #: builtin/ls-files.c:643
 msgid "read additional per-directory exclude patterns in <file>"
@@ -12126,7 +12125,7 @@ msgstr "列出整個樹；不僅僅目前目錄（隱含 --full-name）"
 
 #: builtin/ls-tree.c:409
 msgid "--format can't be combined with other format-altering options"
-msgstr "--format 不能與其他修改格式的選項結合使用"
+msgstr "--format 無法與其他修改格式的選項結合使用"
 
 #. TRANSLATORS: keep <> in "<" mail ">" info.
 #: builtin/mailinfo.c:16
@@ -12216,7 +12215,7 @@ msgstr "尋找一個多路合併的祖先提交"
 
 #: builtin/merge-base.c:165
 msgid "list revs not reachable from others"
-msgstr "顯示不能被其他存取到的版本"
+msgstr "列出從其他修訂版皆不可達的修訂版"
 
 #: builtin/merge-base.c:167
 msgid "is the first one ancestor of the other?"
@@ -12289,7 +12288,7 @@ msgstr[0] "無法處理 %d 條以上的基礎。忽略 %s。"
 
 #: builtin/merge-recursive.c:74
 msgid "not handling anything other than two heads merge."
-msgstr "不能處理兩個頭合併之外的任何動作。"
+msgstr "無法處理兩個頭合併之外的任何動作。"
 
 #: builtin/merge-recursive.c:83 builtin/merge-recursive.c:85
 #, c-format
@@ -12308,7 +12307,7 @@ msgstr "無法解析為樹狀物件「%s」"
 
 #: builtin/merge-tree.c:473 builtin/merge-tree.c:478 builtin/merge.c:1309
 msgid "not something we can merge"
-msgstr "不能合併"
+msgstr "無法合併"
 
 #: builtin/merge-tree.c:488 builtin/merge.c:1646
 msgid "refusing to merge unrelated histories"
@@ -12422,7 +12421,7 @@ msgstr "（和 --stat 同義）"
 
 #: builtin/merge.c:268 builtin/pull.c:904
 msgid "show a compact-summary at the end of the merge"
-msgstr "在合併結尾顯示精要摘要 (compact-summary)"
+msgstr "合併結束時顯示精簡摘要"
 
 #: builtin/merge.c:277 builtin/pull.c:907
 msgid "add (at most <n>) entries from shortlog to merge commit message"
@@ -12446,7 +12445,7 @@ msgstr "允許快轉（預設值）"
 
 #: builtin/merge.c:290 builtin/pull.c:926
 msgid "abort if fast-forward is not possible"
-msgstr "如果不能快轉就放棄合併"
+msgstr "如果無法快轉就放棄合併"
 
 #: builtin/merge.c:294 builtin/pull.c:932
 msgid "verify that the named commit has a valid GPG signature"
@@ -12501,7 +12500,7 @@ msgstr "讀取樹失敗"
 #  譯者：請維持前導空格
 #: builtin/merge.c:434
 msgid "Already up to date. (nothing to squash)"
-msgstr "已經是最新的。（無需壓縮 (squash)）"
+msgstr "已經是最新的（無需壓縮）。"
 
 #: builtin/merge.c:436 merge-ort-wrappers.c:42
 msgid "Already up to date."
@@ -12525,11 +12524,11 @@ msgstr "「%s」沒有指向一個提交"
 #: builtin/merge.c:650
 #, c-format
 msgid "Bad branch.%s.mergeoptions string: %s"
-msgstr "壞的 branch.%s.mergeoptions 字串：%s"
+msgstr "無效的 branch.%s.mergeoptions 字串：%s"
 
 #: builtin/merge.c:800 builtin/merge.c:999 merge-ort-wrappers.c:131
 msgid "Unable to write index."
-msgstr "不能寫入索引。"
+msgstr "無法寫入索引。"
 
 #: builtin/merge.c:812
 msgid "Not handling anything other than two heads merge."
@@ -12539,7 +12538,7 @@ msgstr "未處理兩個頭合併之外的任何動作。"
 #: merge-ll.c:182
 #, c-format
 msgid "unable to write %s"
-msgstr "不能寫 %s"
+msgstr "無法寫入 %s"
 
 #: builtin/merge.c:898
 #, c-format
@@ -12606,7 +12605,7 @@ msgstr "對於 %s 沒有來自 %s 的遠端追蹤分支"
 #: builtin/merge.c:1173
 #, c-format
 msgid "Bad value '%s' in environment '%s'"
-msgstr "環境「%2$s」中存在壞的取值「%1$s」"
+msgstr "環境變數「%2$s」的值「%1$s」無效"
 
 #: builtin/merge.c:1248 editor.c:155 read-cache.c:3171
 #: t/helper/test-synthesize.c:394 t/helper/test-synthesize.c:477 wrapper.c:770
@@ -12617,11 +12616,11 @@ msgstr "無法關閉「%s」"
 #: builtin/merge.c:1275
 #, c-format
 msgid "not something we can merge in %s: %s"
-msgstr "不能在 %s 中合併：%s"
+msgstr "無法在 %s 中合併：%s"
 
 #: builtin/merge.c:1426
 msgid "--abort expects no arguments"
-msgstr "--abort 不帶參數"
+msgstr "--abort 不帶引數"
 
 #: builtin/merge.c:1430
 msgid "There is no merge to abort (MERGE_HEAD missing)."
@@ -12629,11 +12628,11 @@ msgstr "沒有要終止的合併（MERGE_HEAD 遺失）。"
 
 #: builtin/merge.c:1450
 msgid "--quit expects no arguments"
-msgstr "--quit 不帶參數"
+msgstr "--quit 不帶引數"
 
 #: builtin/merge.c:1463
 msgid "--continue expects no arguments"
-msgstr "--continue 不帶參數"
+msgstr "--continue 不帶引數"
 
 #: builtin/merge.c:1467
 msgid "There is no merge in progress (MERGE_HEAD missing)."
@@ -12674,7 +12673,7 @@ msgstr "到空分支的非快轉式提交沒有意義"
 #: builtin/merge.c:1551
 #, c-format
 msgid "%s - not something we can merge"
-msgstr "%s - 不能被合併"
+msgstr "%s - 無法合併"
 
 #: builtin/merge.c:1553
 msgid "Can merge only exactly one commit into empty head"
@@ -12769,7 +12768,7 @@ msgstr "標準輸入上的標籤指向的不是有效物件"
 
 #: builtin/mktag.c:111 builtin/tag.c:276
 msgid "unable to write tag file"
-msgstr "無法寫標籤檔案"
+msgstr "無法寫入標籤檔案"
 
 #: builtin/mktree.c:167
 msgid "input is NUL terminated"
@@ -12820,7 +12819,7 @@ msgstr "git multi-pack-index [<選項>] repack [--batch-size=<大小>]"
 #: builtin/multi-pack-index.c:93
 #, c-format
 msgid "object directory is not an alternate of the current repository: '%s'"
-msgstr "物件目錄並非目前版本庫的備用物件目錄：「%s」"
+msgstr "此物件目錄並非目前版本庫的備用物件儲存區：「%s」"
 
 #: builtin/multi-pack-index.c:100
 msgid "directory"
@@ -12828,7 +12827,7 @@ msgstr "目錄"
 
 #: builtin/multi-pack-index.c:101
 msgid "object directory containing set of packfile and pack-index pairs"
-msgstr "包含成對 packfile 和包索引的物件目錄"
+msgstr "包含多組封裝檔案及其索引的物件目錄"
 
 #: builtin/multi-pack-index.c:155
 msgid "preferred-pack"
@@ -12836,11 +12835,11 @@ msgstr "偏好包"
 
 #: builtin/multi-pack-index.c:156
 msgid "pack for reuse when computing a multi-pack bitmap"
-msgstr "計算多包位圖時要重複使用的包"
+msgstr "計算跨封裝檔案的可達性位圖時要重用的封裝檔案"
 
 #: builtin/multi-pack-index.c:157 builtin/multi-pack-index.c:249
 msgid "write multi-pack bitmap"
-msgstr "寫入多包位圖"
+msgstr "寫入跨封裝檔案的可達性位圖"
 
 #: builtin/multi-pack-index.c:159 builtin/multi-pack-index.c:247
 msgid "checksum"
@@ -12856,11 +12855,11 @@ msgstr "寫入新的增量 MIDX"
 
 #: builtin/multi-pack-index.c:164 builtin/multi-pack-index.c:254
 msgid "write the multi-pack-index chain file"
-msgstr "寫入多包索引鏈檔"
+msgstr "寫入跨封裝檔案索引的鏈檔案"
 
 #: builtin/multi-pack-index.c:167
 msgid "write multi-pack index containing only given indexes"
-msgstr "寫入只包含指定索引的多包索引"
+msgstr "寫入只包含指定索引的跨封裝檔案索引"
 
 #: builtin/multi-pack-index.c:169
 msgid "refs snapshot for selecting bitmap commits"
@@ -12869,11 +12868,11 @@ msgstr "用來選取位圖提交的引用快照"
 #: builtin/multi-pack-index.c:194 builtin/multi-pack-index.c:277
 #, c-format
 msgid "cannot use %s without %s"
-msgstr "不能不與 %2$s 一起使用 %1$s"
+msgstr "未指定 %2$s 時，無法使用 %1$s"
 
 #: builtin/multi-pack-index.c:202
 msgid "cannot use --base without --no-write-chain-file"
-msgstr "不能不與 --no-write-chain-file 一起使用 --base"
+msgstr "未指定 --no-write-chain-file 時，無法使用 --base"
 
 #: builtin/multi-pack-index.c:299 builtin/multi-pack-index.c:301
 #, c-format
@@ -12893,7 +12892,7 @@ msgstr "MIDX %s 必須是 %s 的祖先"
 msgid ""
 "during repack, collect pack-files of smaller size into a batch that is "
 "larger than this size"
-msgstr "在 repack 期間，將較小尺寸的包檔案收集到大於此大小的批次中"
+msgstr "在 repack 期間，將較小尺寸的封裝檔案收集到大於此大小的批次中"
 
 #: builtin/mv.c:33
 msgid "git mv [-v] [-f] [-n] [-k] <source> <destination>"
@@ -12937,7 +12936,7 @@ msgstr "檢查「%s」到「%s」的重新命名\n"
 
 #: builtin/mv.c:329 builtin/mv.c:334
 msgid "bad source"
-msgstr "來源損壞"
+msgstr "無效的來源路徑"
 
 #: builtin/mv.c:347 builtin/mv.c:430
 msgid "destination exists"
@@ -12945,7 +12944,7 @@ msgstr "目的地已存在"
 
 #: builtin/mv.c:355
 msgid "can not move directory into itself"
-msgstr "不能將目錄移動到自身"
+msgstr "無法將目錄移動到自身"
 
 #: builtin/mv.c:360
 msgid "destination already exists"
@@ -12970,7 +12969,7 @@ msgstr "覆蓋「%s」"
 
 #: builtin/mv.c:441
 msgid "Cannot overwrite"
-msgstr "不能覆蓋"
+msgstr "無法覆蓋"
 
 #: builtin/mv.c:446
 msgid "multiple sources for the same target"
@@ -13026,7 +13025,7 @@ msgstr "git name-rev [<options>] --annotate-stdin"
 
 #: builtin/name-rev.c:651
 msgid "print only ref-based names (no object names)"
-msgstr "只輸出基於引用的名稱 (沒有物件名稱)"
+msgstr "只輸出基於引用的名稱（沒有物件名稱）"
 
 #: builtin/name-rev.c:652
 msgid "only use tags to name the commits"
@@ -13042,7 +13041,7 @@ msgstr "忽略和 <模式> 相符合的引用"
 
 #: builtin/name-rev.c:658
 msgid "list all commits reachable from all refs"
-msgstr "列出可以從所有引用存取的提交"
+msgstr "列出從所有引用可達的提交"
 
 #: builtin/name-rev.c:663
 msgid "deprecated: use --annotate-stdin instead"
@@ -13217,7 +13216,7 @@ msgstr "git notes prune [<選項>]"
 
 #: builtin/notes.c:104
 msgid "Write/edit the notes for the following object:"
-msgstr "為下面的物件寫/編輯說明："
+msgstr "撰寫或編輯下列物件的註解："
 
 #: builtin/notes.c:181
 msgid "could not read 'show' output"
@@ -13234,7 +13233,7 @@ msgstr "請透過 -m 或 -F 選項為註解提供內容"
 
 #: builtin/notes.c:234
 msgid "unable to write note object"
-msgstr "不能寫註解物件"
+msgstr "無法寫入註解物件"
 
 #: builtin/notes.c:237
 #, c-format
@@ -13261,7 +13260,7 @@ msgstr "讀取物件「%s」失敗。"
 #: builtin/notes.c:329
 #, c-format
 msgid "cannot read note data from non-blob object '%s'."
-msgstr "不能從非資料物件「%s」中讀取註解資料。"
+msgstr "無法從非資料物件「%s」中讀取註解資料。"
 
 #: builtin/notes.c:400
 #, c-format
@@ -13326,7 +13325,7 @@ msgstr "移除不必要的空白字元"
 msgid ""
 "Cannot add notes. Found existing notes for object %s. Use '-f' to overwrite "
 "existing notes"
-msgstr "不能新增註解。發現物件 %s 已存在註解。使用「-f」覆蓋現存註解"
+msgstr "無法新增註解。發現物件 %s 已存在註解。使用「-f」覆蓋現存註解"
 
 #: builtin/notes.c:554 builtin/notes.c:636
 #, c-format
@@ -13344,11 +13343,11 @@ msgstr "從標準輸入讀取物件"
 
 #: builtin/notes.c:591
 msgid "load rewriting config for <command> (implies --stdin)"
-msgstr "重新載入 <命令> 的設定（隱含 --stdin）"
+msgstr "重新載入 <命令> 的組態（隱含 --stdin）"
 
 #: builtin/notes.c:609
 msgid "too few arguments"
-msgstr "太少參數"
+msgstr "太少引數"
 
 #: builtin/notes.c:630
 #, c-format
@@ -13420,7 +13419,7 @@ msgstr "合併選項"
 msgid ""
 "resolve notes conflicts using the given strategy (manual/ours/theirs/union/"
 "cat_sort_uniq)"
-msgstr "使用指定的策略解決註解衝突 (manual/ours/theirs/union/cat_sort_uniq)"
+msgstr "使用指定的策略解決註解衝突（manual/ours/theirs/union/cat_sort_uniq）"
 
 #: builtin/notes.c:904
 msgid "Committing unmerged notes"
@@ -13440,7 +13439,7 @@ msgstr "中止註解合併"
 
 #: builtin/notes.c:922
 msgid "cannot mix --commit, --abort or -s/--strategy"
-msgstr "不能混用 --commit、--abort 或 -s/--strategy"
+msgstr "無法混用 --commit、--abort 或 -s/--strategy"
 
 #: builtin/notes.c:927
 msgid "must specify a notes ref to merge"
@@ -13557,7 +13556,7 @@ msgstr ""
 #: builtin/pack-objects.c:674
 #, c-format
 msgid "bad packed object CRC for %s"
-msgstr "%s 錯的包物件 CRC"
+msgstr "封裝物件 %s 的 CRC 無效"
 
 #: builtin/pack-objects.c:685
 #, c-format
@@ -13627,7 +13626,7 @@ msgstr "正在計算物件數量"
 #: builtin/pack-objects.c:2780 pack-bitmap.c:1897 pack-bitmap.c:1905
 #, c-format
 msgid "unable to get size of %s"
-msgstr "不能得到 %s 的大小"
+msgstr "無法得到 %s 的大小"
 
 #: builtin/pack-objects.c:2795
 #, c-format
@@ -13647,17 +13646,17 @@ msgstr "物件 %s 不一致的物件長度（%<PRIuMAX> vs %<PRIuMAX>）"
 
 #: builtin/pack-objects.c:2914
 msgid "suboptimal pack - out of memory"
-msgstr "次優（suboptimal）打包 - 記憶體不足"
+msgstr "封裝未達最佳效果：記憶體不足"
 
 #: builtin/pack-objects.c:3230
 #, c-format
 msgid "Delta compression using up to %d threads"
-msgstr "使用 %d 個執行緒進行壓縮"
+msgstr "使用最多 %d 個執行緒進行增量壓縮"
 
 #: builtin/pack-objects.c:3369
 #, c-format
 msgid "unable to pack objects reachable from tag %s"
-msgstr "無法為標籤 %s 壓縮物件"
+msgstr "無法封裝從標籤 %s 可達的物件"
 
 #: builtin/pack-objects.c:3408 commit-graph.c:1549
 #, c-format
@@ -13672,7 +13671,7 @@ msgstr "正在根據路徑壓縮物件"
 #, c-format
 msgid "Path-based delta compression using up to %d thread"
 msgid_plural "Path-based delta compression using up to %d threads"
-msgstr[0] "使用最多 %d 個執行緒進行路徑式差異壓縮"
+msgstr[0] "使用最多 %d 個執行緒進行依路徑分組的增量壓縮"
 
 #: builtin/pack-objects.c:3675
 msgid "Compressing objects"
@@ -13700,7 +13699,7 @@ msgstr ""
 #, c-format
 msgid ""
 "object already configured in another uploadpack.blobpackfileuri (got '%s')"
-msgstr "物件已經在其他 uploadpack.blobpackfileuri 設定過 (收到「%s」)"
+msgstr "物件已經在其他 uploadpack.blobpackfileuri 設定過（收到「%s」）"
 
 #: builtin/pack-objects.c:3829
 #, c-format
@@ -13715,12 +13714,12 @@ msgstr "找不到「%s」包"
 #: builtin/pack-objects.c:4050
 #, c-format
 msgid "packfile %s is a promisor but --exclude-promisor-objects was given"
-msgstr "封包檔案 %s 是承諾者，但是指定了 --exclude-promisor-objects"
+msgstr "封裝檔案 %s 帶有 .promisor 標記，但已指定 --exclude-promisor-objects"
 
 #: builtin/pack-objects.c:4059
 #, c-format
 msgid "packfile %s cannot be accessed"
-msgstr "無法存取封包檔案 %s"
+msgstr "無法存取封裝檔案 %s"
 
 #: builtin/pack-objects.c:4304 builtin/pack-objects.c:4331
 msgid "Enumerating cruft objects"
@@ -13740,7 +13739,7 @@ msgid ""
 "expected edge object ID, got garbage:\n"
 " %s"
 msgstr ""
-"預期邊界物件（edge object）ID，卻得到垃圾資料：\n"
+"預期收到邊界物件 ID，卻收到無效資料：\n"
 " %s"
 
 #: builtin/pack-objects.c:4443
@@ -13754,7 +13753,7 @@ msgstr ""
 
 #: builtin/pack-objects.c:4574 builtin/pack-objects.c:4728
 msgid "cannot open pack index"
-msgstr "無法開啟包檔案索引"
+msgstr "無法開啟封裝檔案索引"
 
 #: builtin/pack-objects.c:4585
 #, c-format
@@ -13764,7 +13763,7 @@ msgstr "無法檢查 %s 處的鬆散物件"
 #: builtin/pack-objects.c:4694
 #, c-format
 msgid "cannot read object for %s"
-msgstr "不能讀取物件 %s"
+msgstr "無法讀取物件 %s"
 
 #: builtin/pack-objects.c:4700
 #, c-format
@@ -13788,7 +13787,7 @@ msgstr "不是一個版本「%s」"
 #: builtin/pack-objects.c:4988 builtin/rev-parse.c:1190
 #, c-format
 msgid "bad revision '%s'"
-msgstr "壞的版本「%s」"
+msgstr "無效的修訂版「%s」"
 
 #: builtin/pack-objects.c:5008
 msgid "failed to pack objects via path-walk"
@@ -13806,7 +13805,7 @@ msgstr "不支援的索引版本 %s"
 #: builtin/pack-objects.c:5098
 #, c-format
 msgid "bad index version '%s'"
-msgstr "壞的索引版本「%s」"
+msgstr "無效的索引版本「%s」"
 
 #: builtin/pack-objects.c:5187
 msgid "show progress meter during object writing phase"
@@ -13822,11 +13821,11 @@ msgstr "<版本>[,<位移>]"
 
 #: builtin/pack-objects.c:5192
 msgid "write the pack index file in the specified idx format version"
-msgstr "用指定的 idx 格式版本來寫包索引檔案"
+msgstr "以指定的 .idx 版本寫入封裝檔案索引"
 
 #: builtin/pack-objects.c:5197
 msgid "ignore borrowed objects from alternate object store"
-msgstr "忽略從備用物件儲存裡借用物件"
+msgstr "忽略從備用物件儲存區借用的物件"
 
 #: builtin/pack-objects.c:5199
 msgid "ignore packed objects"
@@ -13866,7 +13865,7 @@ msgstr "不建立空的包輸出"
 
 #: builtin/pack-objects.c:5217
 msgid "read revision arguments from standard input"
-msgstr "從標準輸入讀取版本號參數"
+msgstr "從標準輸入讀取修訂版引數"
 
 #: builtin/pack-objects.c:5219
 msgid "limit the objects to those that are not yet packed"
@@ -13874,7 +13873,7 @@ msgstr "限制那些尚未打包的物件"
 
 #: builtin/pack-objects.c:5222
 msgid "include objects reachable from any reference"
-msgstr "包括可以從任何引用存取到的物件"
+msgstr "包含從任一引用可達的物件"
 
 #: builtin/pack-objects.c:5225
 msgid "include objects referred by reflog entries"
@@ -13898,15 +13897,15 @@ msgstr "包括那些引用了待打包物件的標籤物件"
 
 #: builtin/pack-objects.c:5238
 msgid "keep unreachable objects"
-msgstr "維持無法取得的物件"
+msgstr "保留不可達的物件"
 
 #: builtin/pack-objects.c:5240
 msgid "pack loose unreachable objects"
-msgstr "打包鬆散的無法取得物件"
+msgstr "封裝不可達的鬆散物件"
 
 #: builtin/pack-objects.c:5242
 msgid "unpack unreachable objects newer than <time>"
-msgstr "將比提供 <時間> 新的無法存取的物件解包"
+msgstr "將比 <時間> 更新的不可達物件解封裝"
 
 #: builtin/pack-objects.c:5244
 msgid "create a cruft pack"
@@ -13918,7 +13917,7 @@ msgstr "將早於 <time> 的無用物件設為過期"
 
 #: builtin/pack-objects.c:5249
 msgid "use the sparse reachability algorithm"
-msgstr "使用稀疏可以取得性演算法"
+msgstr "使用稀疏可達性演算法"
 
 #: builtin/pack-objects.c:5251
 msgid "create thin packs"
@@ -13954,11 +13953,11 @@ msgstr "使用 bitmap 索引（如果有的話）以提高物件計數時的速�
 
 #: builtin/pack-objects.c:5267
 msgid "write a bitmap index together with the pack index"
-msgstr "在建立包索引的同時建立 bitmap 索引"
+msgstr "寫入封裝檔案索引時一併寫入位圖索引"
 
 #: builtin/pack-objects.c:5271
 msgid "write a bitmap index if possible"
-msgstr "如果可能，寫 bitmap 索引"
+msgstr "可以的話，寫入位圖索引"
 
 #: builtin/pack-objects.c:5275
 msgid "handling for missing objects"
@@ -13966,7 +13965,7 @@ msgstr "處理遺失的物件"
 
 #: builtin/pack-objects.c:5278
 msgid "do not pack objects in promisor packfiles"
-msgstr "不要打包 promisor packfile 中的物件"
+msgstr "略過帶有 .promisor 標記的封裝檔案中的物件"
 
 #: builtin/pack-objects.c:5281
 msgid "implies --missing=allow-any"
@@ -13974,7 +13973,7 @@ msgstr "隱含 --missing=allow-any"
 
 #: builtin/pack-objects.c:5283
 msgid "respect islands during delta compression"
-msgstr "在差異壓縮時尊重資料島"
+msgstr "增量壓縮時遵循分組規則"
 
 #: builtin/pack-objects.c:5285
 msgid "protocol"
@@ -13996,7 +13995,7 @@ msgstr "增量鏈深度 %d 太深了，強制為 %d"
 #: builtin/pack-objects.c:5342
 #, c-format
 msgid "pack.deltaCacheLimit is too high, forcing %d"
-msgstr "設定 pack.deltaCacheLimit 太高了，強制為 %d"
+msgstr "pack.deltaCacheLimit 的值過高，已強制將其設定為 %d"
 
 #: builtin/pack-objects.c:5357
 #, c-format
@@ -14006,11 +14005,11 @@ msgstr "無法將 %s 與 %s 一起使用"
 #: builtin/pack-objects.c:5416 environment.c:740
 #, c-format
 msgid "bad pack compression level %d"
-msgstr "錯誤的打包壓縮級別 %d"
+msgstr "無效的封裝壓縮等級 %d"
 
 #: builtin/pack-objects.c:5426
 msgid "--max-pack-size cannot be used to build a pack for transfer"
-msgstr "不能使用 --max-pack-size 來建構傳輸用的包檔案"
+msgstr "無法使用 --max-pack-size 來建構傳輸用的包檔案"
 
 #: builtin/pack-objects.c:5428
 msgid "minimum pack size limit is 1 MiB"
@@ -14018,7 +14017,7 @@ msgstr "最小的包檔案大小是 1 MiB"
 
 #: builtin/pack-objects.c:5433
 msgid "--thin cannot be used to build an indexable pack"
-msgstr "--thin 不能用於建立一個可索引包"
+msgstr "--thin 無法用於建立一個可索引包"
 
 #: builtin/pack-objects.c:5445
 msgid "cannot use internal rev list with --stdin-packs"
@@ -14038,8 +14037,8 @@ msgid ""
 "Total %<PRIu32> (delta %<PRIu32>), reused %<PRIu32> (delta %<PRIu32>), pack-"
 "reused %<PRIu32> (from %<PRIuMAX>)"
 msgstr ""
-"總共 %<PRIu32> (差異 %<PRIu32>)，復用 %<PRIu32> (差異 %<PRIu32>)，重用包 "
-"%<PRIu32> (總共 %<PRIuMAX>)"
+"總共 %<PRIu32>（差異 %<PRIu32>），復用 %<PRIu32>（差異 %<PRIu32>），重用包 "
+"%<PRIu32>（總共 %<PRIuMAX>）"
 
 #: builtin/pack-refs.c:11
 msgid "git pack-refs "
@@ -14075,11 +14074,11 @@ msgstr "使早於提供時間的物件過期"
 
 #: builtin/prune.c:167
 msgid "limit traversal to objects outside promisor packfiles"
-msgstr "限制遍歷 promisor packfile 以外的物件"
+msgstr "只走訪帶有 .promisor 標記的封裝檔案以外的物件"
 
 #: builtin/prune.c:180
 msgid "cannot prune in a precious-objects repo"
-msgstr "不能在珍品版本庫中執行剪除動作"
+msgstr "無法在珍品版本庫中執行剪除動作"
 
 #: builtin/pull.c:71
 msgid "git pull [<options>] [<repository> [<refspec>...]]"
@@ -14139,12 +14138,12 @@ msgstr "<分支>"
 
 #: builtin/pull.c:348 builtin/rebase.c:1074
 msgid "There is no tracking information for the current branch."
-msgstr "目前分支沒有追蹤訊息。"
+msgstr "目前分支沒有追蹤資訊。"
 
 #: builtin/pull.c:357
 msgid ""
 "If you wish to set tracking information for this branch you can do so with:"
-msgstr "如果您想要為此分支建立追蹤訊息，您可以執行："
+msgstr "如果您想要為此分支建立追蹤資訊，您可以執行："
 
 #: builtin/pull.c:362
 #, c-format
@@ -14152,7 +14151,7 @@ msgid ""
 "Your configuration specifies to merge with the ref '%s'\n"
 "from the remote, but no such ref was fetched."
 msgstr ""
-"您的設定中指定要合併遠端的引用「%s」，\n"
+"您的組態中指定要合併遠端的引用「%s」，\n"
 "但是沒有取得到這個引用。"
 
 #: builtin/pull.c:472
@@ -14194,9 +14193,9 @@ msgstr ""
 "  git config pull.ff only       # 只進行快轉\n"
 "\n"
 "您可以將「git config」改成「git config --global」以設定\n"
-"所有版本庫的預設偏好設定。也可以每次在命令列呼叫\n"
+"所有版本庫的預設組態。也可以每次在命令列呼叫\n"
 "pull 命令時傳遞 --rebase、--no-rebase 或 --ff-only 覆蓋\n"
-"設定的預設值。\n"
+"組態中的預設值。\n"
 
 #: builtin/pull.c:885
 msgid "control for recursive fetching of submodules"
@@ -14224,7 +14223,7 @@ msgstr "在動作前後執行自動貯存和彈出貯存"
 
 #: builtin/pull.c:951
 msgid "Options related to fetching"
-msgstr "和取得相關的參數"
+msgstr "和取得相關的選項"
 
 #: builtin/pull.c:961
 msgid "force overwrite of local branch"
@@ -14378,7 +14377,7 @@ msgid ""
 "upstream, see 'push.autoSetupRemote' in 'git help config'.\n"
 msgstr ""
 "\n"
-"若要使沒有追蹤上游的分支自動配置，請參閱「git help config」中的\n"
+"若要使沒有追蹤上游的分支自動設定上游，請參閱「git help config」中的\n"
 "「push.autoSetupRemote」。\n"
 
 #: builtin/push.c:214
@@ -14423,7 +14422,7 @@ msgid ""
 "use 'git pull' before pushing again.\n"
 "See the 'Note about fast-forwards' in 'git push --help' for details."
 msgstr ""
-"更新被拒絕，因為您目前分支的最新提交落後於其對應的遠端分支。\n"
+"更新被拒絕，因為您目前分支的末端提交落後於其對應的遠端分支。\n"
 "如果您想要整合遠端更動，請在再次推送前使用「git pull」。詳見\n"
 "「git push --help」中的〈Note about fast-forwards〉小節。"
 
@@ -14434,7 +14433,7 @@ msgid ""
 "before pushing again.\n"
 "See the 'Note about fast-forwards' in 'git push --help' for details."
 msgstr ""
-"更新被拒絕，因為推送的某分支的最新提交落後於其對應的遠端分支。\n"
+"更新被拒絕，因為推送的某分支的末端提交落後於其對應的遠端分支。\n"
 "如果您想要整合遠端更動，請在再次推送前使用「git pull」。詳見\n"
 "「git push --help」中的〈Note about fast-forwards〉小節。"
 
@@ -14461,8 +14460,8 @@ msgid ""
 "or update a remote ref to make it point at a non-commit object,\n"
 "without using the '--force' option.\n"
 msgstr ""
-"如果不使用「--force」參數，您不能更新一個指向非提交物件的遠端引用，\n"
-"也不能更新遠端引用讓其指向一個非提交物件。\n"
+"如果不使用「--force」選項，您無法更新一個指向非提交物件的遠端引用，\n"
+"也無法更新遠端引用讓其指向一個非提交物件。\n"
 
 #: builtin/push.c:320
 msgid ""
@@ -14471,7 +14470,7 @@ msgid ""
 "remote changes, use 'git pull' before pushing again.\n"
 "See the 'Note about fast-forwards' in 'git push --help' for details."
 msgstr ""
-"更新被拒絕，因為遠端追蹤分支的最新提交自上次簽出後有改變。\n"
+"更新被拒絕，因為遠端追蹤分支的末端提交自上次簽出後有改變。\n"
 "如果您想要整合遠端更動，請在再次推送前使用「git pull」。\n"
 "詳見「git push --help」中的〈Note about fast-forwards〉小節。"
 
@@ -14529,7 +14528,7 @@ msgstr "刪除引用"
 
 #: builtin/push.c:715
 msgid "push tags (can't be used with --all or --branches or --mirror)"
-msgstr "推送標籤（不能和 --all、--branches 或 --mirror 一起使用）"
+msgstr "推送標籤（無法和 --all、--branches 或 --mirror 一起使用）"
 
 #: builtin/push.c:718 builtin/send-pack.c:195
 msgid "force updates"
@@ -14591,7 +14590,7 @@ msgstr "--delete 未接任何引用沒有意義"
 #: builtin/push.c:797 t/helper/test-bundle-uri.c:88
 #, c-format
 msgid "bad repository '%s'"
-msgstr "壞的版本庫「%s」"
+msgstr "無效的版本庫「%s」"
 
 #: builtin/push.c:803
 msgid ""
@@ -14632,7 +14631,7 @@ msgstr ""
 
 #: builtin/push.c:827
 msgid "push options must not have new line characters"
-msgstr "推送選項不能有換列符號"
+msgstr "推送選項不得包含換列符號"
 
 #: builtin/push.c:854
 msgid "--all can't be combined with refspecs"
@@ -14640,7 +14639,7 @@ msgstr "--all 無法和引用規格同時使用"
 
 #: builtin/push.c:858
 msgid "--mirror can't be combined with refspecs"
-msgstr "--mirror 不能和引用規格同時使用"
+msgstr "--mirror 無法和引用規格同時使用"
 
 #: builtin/push.c:880
 msgid "--atomic can only be used when pushing to one remote"
@@ -14930,14 +14929,14 @@ msgid ""
 "    git branch --set-upstream-to=%s/<branch> %s\n"
 "\n"
 msgstr ""
-"如果您想要為此分支建立追蹤訊息，您可以執行：\n"
+"如果您想要為此分支建立追蹤資訊，您可以執行：\n"
 "\n"
 "    git branch --set-upstream-to=%s/<branch> %s\n"
 "\n"
 
 #: builtin/rebase.c:1097
 msgid "exec commands cannot contain newlines"
-msgstr "exec 指令不能包含換列符號"
+msgstr "exec 指令不得包含換列符號"
 
 #: builtin/rebase.c:1101
 msgid "empty exec command"
@@ -15074,11 +15073,11 @@ msgstr "選項"
 
 #: builtin/rebase.c:1248
 msgid "pass the argument through to the merge strategy"
-msgstr "將參數傳遞給合併策略"
+msgstr "將引數傳遞給合併策略"
 
 #: builtin/rebase.c:1251
 msgid "rebase all reachable commits up to the root(s)"
-msgstr "將所有可以取得的提交重定基底到根提交"
+msgstr "將可達提交全部重定基底，直到根提交為止"
 
 #: builtin/rebase.c:1254
 msgid "automatically re-schedule any `exec` that fails"
@@ -15098,7 +15097,7 @@ msgid ""
 "Use `git rebase --abort` to terminate current rebase.\n"
 "Or downgrade to v2.33, or earlier, to complete the rebase."
 msgstr ""
-"`rebase --preserve-merges` (-p) 已不受支援。\n"
+"`rebase --preserve-merges`（-p） 已不受支援。\n"
 "請使用 `git rebase --abort` 終止目前的重定基底動作。\n"
 "或者是降級到 v2.33 或更早版本，以完成本重定基底動作。"
 
@@ -15109,7 +15108,7 @@ msgid ""
 "which is no longer supported; use 'merges' instead"
 msgstr ""
 "--preserve-merges 已被 --rebase-merges 取代\n"
-"註：您的 `pull.rebase` 設定可能也被設定為不受支援的「preserve」；\n"
+"註：您的 `pull.rebase` 組態可能也被設定為不受支援的「preserve」；\n"
 "請改用「merges」"
 
 #: builtin/rebase.c:1345
@@ -15122,7 +15121,7 @@ msgstr "動作 --edit-todo 只能用在互動式重定基底過程中。"
 
 #: builtin/rebase.c:1372
 msgid "Cannot read HEAD"
-msgstr "不能讀取 HEAD"
+msgstr "無法讀取 HEAD"
 
 #: builtin/rebase.c:1384
 msgid ""
@@ -15292,12 +15291,12 @@ msgstr ""
 "預設禁止更新非純版本庫的目前分支，因為您推送的內容將導致索引和工作區\n"
 "不一致，並且將需要執行「git reset --hard」將工作區符合到 HEAD。\n"
 "\n"
-"您可以在遠端版本庫中設定「receive.denyCurrentBranch」設定變數為\n"
+"您可以在遠端版本庫中將「receive.denyCurrentBranch」組態變數設定為\n"
 "「ignore」或「warn」以允許推送到目前分支。然而不推薦這麼做，除非您\n"
 "用某種方式將其工作區更新至您推送的狀態。\n"
 "\n"
-"若要封鎖此訊息且保持預設行為，設定「receive.denyCurrentBranch」\n"
-"設定變數為「refuse」。"
+"若不想再看到此訊息且保持預設行為，請將「receive.denyCurrentBranch」\n"
+"組態變數設定為「refuse」。"
 
 #: builtin/receive-pack.c:1356
 msgid ""
@@ -15313,10 +15312,10 @@ msgstr ""
 "預設禁止刪除目前分支，因為下一次「git clone」將不會簽出任何檔案，\n"
 "導致困惑。\n"
 "\n"
-"您可以在遠端版本庫中設定「receive.denyDeleteCurrent」設定變數為\n"
+"您可以在遠端版本庫中將「receive.denyDeleteCurrent」組態變數設定為\n"
 "「warn」（顯示警告訊息）或「ignore」（忽略警告訊息）以允許刪除目前分支。\n"
 "\n"
-"若要封鎖此訊息，您可以設定它為「refuse」。"
+"若不想再看到此訊息，可將此組態變數設定為「refuse」。"
 
 #: builtin/receive-pack.c:2555
 msgid "quiet"
@@ -15374,7 +15373,7 @@ msgstr "傳入「--%s」的時間戳「%s」無效"
 #: builtin/reflog.c:173 sequencer.c:2847
 #, c-format
 msgid "%s does not accept arguments: '%s'"
-msgstr "%s 不接受參數：「%s」"
+msgstr "%s 不接受引數：「%s」"
 
 #: builtin/reflog.c:191 builtin/reflog.c:314
 msgid "do not actually prune any entries"
@@ -15405,7 +15404,7 @@ msgstr "剪除舊於指定時間的項目"
 msgid ""
 "prune entries older than <time> that are not reachable from the current tip "
 "of the branch"
-msgstr "剪除早於 <time> 且不能從分支目前開頭到達的項目"
+msgstr "剪除早於 <time> 且從分支目前末端不可達的項目"
 
 #: builtin/reflog.c:209
 msgid "prune any reflog entries that point to broken commits"
@@ -15422,7 +15421,7 @@ msgstr "限制只處理目前工作區的引用日誌"
 #: builtin/reflog.c:239
 #, c-format
 msgid "Marking reachable objects..."
-msgstr "正在標記可以取得物件..."
+msgstr "正在標記可達物件...…"
 
 #: builtin/reflog.c:288 builtin/reflog.c:401
 #, c-format
@@ -15813,7 +15812,7 @@ msgid ""
 "or do not fetch any tag at all (--no-tags)"
 msgstr ""
 "抓取時匯入所有的標籤和關聯物件\n"
-"或者是完全不抓取所有標籤 (--no-tags)"
+"或者是完全不抓取所有標籤（--no-tags）"
 
 #: builtin/remote.c:196
 msgid "branch(es) to track"
@@ -15887,7 +15886,7 @@ msgid ""
 "\t%s:%d\n"
 "now names the non-existent remote '%s'"
 msgstr ""
-"位於下述位置的 %s 設定項 remote.pushDefault：\n"
+"位於下述位置的 %s 組態項目 remote.pushDefault：\n"
 "\t%s:%d\n"
 "現命名成不存在的遠端分支「%s」"
 
@@ -15935,7 +15934,7 @@ msgid ""
 msgstr ""
 "沒有更新非預設的取得引用規格\n"
 "\t%s\n"
-"\t如果必要請手動更新設定。"
+"\t如果必要請手動更新組態。"
 
 #: builtin/remote.c:989
 #, c-format
@@ -15980,7 +15979,7 @@ msgstr " ???"
 #: builtin/remote.c:1263
 #, c-format
 msgid "invalid branch.%s.merge; cannot rebase onto > 1 branch"
-msgstr "無效的 branch.%s.merge，不能重定基底到一個以上的分支"
+msgstr "無效的 branch.%s.merge，無法重定基底到一個以上的分支"
 
 #: builtin/remote.c:1272
 #, c-format
@@ -16035,12 +16034,12 @@ msgstr "本機已過時"
 #: builtin/remote.c:1350
 #, c-format
 msgid "    %-*s forces to %-*s (%s)"
-msgstr "    %-*s 強制推送至 %-*s (%s)"
+msgstr "    %-*s 強制推送至 %-*s （%s）"
 
 #: builtin/remote.c:1353
 #, c-format
 msgid "    %-*s pushes to %-*s (%s)"
-msgstr "    %-*s 推送至 %-*s (%s)"
+msgstr "    %-*s 推送至 %-*s （%s）"
 
 #: builtin/remote.c:1357
 #, c-format
@@ -16077,7 +16076,7 @@ msgstr "  推送位址：%s"
 
 #: builtin/remote.c:1458
 msgid "(no URL)"
-msgstr "(無 URL)"
+msgstr "（無 URL）"
 
 #: builtin/remote.c:1460 builtin/remote.c:1462 builtin/remote.c:1464
 #, c-format
@@ -16280,7 +16279,7 @@ msgid ""
 "--no-write-bitmap-index or disable the pack.writeBitmaps configuration."
 msgstr ""
 "增量 repack 和 bitmap 索引不相容。請使用 --no-write-bitmap-index\n"
-"或停用 pack.writeBitmaps 設定。"
+"或停用 pack.writeBitmaps 組態。"
 
 #: builtin/repack.c:154
 #, c-format
@@ -16293,11 +16292,11 @@ msgstr "所有內容打包到一個包檔案中"
 
 #: builtin/repack.c:196
 msgid "same as -a, and turn unreachable objects loose"
-msgstr "和 -a 相同，並將無法取得的物件設為鬆散物件"
+msgstr "和 -a 相同，但將不可達物件保留為鬆散物件"
 
 #: builtin/repack.c:199
 msgid "same as -a, pack unreachable cruft objects separately"
-msgstr "和 -a 相同，會獨立封裝無法存取的無用物件"
+msgstr "和 -a 相同，但將不可達的廢棄物件另外封裝"
 
 #: builtin/repack.c:201 builtin/repack.c:228
 msgid "approxidate"
@@ -16342,11 +16341,11 @@ msgstr "向 git-pack-objects 傳遞參數 --local"
 
 #: builtin/repack.c:224
 msgid "write bitmap index"
-msgstr "寫 bitmap 索引"
+msgstr "寫入位圖索引"
 
 #: builtin/repack.c:227
 msgid "pass --delta-islands to git-pack-objects"
-msgstr "向 git-pack-objects 傳遞參數 --delta-islands"
+msgstr "向 git-pack-objects 傳遞選項 --delta-islands"
 
 #: builtin/repack.c:229
 msgid "with -A, do not loosen objects older than this"
@@ -16354,7 +16353,7 @@ msgstr "使用 -A，不要將早於提供時間的物件過期"
 
 #: builtin/repack.c:231
 msgid "with -a, repack unreachable objects"
-msgstr "使用 -a ，重新對無法取得物件打包"
+msgstr "搭配 -a 時也重新封裝不可達的物件"
 
 #: builtin/repack.c:233
 msgid "size of the window used for delta compression"
@@ -16378,7 +16377,7 @@ msgstr "限制最大執行緒數"
 
 #: builtin/repack.c:241
 msgid "maximum size of each packfile"
-msgstr "每個 packfile 的最大尺寸"
+msgstr "每個封裝檔案的大小上限"
 
 #: builtin/repack.c:244
 msgid "repack objects in packs marked with .keep"
@@ -16394,7 +16393,7 @@ msgstr "尋找因數是 <N> 的等比數列"
 
 #: builtin/repack.c:251 builtin/repack.c:254
 msgid "write a multi-pack index of the resulting packs"
-msgstr "寫入結果包的多包索引"
+msgstr "為產生的封裝檔案寫入跨封裝檔案索引"
 
 #: builtin/repack.c:260
 msgid "pack prefix to store a pack containing filtered out objects"
@@ -16426,7 +16425,7 @@ msgstr "--drop-filtered 目前僅支援 --filter=blob:limit=<n>"
 
 #: builtin/repack.c:321
 msgid "--drop-filtered requires a promisor remote"
-msgstr "--drop-filtered 需要承諾者遠端"
+msgstr "--drop-filtered 需要提供缺漏物件的遠端"
 
 #: builtin/repack.c:342
 msgid ""
@@ -16443,7 +16442,7 @@ msgstr "無法捨棄「%s」（%s）：目前的索引仍引用此物件"
 
 #: builtin/repack.c:405
 msgid "cannot delete packs in a precious-objects repo"
-msgstr "不能刪除珍品版本庫中的封包"
+msgstr "無法刪除珍品版本庫中的封包"
 
 #: builtin/repack.c:441 builtin/repack.c:444
 #, c-format
@@ -16661,11 +16660,11 @@ msgstr "使用此格式"
 
 #: builtin/replace.c:584
 msgid "--format cannot be used when not listing"
-msgstr "非列出操作不能使用 --format"
+msgstr "非列出操作無法使用 --format"
 
 #: builtin/replace.c:592
 msgid "-f only makes sense when writing a replacement"
-msgstr "只有寫一個取代時 -f 才有意義"
+msgstr "-f 只在寫入取代引用時有效"
 
 #: builtin/replace.c:596
 msgid "--raw only makes sense with --edit"
@@ -16673,19 +16672,19 @@ msgstr "--raw 只有和 --edit 共用才有意義"
 
 #: builtin/replace.c:602
 msgid "-d needs at least one argument"
-msgstr "-d 需要至少一個參數"
+msgstr "-d 需要至少一個引數"
 
 #: builtin/replace.c:608
 msgid "bad number of arguments"
-msgstr "錯誤的參數個數"
+msgstr "引數數量不符"
 
 #: builtin/replace.c:614
 msgid "-e needs exactly one argument"
-msgstr "-e 需要且僅需要一個參數"
+msgstr "-e 需要且僅需要一個引數"
 
 #: builtin/replace.c:620
 msgid "-g needs at least one argument"
-msgstr "-g 需要至少一個參數"
+msgstr "-g 需要至少一個引數"
 
 #: builtin/replace.c:626
 msgid "--convert-graft-file takes no argument"
@@ -16790,7 +16789,7 @@ msgstr "顯示設定鍵"
 
 #: builtin/repo.c:374
 msgid "--keys cannot be used with a <key> or --all"
-msgstr "--keys 不能與 <key> 或 --all 一起使用"
+msgstr "--keys 無法與 <key> 或 --all 一起使用"
 
 #: builtin/repo.c:380
 msgid "unsupported output format"
@@ -16798,7 +16797,7 @@ msgstr "不支援的輸出格式"
 
 #: builtin/repo.c:383
 msgid "--all and <key> cannot be used together"
-msgstr "--all 和 <key> 不能同時使用"
+msgstr "--all 和 <key> 無法同時使用"
 
 #: builtin/repo.c:591
 msgid "References"
@@ -16827,7 +16826,7 @@ msgstr "其他"
 
 #: builtin/repo.c:600
 msgid "Reachable objects"
-msgstr "可到達物件"
+msgstr "可達物件"
 
 #: builtin/repo.c:603 builtin/repo.c:615 builtin/repo.c:627 builtin/repo.c:637
 msgid "Commits"
@@ -16961,7 +16960,7 @@ msgstr "HEAD 現在位於 %s"
 #: builtin/reset.c:242
 #, c-format
 msgid "Cannot do a %s reset in the middle of a merge."
-msgstr "在合併過程中不能做%s重設動作。"
+msgstr "在合併過程中無法做%s重設動作。"
 
 #: builtin/reset.c:351 builtin/stash.c:732 builtin/stash.c:814
 #: builtin/stash.c:838
@@ -17010,13 +17009,13 @@ msgstr "--mixed 帶路徑已棄用，請改用「git reset -- <路徑>」。"
 #: builtin/reset.c:459
 #, c-format
 msgid "Cannot do %s reset with paths."
-msgstr "不能帶路徑進行%s重設。"
+msgstr "無法帶路徑進行%s重設。"
 
 #  譯者：漢字之間無空格，故刪除%s前後空格
 #: builtin/reset.c:474
 #, c-format
 msgid "%s reset is not allowed in a bare repository"
-msgstr "不能對純版本庫進行%s重設"
+msgstr "無法對純版本庫進行%s重設"
 
 #: builtin/reset.c:505
 msgid "Unstaged changes after reset:"
@@ -17070,7 +17069,7 @@ msgstr "rev-list 不支援顯示註解"
 #: builtin/rev-list.c:984
 #, c-format
 msgid "marked counting and '%s' cannot be used together"
-msgstr "標記計數 (marked counting) 與「%s」不得同時使用"
+msgstr "標記計數與「%s」不得同時使用"
 
 #: builtin/rev-list.c:1044
 msgid "connectivity check failed"
@@ -17078,15 +17077,15 @@ msgstr "連通性檢查失敗"
 
 #: builtin/rev-parse.c:434
 msgid "git rev-parse --parseopt [<options>] -- [<args>...]"
-msgstr "git rev-parse --parseopt [<選項>] -- [<參數>...]"
+msgstr "git rev-parse --parseopt [<選項>] -- [<引數>...]"
 
 #: builtin/rev-parse.c:439
 msgid "keep the `--` passed as an arg"
-msgstr "保持 `--` 作為一個參數傳遞"
+msgstr "保持 `--` 作為一個引數傳遞"
 
 #: builtin/rev-parse.c:441
 msgid "stop parsing after the first non-option argument"
-msgstr "遇到第一個非選項參數後停止解析"
+msgstr "遇到第一個非選項引數後停止解析"
 
 #: builtin/rev-parse.c:444
 msgid "output in stuck long form"
@@ -17116,11 +17115,11 @@ msgid ""
 "\n"
 "Run \"git rev-parse --parseopt -h\" for more information on the first usage."
 msgstr ""
-"git rev-parse --parseopt [<選項>] -- [<參數>...]\n"
-"   或者：git rev-parse --sq-quote [<參數>...]\n"
-"   或者：git rev-parse [<選項>] [<參數>...]\n"
+"git rev-parse --parseopt [<選項>] -- [<引數>...]\n"
+"   或者：git rev-parse --sq-quote [<引數>...]\n"
+"   或者：git rev-parse [<選項>] [<引數>...]\n"
 "\n"
-"初次使用時執行「git rev-parse --parseopt -h」來獲得更多訊息。"
+"初次使用時執行「git rev-parse --parseopt -h」來取得更多資訊。"
 
 #: builtin/rev-parse.c:761
 msgid "--resolve-git-dir requires an argument"
@@ -17215,7 +17214,7 @@ msgstr "選項「%s」期望一個大於零的數字"
 #: builtin/revert.c:107
 #, c-format
 msgid "%s: %s cannot be used with %s"
-msgstr "%s：%s 不能和 %s 同時使用"
+msgstr "%s：%s 無法和 %s 同時使用"
 
 #: builtin/revert.c:122
 msgid "end revert or cherry-pick sequence"
@@ -17362,7 +17361,7 @@ msgstr "未提供 -r 選項不會遞迴刪除「%s」"
 #: builtin/rm.c:399
 #, c-format
 msgid "git rm: unable to remove %s"
-msgstr "git rm：不能刪除 %s"
+msgstr "git rm：無法刪除 %s"
 
 #: builtin/send-pack.c:19
 msgid ""
@@ -17400,7 +17399,7 @@ msgstr "列印來自遠端 helper 的狀態"
 
 #: builtin/shortlog.c:20
 msgid "git shortlog [<options>] [<revision-range>] [[--] <path>...]"
-msgstr "git shortlog [<選項>] [<版本範圍>] [[--] <路徑>...]"
+msgstr "git shortlog [<選項>] [<修訂版範圍>] [[--] <路徑>...]"
 
 #: builtin/shortlog.c:21
 msgid "git log --pretty=short | git shortlog [<options>]"
@@ -17454,7 +17453,7 @@ msgstr "依欄位分組"
 
 #: builtin/shortlog.c:453
 msgid "too many arguments given outside repository"
-msgstr "版本庫外執行提供了太多的參數"
+msgstr "版本庫外執行提供了太多的引數"
 
 #: builtin/show-branch.c:24
 msgid ""
@@ -17523,7 +17522,7 @@ msgstr "顯示可能合併的基礎"
 
 #: builtin/show-branch.c:688
 msgid "show refs unreachable from any other ref"
-msgstr "顯示沒有任何引用的的引用"
+msgstr "顯示從其他任何引用皆不可達的引用"
 
 #: builtin/show-branch.c:690
 msgid "show commits in topological order"
@@ -17535,7 +17534,7 @@ msgstr "只顯示不在第一個分支上的提交"
 
 #: builtin/show-branch.c:695
 msgid "show merges reachable from only one tip"
-msgstr "顯示僅一個分支可存取的合併提交"
+msgstr "顯示僅從一個末端提交可達的合併提交"
 
 #: builtin/show-branch.c:697
 msgid "topologically sort, maintaining date order where possible"
@@ -17572,7 +17571,7 @@ msgstr "無此引用 %s"
 #, c-format
 msgid "cannot handle more than %d rev."
 msgid_plural "cannot handle more than %d revs."
-msgstr[0] "不能處理 %d 個以上的版本。"
+msgstr[0] "無法處理 %d 個以上的版本。"
 
 #: builtin/show-branch.c:874
 #, c-format
@@ -17582,7 +17581,7 @@ msgstr "「%s」不是一個有效的引用。"
 #: builtin/show-branch.c:877
 #, c-format
 msgid "cannot find commit %s (%s)"
-msgstr "不能找到提交 %s（%s）"
+msgstr "無法找到提交 %s（%s）"
 
 #: builtin/show-index.c:29
 msgid "hash-algorithm"
@@ -17744,7 +17743,7 @@ msgstr "無法初始化工作區組態"
 
 #: builtin/sparse-checkout.c:434
 msgid "failed to modify sparse-index config"
-msgstr "無法修改稀疏索引設定"
+msgstr "無法修改稀疏索引組態"
 
 #: builtin/sparse-checkout.c:467 builtin/sparse-checkout.c:852
 #: builtin/sparse-checkout.c:915
@@ -17845,7 +17844,7 @@ msgstr ""
 
 #: builtin/sparse-checkout.c:924
 msgid "must be in a sparse-checkout to reapply sparsity patterns"
-msgstr "必須在稀疏提交才能重新套用稀疏樣式 (sparsity pattern)"
+msgstr "必須啟用稀疏簽出才能重新套用稀疏模式"
 
 #: builtin/sparse-checkout.c:981
 msgid "report each affected file, not just directories"
@@ -17896,8 +17895,7 @@ msgstr "使用 NUL 字元終止輸入和輸出檔案"
 
 #: builtin/sparse-checkout.c:1143
 msgid "when used with --rules-file interpret patterns as cone mode patterns"
-msgstr ""
-"與 --rules-file 搭配使用時，將 patterns (模式) 解釋為 cone 模式的 patterns"
+msgstr "與 --rules-file 搭配使用時，將 patterns （模式） 解釋為 cone 模式的 patterns"
 
 #: builtin/sparse-checkout.c:1145
 msgid "use patterns in <file> instead of the current ones."
@@ -17998,7 +17996,7 @@ msgstr "%s 不是一個有效的引用名"
 
 #: builtin/stash.c:327
 msgid "git stash clear with arguments is unimplemented"
-msgstr "尚未實作傳入參數的 git stash clear"
+msgstr "尚未實作傳入引數的 git stash clear"
 
 #: builtin/stash.c:546
 #, c-format
@@ -18106,7 +18104,7 @@ msgstr "貯存說明"
 
 #: builtin/stash.c:1124
 msgid "\"git stash store\" requires one <commit> argument"
-msgstr "「git stash store」需要一個 <提交> 參數"
+msgstr "「git stash store」需要一個 <提交> 引數"
 
 #: builtin/stash.c:1317
 msgid "No staged changes"
@@ -18138,11 +18136,11 @@ msgstr "無法儲存目前暫存狀態"
 
 #: builtin/stash.c:1587
 msgid "Cannot record working tree state"
-msgstr "不能記錄工作區狀態"
+msgstr "無法記錄工作區狀態"
 
 #: builtin/stash.c:1644
 msgid "Can't use --patch and --include-untracked or --all at the same time"
-msgstr "不能同時使用參數 --patch 和 --include-untracked 或 --all"
+msgstr "無法同時使用 --patch 和 --include-untracked 或 --all 引數"
 
 #: builtin/stash.c:1655
 msgid "Can't use --staged and --include-untracked or --all at the same time"
@@ -18291,7 +18289,7 @@ msgstr "為每一列的列首新增備註符和空格"
 msgid ""
 "could not look up configuration '%s'. Assuming this repository is its own "
 "authoritative upstream."
-msgstr "找不到「%s」組態設定。假定這個版本庫是其自身的官方上游。"
+msgstr "找不到「%s」組態項目。假定這個版本庫是其自身的官方上游。"
 
 #: builtin/submodule--helper.c:102 builtin/submodule--helper.c:2749
 #, c-format
@@ -18570,10 +18568,10 @@ msgid ""
 "submodule.alternateErrorStrategy to 'info' or, equivalently, clone with\n"
 "'--reference-if-able' instead of '--reference'."
 msgstr ""
-"從上級專案的備用版本庫計算得出的備用版本庫無效。\n"
-"這種情況下，請設定 submodule.alternateErrorStrategy 為「info」\n"
-"以允許 Git 不用備用版本庫拓製，亦可使用等效的「--reference-if-able」\n"
-"而非「--reference」拓製。"
+"從上級專案的備用物件儲存區推得的路徑無效。\n"
+"若要在沒有備用物件儲存區的情況下繼續拓製，請將 "
+"submodule.alternateErrorStrategy 設定為「info」，\n"
+"或在拓製時以「--reference-if-able」取代「--reference」。"
 
 #: builtin/submodule--helper.c:1793
 #, c-format
@@ -18583,17 +18581,17 @@ msgstr "無法取得 gitdir「%s」的版本庫控制代碼"
 #: builtin/submodule--helper.c:1818 builtin/submodule--helper.c:1821
 #, c-format
 msgid "submodule '%s' cannot add alternate: %s"
-msgstr "子模組「%s」不能新增版本庫備選：%s"
+msgstr "無法為子模組「%s」新增備用物件儲存區：%s"
 
 #: builtin/submodule--helper.c:1859
 #, c-format
 msgid "Value '%s' for submodule.alternateErrorStrategy is not recognized"
-msgstr "不能識別 submodule.alternateErrorStrategy 的取值「%s」"
+msgstr "無法辨識 submodule.alternateErrorStrategy 的值「%s」"
 
 #: builtin/submodule--helper.c:1867
 #, c-format
 msgid "Value '%s' for submodule.alternateLocation is not recognized"
-msgstr "不能識別 submodule.alternateLocation 的取值「%s」"
+msgstr "無法辨識 submodule.alternateLocation 的值「%s」"
 
 #: builtin/submodule--helper.c:1928 builtin/submodule--helper.c:1986
 #: builtin/submodule--helper.c:1993
@@ -18622,7 +18620,7 @@ msgstr "無法取得「%s」的子模組目錄"
 
 #: builtin/submodule--helper.c:2058
 msgid "alternative anchor for relative paths"
-msgstr "相對路徑的替代錨記（anchor）"
+msgstr "相對路徑的替代基準"
 
 #: builtin/submodule--helper.c:2061
 msgid "where the new submodule will be cloned to"
@@ -19141,7 +19139,7 @@ msgstr ""
 
 #: builtin/tag.c:309
 msgid "bad object type."
-msgstr "壞的物件類型。"
+msgstr "無效的物件類型。"
 
 #: builtin/tag.c:373
 msgid "no tag message?"
@@ -19264,7 +19262,7 @@ msgstr "無法在串流中寫入物件"
 #: builtin/unpack-objects.c:409
 #, c-format
 msgid "inflate returned (%d)"
-msgstr "inflate 回傳 (%d)"
+msgstr "inflate 回傳（%d）"
 
 #: builtin/unpack-objects.c:416
 msgid "invalid blob object from stream"
@@ -19296,27 +19294,27 @@ msgstr "在「%s」中測試 mtime "
 
 #: builtin/update-index.c:166
 msgid "directory stat info does not change after adding a new file"
-msgstr "新增一個新檔案後，目錄的狀態訊息未改變"
+msgstr "新增一個新檔案後，目錄的狀態資訊未改變"
 
 #: builtin/update-index.c:179
 msgid "directory stat info does not change after adding a new directory"
-msgstr "新增一個新目錄後，目錄的狀態訊息未改變"
+msgstr "新增一個新目錄後，目錄的狀態資訊未改變"
 
 #: builtin/update-index.c:192
 msgid "directory stat info changes after updating a file"
-msgstr "更新一個檔案後，目錄的狀態訊息被修改"
+msgstr "更新一個檔案後，目錄的狀態資訊被修改"
 
 #: builtin/update-index.c:203
 msgid "directory stat info changes after adding a file inside subdirectory"
-msgstr "在子目錄中新增檔案後，目錄的狀態訊息被修改"
+msgstr "在子目錄中新增檔案後，目錄的狀態資訊被修改"
 
 #: builtin/update-index.c:214
 msgid "directory stat info does not change after deleting a file"
-msgstr "刪除一個檔案後，目錄的狀態訊息未改變"
+msgstr "刪除一個檔案後，目錄的狀態資訊未改變"
 
 #: builtin/update-index.c:227
 msgid "directory stat info does not change after deleting a directory"
-msgstr "刪除一個目錄後，目錄的狀態訊息未改變"
+msgstr "刪除一個目錄後，目錄的狀態資訊未改變"
 
 #: builtin/update-index.c:234
 msgid " OK"
@@ -19352,7 +19350,7 @@ msgstr "即使索引區包含未合併的條目也執行重新整理"
 
 #: builtin/update-index.c:954
 msgid "refresh stat information"
-msgstr "重新整理統計訊息"
+msgstr "重新整理狀態資訊"
 
 #: builtin/update-index.c:958
 msgid "like --refresh, but ignore assume-unchanged setting"
@@ -19424,7 +19422,7 @@ msgstr "在標準輸出顯示動作"
 
 #: builtin/update-index.c:1057
 msgid "(for porcelains) forget saved unresolved conflicts"
-msgstr "(for porcelains) 忘記儲存的未解決的衝突"
+msgstr "（供高階指令使用）捨棄已儲存的未解決衝突"
 
 #: builtin/update-index.c:1061
 msgid "write index in this format"
@@ -19452,7 +19450,7 @@ msgstr "無需檢測檔案系統，啟用對未追蹤檔案的快取"
 
 #: builtin/update-index.c:1073
 msgid "write out the index even if is not flagged as changed"
-msgstr "即使沒有被標記為已更改，也要寫出索引"
+msgstr "即使索引未標記為已變更，也要寫入索引"
 
 #: builtin/update-index.c:1075
 msgid "enable or disable file system monitor"
@@ -19548,7 +19546,7 @@ msgstr "刪除引用"
 
 #: builtin/update-ref.c:826
 msgid "stdin has NUL-terminated arguments"
-msgstr "標準輸入有以 NUL 字元終止的參數"
+msgstr "標準輸入有以 NUL 字元終止的引數"
 
 #: builtin/update-ref.c:827
 msgid "read updates from stdin"
@@ -19560,7 +19558,7 @@ msgstr "批次引用更新"
 
 #: builtin/update-server-info.c:20
 msgid "update the info files from scratch"
-msgstr "從頭開始更新檔案訊息"
+msgstr "從頭更新資訊檔案"
 
 #: builtin/upload-pack.c:17
 msgid ""
@@ -19831,7 +19829,7 @@ msgstr ""
 "    git worktree add -b %s %s <remote>/%s\n"
 "\n"
 "如果您希望一律優先使用某個遠端（例如「origin」），\n"
-"可以在組態檔中設定 checkout.defaultRemote=origin。"
+"可以在組態檔案中設定 checkout.defaultRemote=origin。"
 
 #: builtin/worktree.c:837
 msgid "checkout <branch> even if already checked out in other worktree"
@@ -19930,7 +19928,7 @@ msgstr "「%s」未被鎖定"
 
 #: builtin/worktree.c:1289
 msgid "working trees containing submodules cannot be moved or removed"
-msgstr "不能移動或刪除包含子模組的工作區"
+msgstr "無法移動或刪除包含子模組的工作區"
 
 #: builtin/worktree.c:1298
 msgid "force move even if worktree is dirty or locked"
@@ -20034,7 +20032,7 @@ msgstr "<前綴>/"
 
 #: builtin/write-tree.c:34
 msgid "write tree object for a subdirectory <prefix>"
-msgstr "將 <前綴> 子目錄內容寫到一個樹狀物件"
+msgstr "將子目錄 <前綴> 的內容寫入樹狀物件"
 
 #: builtin/write-tree.c:40
 msgid "only useful for debugging"
@@ -20080,7 +20078,7 @@ msgstr "無法辨識從 URI「%s」取得的套件包模式"
 #: bundle-uri.c:775
 #, c-format
 msgid "exceeded bundle URI recursion limit (%d)"
-msgstr "超出套件包 URI 遞迴限制 (%d)"
+msgstr "超出套件包 URI 遞迴限制（%d）"
 
 #: bundle-uri.c:781
 #, c-format
@@ -20100,7 +20098,7 @@ msgstr "位於 URI「%s」的檔案不是套件包或套件包清單"
 #: bundle-uri.c:963
 #, c-format
 msgid "config '%s' has no value"
-msgstr "設定「%s」沒有值"
+msgstr "組態項目「%s」沒有值"
 
 #: bundle-uri.c:976
 #, c-format
@@ -20330,7 +20328,7 @@ msgstr "提供版本庫物件的內容或詳細資訊"
 
 #: command-list.h:67
 msgid "Display gitattributes information"
-msgstr "顯示 gitattributes 訊息"
+msgstr "顯示 gitattributes 資訊"
 
 #: command-list.h:68
 msgid "Debug gitignore / exclude files"
@@ -20482,7 +20480,7 @@ msgstr "生成一個合併提交說明"
 
 #: command-list.h:105
 msgid "Output information on each ref"
-msgstr "對每一個引用輸出訊息"
+msgstr "對每一個引用輸出資訊"
 
 #: command-list.h:106
 msgid "Run a Git command on a list of repositories"
@@ -20522,7 +20520,7 @@ msgstr "從一個檔案計算物件 ID，也能順帶建立一個物件"
 
 #: command-list.h:115
 msgid "Display help information about Git"
-msgstr "顯示 Git 的說明訊息"
+msgstr "顯示 Git 的說明資訊"
 
 #: command-list.h:116
 msgid "EXPERIMENTAL: Rewrite history"
@@ -20550,7 +20548,7 @@ msgstr "從標準輸入將一組修補檔傳送到IMAP資料夾"
 
 #: command-list.h:122
 msgid "Build pack index file for an existing packed archive"
-msgstr "從一個現存的包存檔檔案建立包索引"
+msgstr "為既有的封裝檔案建立索引"
 
 #: command-list.h:123
 msgid "Create an empty Git repository or reinitialize an existing one"
@@ -20574,7 +20572,7 @@ msgstr "顯示提交日誌"
 
 #: command-list.h:128
 msgid "Show information about files in the index and the working tree"
-msgstr "顯示索引和工作區中檔案的訊息"
+msgstr "顯示索引和工作區中檔案的資訊"
 
 #: command-list.h:129
 msgid "List references in a remote repository"
@@ -20634,7 +20632,7 @@ msgstr "基於 ls-tree 的格式化文字建立一個樹狀物件"
 
 #: command-list.h:143
 msgid "Write and verify multi-pack-indexes"
-msgstr "寫入和驗證多包索引"
+msgstr "寫入和驗證跨封裝檔案索引"
 
 #: command-list.h:144
 msgid "Move or rename a file, a directory, or a symlink"
@@ -20659,7 +20657,7 @@ msgstr "建立物件的存檔包"
 
 #: command-list.h:149
 msgid "Find redundant pack files"
-msgstr "尋找冗餘的包檔案"
+msgstr "尋找冗餘的封裝檔案"
 
 #: command-list.h:150
 msgid "Pack heads and tags for efficient repository access"
@@ -20671,11 +20669,11 @@ msgstr "計算修補檔案的唯一 ID"
 
 #: command-list.h:152
 msgid "Prune all unreachable objects from the object database"
-msgstr "剪除物件庫中所有無法取得的物件"
+msgstr "從物件資料庫中剪除所有不可達的物件"
 
 #: command-list.h:153
 msgid "Remove extra objects that are already in pack files"
-msgstr "刪除已經在包檔案中的多餘物件"
+msgstr "刪除已經在封裝檔案中的多餘物件"
 
 #: command-list.h:154
 msgid "Fetch from and integrate with another repository or a local branch"
@@ -20695,11 +20693,11 @@ msgstr "比較兩個提交範圍（如一個分支的兩個版本）"
 
 #: command-list.h:158
 msgid "Reads tree information into the index"
-msgstr "將樹訊息讀取到索引"
+msgstr "將樹資訊讀取到索引"
 
 #: command-list.h:159
 msgid "Reapply commits on top of another base tip"
-msgstr "在另一個分支上重新套用提交"
+msgstr "在另一個基底的末端提交上重新套用提交"
 
 #: command-list.h:160
 msgid "Receive what is pushed into the repository"
@@ -20707,7 +20705,7 @@ msgstr "接收推送到版本庫中的物件"
 
 #: command-list.h:161
 msgid "Manage reflog information"
-msgstr "管理 reflog 訊息"
+msgstr "管理 reflog 資訊"
 
 #: command-list.h:162
 msgid "Low-level access to refs"
@@ -20864,7 +20862,7 @@ msgstr "安全地更新儲存於引用中的物件名稱"
 
 #: command-list.h:200
 msgid "Update auxiliary info file to help dumb servers"
-msgstr "更新輔助訊息檔案以協助啞協定服務"
+msgstr "更新輔助資訊檔案以協助啞協定服務"
 
 #: command-list.h:201
 msgid "Send archive back to git-archive"
@@ -21048,7 +21046,7 @@ msgstr "Git 入門"
 
 #: command-list.h:246
 msgid "Git web interface (web frontend to Git repositories)"
-msgstr "Git web 介面（Git 版本庫的 web 前端）"
+msgstr "瀏覽 Git 版本庫的網頁介面"
 
 #: command-list.h:247
 msgid "An overview of recommended workflows with Git"
@@ -21184,7 +21182,7 @@ msgstr "正在載入提交圖中的已知提交"
 
 #: commit-graph.c:1592
 msgid "Expanding reachable commits in commit graph"
-msgstr "正在展開提交圖中的可觸及提交"
+msgstr "正在展開提交圖中的可達提交"
 
 #: commit-graph.c:1613
 msgid "Clearing commit marks in commit graph"
@@ -21247,7 +21245,7 @@ msgstr "無法調整「%s」的共用權限"
 #, c-format
 msgid "Writing out commit graph in %d pass"
 msgid_plural "Writing out commit graph in %d passes"
-msgstr[0] "正在用 %d 步寫出提交圖"
+msgstr[0] "正在分 %d 階段寫入提交圖"
 
 #: commit-graph.c:2228
 msgid "unable to open commit-graph chain file"
@@ -21416,7 +21414,7 @@ msgstr "提交 %s 有一個非可信的聲稱來自 %s 的 GPG 簽名。"
 #: commit.c:1380
 #, c-format
 msgid "Commit %s has a bad GPG signature allegedly by %s."
-msgstr "提交 %s 有一個錯誤的聲稱來自 %s 的 GPG 簽名。"
+msgstr "提交 %s 含有聲稱由 %s 簽署的無效 GPG 簽章。"
 
 #: commit.c:1383
 #, c-format
@@ -21600,7 +21598,7 @@ msgstr "複製 SID 失敗（%ld）"
 #: compat/mingw.c:3412
 #, c-format
 msgid "failed to get owner for '%s' (%ld)"
-msgstr "無法取得「%s」的所有者 (%ld)"
+msgstr "無法取得「%s」的所有者（%ld）"
 
 #: compat/obstack.c:406 compat/obstack.c:408
 msgid "memory exhausted"
@@ -21699,7 +21697,7 @@ msgstr "無法啟動「%s」的 worker[0]"
 #: compat/simple-ipc/ipc-win32.c:407
 #, c-format
 msgid "ConnectNamedPipe failed for '%s' (%lu)"
-msgstr "對「%s」進行 ConnectNamedPipe 失敗 (%lu)"
+msgstr "對「%s」進行 ConnectNamedPipe 失敗（%lu）"
 
 #: compat/simple-ipc/ipc-win32.c:488
 #, c-format
@@ -21746,11 +21744,11 @@ msgstr "無法展開包含路徑「%s」"
 
 #: config.c:166
 msgid "relative config includes must come from files"
-msgstr "相對路徑的設定檔案引用必須來自於檔案"
+msgstr "相對路徑的組態檔案引用必須來自於檔案"
 
 #: config.c:218
 msgid "relative config include conditionals must come from files"
-msgstr "相對路徑的設定檔案條件引用必須來自於檔案"
+msgstr "相對路徑的組態檔案條件引用必須來自於檔案"
 
 #: config.c:376
 msgid ""
@@ -21763,17 +21761,17 @@ msgstr ""
 #: config.c:537
 #, c-format
 msgid "invalid config format: %s"
-msgstr "無效的設定檔格式：%s"
+msgstr "無效的組態格式：%s"
 
 #: config.c:541
 #, c-format
 msgid "missing environment variable name for configuration '%.*s'"
-msgstr "缺少「%.*s」組態設定的環境變數名稱"
+msgstr "缺少「%.*s」組態項目的環境變數名稱"
 
 #: config.c:546
 #, c-format
 msgid "missing environment variable '%s' for configuration '%.*s'"
-msgstr "缺少環境變數「%s」（於「%.*s」組態設定）"
+msgstr "缺少環境變數「%s」（於「%.*s」組態項目）"
 
 #: config.c:586
 #, c-format
@@ -21797,12 +21795,12 @@ msgstr "無效鍵名（有換列符號）：%s"
 
 #: config.c:658
 msgid "empty config key"
-msgstr "空白設定鍵"
+msgstr "空白組態鍵"
 
 #: config.c:689 config.c:698
 #, c-format
 msgid "bogus config parameter: %s"
-msgstr "偽設定參數：%s"
+msgstr "無效的組態參數：%s"
 
 #: config.c:713 config.c:730 config.c:737 config.c:746
 #, c-format
@@ -21822,42 +21820,42 @@ msgstr "%s 中的項目過多"
 #: config.c:789
 #, c-format
 msgid "missing config key %s"
-msgstr "缺少 %s 設定鍵"
+msgstr "缺少 %s 組態鍵"
 
 #: config.c:797
 #, c-format
 msgid "missing config value %s"
-msgstr "缺少 %s 設定值"
+msgstr "缺少 %s 組態值"
 
 #: config.c:1170
 #, c-format
 msgid "bad config line %d in blob %s"
-msgstr "資料物件 %2$s 中錯誤的設定列 %1$d"
+msgstr "資料物件 %2$s 中的第 %1$d 列組態無效"
 
 #: config.c:1174
 #, c-format
 msgid "bad config line %d in file %s"
-msgstr "檔案 %2$s 中錯誤的設定列 %1$d"
+msgstr "檔案 %2$s 中的第 %1$d 列組態無效"
 
 #: config.c:1178
 #, c-format
 msgid "bad config line %d in standard input"
-msgstr "標準輸入中錯誤的設定列 %d"
+msgstr "標準輸入中的第 %d 列組態無效"
 
 #: config.c:1182
 #, c-format
 msgid "bad config line %d in submodule-blob %s"
-msgstr "子模組資料物件 %2$s 中錯誤的設定列 %1$d"
+msgstr "子模組資料物件 %2$s 中的第 %1$d 列組態無效"
 
 #: config.c:1186
 #, c-format
 msgid "bad config line %d in command line %s"
-msgstr "命令列 %2$s 中錯誤的第 %1$d 列設定"
+msgstr "命令列 %2$s 中的第 %1$d 列組態無效"
 
 #: config.c:1190
 #, c-format
 msgid "bad config line %d in %s"
-msgstr "在 %2$s 中錯誤的設定列 %1$d"
+msgstr "%2$s 中的第 %1$d 列組態無效"
 
 #: config.c:1219
 msgid "out of range"
@@ -21870,37 +21868,37 @@ msgstr "無效的單位"
 #: config.c:1220
 #, c-format
 msgid "bad numeric config value '%s' for '%s': %s"
-msgstr "設定變數「%2$s」的數字取值「%1$s」設定錯誤：%3$s"
+msgstr "組態變數「%2$s」的數值「%1$s」無效：%3$s"
 
 #: config.c:1233
 #, c-format
 msgid "bad numeric config value '%s' for '%s' in blob %s: %s"
-msgstr "資料物件 %3$s 中設定變數「%2$s」錯誤的取值「%1$s」：%4$s"
+msgstr "資料物件 %3$s 中組態變數「%2$s」的數值「%1$s」無效：%4$s"
 
 #: config.c:1236
 #, c-format
 msgid "bad numeric config value '%s' for '%s' in file %s: %s"
-msgstr "檔案 %3$s 中設定變數「%2$s」錯誤的取值「%1$s」：%4$s"
+msgstr "檔案 %3$s 中組態變數「%2$s」的數值「%1$s」無效：%4$s"
 
 #: config.c:1239
 #, c-format
 msgid "bad numeric config value '%s' for '%s' in standard input: %s"
-msgstr "標準輸入中設定變數「%2$s」錯誤的取值「%1$s」：%3$s"
+msgstr "標準輸入中組態變數「%2$s」的數值「%1$s」無效：%3$s"
 
 #: config.c:1242
 #, c-format
 msgid "bad numeric config value '%s' for '%s' in submodule-blob %s: %s"
-msgstr "子模組資料 %3$s 中設定變數「%2$s」錯誤的取值「%1$s」：%4$s"
+msgstr "子模組資料 %3$s 中組態變數「%2$s」的數值「%1$s」無效：%4$s"
 
 #: config.c:1245
 #, c-format
 msgid "bad numeric config value '%s' for '%s' in command line %s: %s"
-msgstr "命令列 %3$s 中設定變數「%2$s」錯誤的取值「%1$s」：%4$s"
+msgstr "命令列 %3$s 中組態變數「%2$s」的數值「%1$s」無效：%4$s"
 
 #: config.c:1248
 #, c-format
 msgid "bad numeric config value '%s' for '%s' in %s: %s"
-msgstr "在 %3$s 中設定變數「%2$s」錯誤的取值「%1$s」：%4$s"
+msgstr "在 %3$s 中組態變數「%2$s」的數值「%1$s」無效：%4$s"
 
 #: config.c:1355
 #, c-format
@@ -21915,7 +21913,7 @@ msgstr "「%2$s」的值「%1$s」不是一個有效的時間戳"
 #: config.c:1506
 #, c-format
 msgid "unable to load config blob object '%s'"
-msgstr "無法從資料物件「%s」載入設定"
+msgstr "無法從資料物件「%s」載入組態"
 
 #: config.c:1509
 #, c-format
@@ -21925,11 +21923,11 @@ msgstr "引用「%s」沒有指向一個資料物件"
 #: config.c:1528
 #, c-format
 msgid "unable to resolve config blob '%s'"
-msgstr "不能解析設定物件「%s」"
+msgstr "無法解析組態資料物件「%s」"
 
 #: config.c:1638
 msgid "unable to parse command-line config"
-msgstr "無法解析命令列中的設定"
+msgstr "無法解析命令列中的組態"
 
 #: config.c:2213
 #, c-format
@@ -21940,7 +21938,7 @@ msgid ""
 "%s"
 msgstr ""
 "\n"
-"如果要使用預設的備註字串 (#)，請執行\n"
+"如果要使用預設的備註字串（#），請執行\n"
 "\n"
 "%s"
 
@@ -21975,7 +21973,7 @@ msgstr "「%s=auto」已經棄用，將在 Git 3.0 中移除"
 
 #: config.c:2351
 msgid "unknown error occurred while reading the configuration files"
-msgstr "在讀取設定檔案時遇到未知錯誤"
+msgstr "在讀取組態檔案時遇到未知錯誤"
 
 #: config.c:2513
 #, c-format
@@ -21990,12 +21988,12 @@ msgstr "splitIndex.maxPercentChange 的取值「%d」應該介於 0 和 100 之�
 #: config.c:2591
 #, c-format
 msgid "unable to parse '%s' from command-line config"
-msgstr "無法解析命令列設定中的「%s」"
+msgstr "無法解析命令列組態中的「%s」"
 
 #: config.c:2593
 #, c-format
 msgid "bad config variable '%s' in file '%s' at line %d"
-msgstr "在檔案「%2$s」的第 %3$d 列發現錯誤的設定變數「%1$s」"
+msgstr "檔案「%2$s」第 %3$d 列的組態變數「%1$s」無效"
 
 #: config.c:2679
 #, c-format
@@ -22010,7 +22008,7 @@ msgstr "%s 有多個取值"
 #: config.c:2741
 #, c-format
 msgid "failed to write new configuration file %s"
-msgstr "寫入新的設定檔案 %s 失敗"
+msgstr "寫入新的組態檔案 %s 失敗"
 
 #: config.c:2966
 #, c-format
@@ -22035,7 +22033,7 @@ msgstr "開啟 %s"
 #: config.c:3191
 #, c-format
 msgid "invalid config file %s"
-msgstr "無效的設定檔案 %s"
+msgstr "無效的組態檔案 %s"
 
 #: config.c:3204 config.c:3476
 #, c-format
@@ -22045,7 +22043,7 @@ msgstr "對 %s 呼叫 fstat 失敗"
 #: config.c:3215
 #, c-format
 msgid "unable to mmap '%s'%s"
-msgstr "無法將檔案「%s」映射到記憶體（mmap）%s"
+msgstr "無法將檔案「%s」映射到記憶體%s"
 
 #: config.c:3225 config.c:3481
 #, c-format
@@ -22117,7 +22115,7 @@ msgstr "協定錯誤：預期淺拓製 sha-1，卻得到「%s」"
 
 #: connect.c:324
 msgid "repository on the other end cannot be shallow"
-msgstr "另一端的版本庫不能是淺拓製版本庫"
+msgstr "另一端的版本庫不得是淺拓製版本庫"
 
 #: connect.c:363
 msgid "invalid packet"
@@ -22236,7 +22234,7 @@ msgstr "已阻止奇怪的埠號「%s」"
 #: connect.c:1085
 #, c-format
 msgid "cannot start proxy %s"
-msgstr "不能啟動代理 %s"
+msgstr "無法啟動代理 %s"
 
 #: connect.c:1130
 #, c-format
@@ -22249,7 +22247,7 @@ msgstr "未指定路徑，執行「git help pull」檢視有效的 url 語法"
 
 #: connect.c:1298
 msgid "newline is forbidden in git:// hosts and repo paths"
-msgstr "git:// 主機名稱和版本庫路徑中不能有換列"
+msgstr "git:// 主機名稱和版本庫路徑不得包含換列符號"
 
 #: connect.c:1355
 msgid "ssh variant 'simple' does not support -4"
@@ -22357,12 +22355,12 @@ msgstr "將「%s」的編碼從 %s 到 %s 來迴轉換不一致"
 #: convert.c:667
 #, c-format
 msgid "cannot fork to run external filter '%s'"
-msgstr "不能 fork 以執行外部過濾器「%s」"
+msgstr "無法 fork 以執行外部過濾器「%s」"
 
 #: convert.c:687
 #, c-format
 msgid "cannot feed the input to external filter '%s'"
-msgstr "不能將輸入傳遞給外部過濾器「%s」"
+msgstr "無法將輸入傳遞給外部過濾器「%s」"
 
 #: convert.c:694
 #, c-format
@@ -22512,28 +22510,28 @@ msgstr[0] "%<PRIuMAX> 年前"
 
 #: delta-islands.c:269
 msgid "Propagating island marks"
-msgstr "正在傳播資料島標記"
+msgstr "正在傳播增量壓縮分組的標記"
 
 #: delta-islands.c:287
 #, c-format
 msgid "bad tree object %s"
-msgstr "壞的樹狀物件 %s"
+msgstr "無效的樹狀物件 %s"
 
 #: delta-islands.c:359
 #, c-format
 msgid "failed to load island regex for '%s': %s"
-msgstr "未能載入「%s」的資料島常規表示式：%s"
+msgstr "無法載入「%s」的增量壓縮分組常規表示式：%s"
 
 #: delta-islands.c:417
 #, c-format
 msgid "island regex from config has too many capture groups (max=%d)"
-msgstr "來自 config 的資料島常規表示式有太多的擷取群組（最多 %d 個）"
+msgstr "組態中的增量壓縮分組常規表示式含有太多擷取群組（最多 %d 個）"
 
 #: delta-islands.c:499
 #, c-format
 msgid "Marked %d island, done.\n"
 msgid_plural "Marked %d islands, done.\n"
-msgstr[0] "已標記 %d 個資料島，結束。\n"
+msgstr[0] "已標記 %d 個增量壓縮分組。\n"
 
 #: diagnose.c:47
 #, c-format
@@ -22578,7 +22576,7 @@ msgstr "--merge-base 跟範圍無法搭配運作"
 
 #: diff-lib.c:614
 msgid "unable to get HEAD"
-msgstr "不能取得 HEAD"
+msgstr "無法取得 HEAD"
 
 #: diff-lib.c:622
 msgid "no merge base found"
@@ -22594,7 +22592,7 @@ msgstr "無法比對 stdin 和目錄"
 
 #: diff-no-index.c:334
 msgid "cannot compare a named pipe to a directory"
-msgstr "無法比對命名管線 (pipe) 和目錄"
+msgstr "無法比對命名管線和目錄"
 
 #: diff-no-index.c:352
 msgid "git diff --no-index [<options>] <path> <path> [<pathspec>...]"
@@ -22616,7 +22614,7 @@ msgstr "只當兩個路徑都是目錄時，才支援使用路徑規格限制比
 #: diff.c:179
 #, c-format
 msgid "  Failed to parse dirstat cut-off percentage '%s'\n"
-msgstr "  無法解析 dirstat 截止（cut-off）百分比「%s」\n"
+msgstr "  無法解析 dirstat 的門檻百分比「%s」\n"
 
 #  譯者：請維持前導空格
 #: diff.c:184
@@ -22645,12 +22643,12 @@ msgstr ""
 msgid ""
 "color-moved-ws: allow-indentation-change cannot be combined with other "
 "whitespace modes"
-msgstr "color-moved-ws：allow-indentation-change 不能與其他空白字元模式共用"
+msgstr "color-moved-ws：allow-indentation-change 無法與其他空白字元模式共用"
 
 #: diff.c:457
 #, c-format
 msgid "Unknown value for 'diff.submodule' config variable: '%s'"
-msgstr "設定變數「diff.submodule」未知的取值：「%s」"
+msgstr "組態變數「diff.submodule」未知的取值：「%s」"
 
 #: diff.c:527
 #, c-format
@@ -22658,7 +22656,7 @@ msgid ""
 "Found errors in 'diff.dirstat' config variable:\n"
 "%s"
 msgstr ""
-"發現設定變數「diff.dirstat」中的錯誤：\n"
+"發現組態變數「diff.dirstat」中的錯誤：\n"
 "%s"
 
 #: diff.c:4797
@@ -22728,7 +22726,7 @@ msgstr "--find-object 需要一個 git 版本庫"
 #: diff.c:5497
 #, c-format
 msgid "unable to resolve '%s'"
-msgstr "不能解析「%s」"
+msgstr "無法解析「%s」"
 
 #: diff.c:5547 diff.c:5553
 #, c-format
@@ -22743,7 +22741,7 @@ msgstr "%s 期望一個字元，得到「%s」"
 #: diff.c:5586
 #, c-format
 msgid "bad --color-moved argument: %s"
-msgstr "壞的 --color-moved 參數：%s"
+msgstr "無效的 --color-moved 引數：%s"
 
 #: diff.c:5605
 #, c-format
@@ -22753,7 +22751,7 @@ msgstr "--color-moved-ws 中的無效模式「%s」"
 #: diff.c:5697 diff.c:5717
 #, c-format
 msgid "invalid argument to %s"
-msgstr "%s 的參數無效"
+msgstr "%s 的引數無效"
 
 #: diff.c:5740
 #, c-format
@@ -22786,7 +22784,7 @@ msgstr "%s 預期非負整數"
 #: diff.c:5956
 #, c-format
 msgid "bad --word-diff argument: %s"
-msgstr "壞的 --word-diff 參數：%s"
+msgstr "無效的 --word-diff 引數：%s"
 
 #: diff.c:6014
 msgid "Diff output format options"
@@ -22863,7 +22861,7 @@ msgstr "<寬度>[,<檔案名寬度>[,<次數>]]"
 
 #: diff.c:6070
 msgid "generate diffstat"
-msgstr "生成差異統計（diffstat）"
+msgstr "產生差異統計"
 
 #: diff.c:6072 diff.c:6075 diff.c:6078
 msgid "<width>"
@@ -23278,11 +23276,11 @@ msgstr "停用 cone 樣式符合模式"
 #: dir.c:1324
 #, c-format
 msgid "cannot use %s as an exclude file"
-msgstr "不能將 %s 用作排除檔案"
+msgstr "無法將 %s 用作排除檔案"
 
 #: dir.c:2908
 msgid "failed to get kernel name and information"
-msgstr "無法獲得核心名稱和訊息"
+msgstr "無法獲得核心名稱和資訊"
 
 #: dir.c:3045
 msgid "untracked cache is disabled on this system or location"
@@ -23333,7 +23331,7 @@ msgstr "無法 stat 檔案「%s」"
 #: environment.c:201
 #, c-format
 msgid "bad git namespace path \"%s\""
-msgstr "錯誤的 git 名字空間路徑「%s」"
+msgstr "無效的 Git 命名空間路徑「%s」"
 
 #: environment.c:289
 #, c-format
@@ -23353,7 +23351,7 @@ msgstr "縮寫長度超出範圍：%d"
 #: environment.c:402 environment.c:413
 #, c-format
 msgid "bad zlib compression level %d"
-msgstr "錯誤的 zlib 壓縮級別 %d"
+msgstr "無效的 zlib 壓縮等級 %d"
 
 #: environment.c:476
 #, c-format
@@ -23401,11 +23399,11 @@ msgstr "「%s」的值超過上限 %d"
 #: exec-cmd.c:392
 #, c-format
 msgid "too many args to run %s"
-msgstr "執行 %s 的參數太多"
+msgstr "執行 %s 的引數太多"
 
 #: fetch-object-info.c:36 fetch-pack.c:1452 fetch-pack.c:2290
 msgid "unable to write request to remote"
-msgstr "無法將請求寫到遠端"
+msgstr "無法將請求寫入遠端連線"
 
 #: fetch-object-info.c:75
 msgid "object-info capability is not enabled on the server"
@@ -23497,7 +23495,7 @@ msgstr "git fetch-pack：應為 ACK/NAK，卻得到「%s」"
 
 #: fetch-pack.c:262
 msgid "unable to write to remote"
-msgstr "無法寫到遠端"
+msgstr "無法寫入遠端連線"
 
 #: fetch-pack.c:319
 msgid "Server supports filter"
@@ -23549,7 +23547,7 @@ msgstr "完成"
 #: fetch-pack.c:633
 #, c-format
 msgid "got %s (%d) %s"
-msgstr "得到 %s (%d) %s"
+msgstr "得到 %s （%d） %s"
 
 #: fetch-pack.c:671
 #, c-format
@@ -23567,7 +23565,7 @@ msgstr "fetch-pack：無法衍生 sideband 多路輸出"
 
 #: fetch-pack.c:994
 msgid "protocol error: bad pack header"
-msgstr "協定錯誤：壞的包頭"
+msgstr "協定錯誤：封裝檔案標頭無效"
 
 #: fetch-pack.c:1075
 #, c-format
@@ -23658,7 +23656,7 @@ msgstr "處理 ack 發生錯誤：%d"
 #: fetch-pack.c:1532
 #, c-format
 msgid "expected packfile to be sent after '%s'"
-msgstr "預期在「%s」後傳送 packfile"
+msgstr "預期在「%s」後傳送封裝檔案"
 
 #. TRANSLATORS: The parameter will be 'ready', a protocol
 #. keyword.
@@ -23671,7 +23669,7 @@ msgstr "預期在沒有「%s」後不傳送其他區段"
 #: fetch-pack.c:1579
 #, c-format
 msgid "error processing shallow info: %d"
-msgstr "處理淺拓製訊息發生錯誤：%d"
+msgstr "處理淺拓製資訊發生錯誤：%d"
 
 #: fetch-pack.c:1628
 #, c-format
@@ -23811,12 +23809,12 @@ msgstr "沒有為 --namespace 提供命名空間\n"
 #: git.c:266
 #, c-format
 msgid "-c expects a configuration string\n"
-msgstr "應為 -c 提供一個設定字串\n"
+msgstr "應為 -c 提供一個組態字串\n"
 
 #: git.c:274
 #, c-format
 msgid "no config key given for --config-env\n"
-msgstr "未傳入設定鍵至 --config-env\n"
+msgstr "未傳入組態鍵至 --config-env\n"
 
 #: git.c:308
 #, c-format
@@ -23877,7 +23875,7 @@ msgstr "標準輸出關閉失敗"
 #: git.c:954
 #, c-format
 msgid "cannot handle %s as a builtin"
-msgstr "不能作為內建指令處理 %s"
+msgstr "無法作為內建指令處理 %s"
 
 #: git.c:965
 #, c-format
@@ -24274,7 +24272,7 @@ msgstr "不是一個 git 版本庫"
 #: http-fetch.c:141
 #, c-format
 msgid "argument to --packfile must be a valid hash (got '%s')"
-msgstr "傳入 --packfile 的參數必須是有效的雜湊 (收到「%s」)"
+msgstr "傳入 --packfile 的引數必須是有效的雜湊（收到「%s」）"
 
 #: http.c:496
 #, c-format
@@ -24324,7 +24322,7 @@ msgid ""
 "  asked for: %s\n"
 "   redirect: %s"
 msgstr ""
-"不能更新重定向的 url base：\n"
+"無法更新重定向的 url base：\n"
 "     請求：%s\n"
 "   重定向：%s"
 
@@ -24382,7 +24380,7 @@ msgstr ""
 "  git config --global user.name \"Your Name\"\n"
 "\n"
 "來設定您帳號的預設身份標記。\n"
-"若只要在這個版本庫設定身份標記，請省略 --global 參數。\n"
+"若只要在這個版本庫設定身份標記，請省略 --global 選項。\n"
 "\n"
 
 #: ident.c:478
@@ -24482,7 +24480,7 @@ msgstr "期望在組合後有一些東西："
 
 #: list-objects-filter-options.c:270
 msgid "multiple filter-specs cannot be combined"
-msgstr "不能混用多種過濾規格"
+msgstr "無法混用多種過濾規格"
 
 #: list-objects-filter-options.c:290 list-objects-filter-options.c:307
 msgid "an 'auto' filter is incompatible with any other filter"
@@ -24494,7 +24492,7 @@ msgstr "無法升級版本庫格式，以支援部分拓製"
 
 #: list-objects-filter-options.h:127
 msgid "args"
-msgstr "參數"
+msgstr "引數"
 
 #: list-objects-filter-options.h:128
 msgid "object filtering"
@@ -24503,7 +24501,7 @@ msgstr "物件過濾"
 #: list-objects-filter.c:532 path-walk.c:639
 #, c-format
 msgid "unable to access sparse blob in '%s'"
-msgstr "不能存取「%s」中的稀疏資料物件"
+msgstr "無法存取「%s」中的稀疏資料物件"
 
 #: list-objects-filter.c:535
 #, c-format
@@ -24575,7 +24573,7 @@ msgstr "似乎有另一個 git 處理程序正在此版本庫中執行，或者�
 #: lockfile.c:297
 #, c-format
 msgid "Unable to create '%s.lock': %s"
-msgstr "不能建立「%s.lock」：%s"
+msgstr "無法建立「%s.lock」：%s"
 
 #: log-tree.c:1048
 msgid "unable to create temporary object directory"
@@ -24607,7 +24605,7 @@ msgstr "在 ls-refs 引數之後應該有一個 flush 包"
 
 #: mailinfo.c:1060
 msgid "quoted CRLF detected"
-msgstr "偵測到由可列印字元 (quoted) 所組成的 CRLF"
+msgstr "偵測到 quoted CRLF"
 
 #: mem-pool.c:128 strbuf.c:280 strbuf.c:428 wrapper.c:758
 #, c-format
@@ -24866,7 +24864,7 @@ msgid ""
 " - go to submodule (%s), and either merge commit %s\n"
 "   or update to an existing commit which has merged those changes\n"
 msgstr ""
-" - 前往子模組 (%s)，並合併 %s 提交或\n"
+" - 前往子模組（%s），並合併 %s 提交或\n"
 "   更新至已經合併這些更改的提交\n"
 
 #: merge-ort.c:4811
@@ -24909,17 +24907,17 @@ msgstr "讀取快取失敗"
 #: midx-write.c:177
 #, c-format
 msgid "failed to add packfile '%s'"
-msgstr "新增 packfile「%s」失敗"
+msgstr "加入封裝檔案「%s」失敗"
 
 #: midx-write.c:183
 #, c-format
 msgid "failed to open pack-index '%s'"
-msgstr "開啟包索引「%s」失敗"
+msgstr "開啟封裝檔案索引「%s」失敗"
 
 #: midx-write.c:249
 #, c-format
 msgid "failed to locate object %d in packfile"
-msgstr "在 packfile 中定位物件 %d 失敗"
+msgstr "在封裝檔案中定位物件 %d 失敗"
 
 #: midx-write.c:724
 msgid "cannot store reverse index file"
@@ -24956,7 +24954,7 @@ msgstr "無法將「%s」link 至「%s」"
 #: midx-write.c:1142 midx.c:850
 #, c-format
 msgid "failed to clear multi-pack-index at %s"
-msgstr "清理位於 %s 的多包索引失敗"
+msgstr "清理位於 %s 的跨封裝檔案索引失敗"
 
 #: midx-write.c:1284
 #, c-format
@@ -24969,7 +24967,7 @@ msgstr "無法在 v1 格式下執行 MIDX 緻密化"
 
 #: midx-write.c:1314
 msgid "ignoring existing multi-pack-index; checksum mismatch"
-msgstr "忽略現有的多包索引：總和檢查碼不符"
+msgstr "忽略現有的跨封裝檔案索引：總和檢查碼不符"
 
 #: midx-write.c:1353
 #, c-format
@@ -24983,7 +24981,7 @@ msgstr "無法載入 MIDX %s 的反向索引"
 
 #: midx-write.c:1385
 msgid "Adding packfiles to multi-pack-index"
-msgstr "正在新增 packfile 至多包索引"
+msgstr "正在將封裝檔案加入到跨封裝檔案索引"
 
 #: midx-write.c:1455
 #, c-format
@@ -25003,7 +25001,7 @@ msgstr "無法選取偏好，沒有物件的 %s 包"
 #: midx-write.c:1551
 #, c-format
 msgid "did not see pack-file %s to drop"
-msgstr "沒有看到要捨棄的 packfile %s"
+msgstr "沒有看到要捨棄的封裝檔案 %s"
 
 #: midx-write.c:1605
 #, c-format
@@ -25012,7 +25010,7 @@ msgstr "偏好包「%s」已經過期"
 
 #: midx-write.c:1615
 msgid "no pack files to index."
-msgstr "沒有要索引的 pack 檔案。"
+msgstr "沒有要索引的封裝檔案。"
 
 #: midx-write.c:1636
 msgid "unable to create temporary MIDX layer"
@@ -25020,27 +25018,27 @@ msgstr "無法建立暫時的 MIDX 層"
 
 #: midx-write.c:1718
 msgid "could not write multi-pack bitmap"
-msgstr "無法寫入多包位圖"
+msgstr "無法寫入跨封裝檔案的可達性位圖"
 
 #: midx-write.c:1733
 msgid "too many multi-pack-indexes"
-msgstr "太多多包索引"
+msgstr "太多跨封裝檔案索引"
 
 #: midx-write.c:1749 repack-midx.c:1008
 msgid "unable to open multi-pack-index chain file"
-msgstr "無法開啟多封裝索引鏈檔案"
+msgstr "無法開啟跨封裝檔案索引的鏈檔案"
 
 #: midx-write.c:1761
 msgid "unable to rename new multi-pack-index layer"
-msgstr "無法更改新多封裝索引層的名稱"
+msgstr "無法更改新跨封裝檔案索引層的名稱"
 
 #: midx-write.c:1822
 msgid "could not write multi-pack-index"
-msgstr "無法寫入多包索引"
+msgstr "無法寫入跨封裝檔案索引"
 
 #: midx-write.c:1912
 msgid "cannot expire packs from an incremental multi-pack-index"
-msgstr "無法將一個增量多封裝索引的套件設為過期"
+msgstr "無法從增量跨封裝檔案索引淘汰封裝檔案"
 
 #: midx-write.c:1919
 msgid "Counting referenced objects"
@@ -25048,11 +25046,11 @@ msgstr "正在計算引用物件數量"
 
 #: midx-write.c:1931
 msgid "Finding and deleting unreferenced packfiles"
-msgstr "正在尋找並刪除沒有引用的 packfile"
+msgstr "正在尋找並刪除沒有引用的封裝檔案"
 
 #: midx-write.c:2113
 msgid "cannot repack an incremental multi-pack-index"
-msgstr "無法重新封裝增量的多封裝索引"
+msgstr "無法重新封裝增量的跨封裝檔案索引"
 
 #: midx-write.c:2150
 msgid "could not start pack-objects"
@@ -25064,7 +25062,7 @@ msgstr "無法結束 pack-objects"
 
 #: midx.c:59
 msgid "multi-pack-index OID fanout is of the wrong size"
-msgstr "多包索引的物件 ID fanout 大小錯誤"
+msgstr "跨封裝檔案索引的物件 ID fanout 大小錯誤"
 
 #: midx.c:67
 #, c-format
@@ -25074,60 +25072,60 @@ msgstr "物件 ID 扇出無序：fanout[%d] = %<PRIx32> > %<PRIx32> = fanout[%d]
 
 #: midx.c:83
 msgid "multi-pack-index OID lookup chunk is the wrong size"
-msgstr "多包索引 OID 查詢區塊的大小有誤"
+msgstr "跨封裝檔案索引 OID 查詢區塊的大小有誤"
 
 #: midx.c:96
 msgid "multi-pack-index object offset chunk is the wrong size"
-msgstr "多包索引的物件偏移區塊大小有誤"
+msgstr "跨封裝檔案索引的物件偏移區塊大小有誤"
 
 #: midx.c:134
 #, c-format
 msgid "multi-pack-index file %s is too small"
-msgstr "多包索引檔案 %s 太小"
+msgstr "跨封裝檔案索引 %s 太小"
 
 #: midx.c:148
 #, c-format
 msgid "multi-pack-index signature 0x%08x does not match signature 0x%08x"
-msgstr "多包索引簽名 0x%08x 和簽名 0x%08x 不符合"
+msgstr "跨封裝檔案索引簽章 0x%08x 和簽章 0x%08x 不符合"
 
 #: midx.c:153
 #, c-format
 msgid "multi-pack-index version %d not recognized"
-msgstr "multi-pack-index 版本 %d 不能被識別"
+msgstr "無法辨識跨封裝檔案索引版本 %d"
 
 #: midx.c:158
 #, c-format
 msgid "multi-pack-index hash version %u does not match version %u"
-msgstr "multi-pack-index 雜湊版本 %u 與版本 %u 不符合"
+msgstr "跨封裝檔案索引的雜湊版本 %u 與版本 %u 不符"
 
 #: midx.c:178
 msgid "multi-pack-index required pack-name chunk missing or corrupted"
-msgstr "多包索引所需的封裝名稱區塊不存在或損壞"
+msgstr "跨封裝檔案索引所需的封裝名稱區塊不存在或損壞"
 
 #: midx.c:180
 msgid "multi-pack-index required OID fanout chunk missing or corrupted"
-msgstr "多包索引所需的 OID fanout 區塊不存在或損壞"
+msgstr "跨封裝檔案索引所需的 OID fanout 區塊不存在或損壞"
 
 #: midx.c:182
 msgid "multi-pack-index required OID lookup chunk missing or corrupted"
-msgstr "多包索引所需的 OID 查詢區塊不存在或損壞"
+msgstr "跨封裝檔案索引所需的 OID 查詢區塊不存在或損壞"
 
 #: midx.c:184
 msgid "multi-pack-index required object offsets chunk missing or corrupted"
-msgstr "多包索引所需的物件偏移區塊不存在或損壞"
+msgstr "跨封裝檔案索引所需的物件偏移區塊不存在或損壞"
 
 #: midx.c:210
 msgid "multi-pack-index pack-name chunk is too short"
-msgstr "多包索引的封裝名稱區塊過短"
+msgstr "跨封裝檔案索引的封裝名稱區塊過短"
 
 #: midx.c:215
 #, c-format
 msgid "multi-pack-index pack names out of order: '%s' before '%s'"
-msgstr "多包索引包名無序：「%s」在「%s」之前"
+msgstr "跨封裝檔案索引的封裝名稱順序有誤：「%s」在「%s」之前"
 
 #: midx.c:272
 msgid "multi-pack-index chain file too small"
-msgstr "多封裝索引鏈檔案過小"
+msgstr "跨封裝檔案索引的鏈檔案太小"
 
 #: midx.c:286
 #, c-format
@@ -25142,11 +25140,11 @@ msgstr "基礎 MIDX 的物件計數太高：%<PRIuMAX>"
 #: midx.c:329
 #, c-format
 msgid "invalid multi-pack-index chain: line '%s' not a hash"
-msgstr "無法的多封裝索引鏈：「%s」列不是雜湊值"
+msgstr "無效的跨封裝檔案索引鏈：「%s」列不是雜湊值"
 
 #: midx.c:352
 msgid "unable to find all multi-pack index files"
-msgstr "找不到所有的多封裝索引檔案"
+msgstr "無法找到所有跨封裝檔案索引"
 
 #: midx.c:430
 msgid "invalid MIDX object position, MIDX is likely corrupt"
@@ -25155,7 +25153,7 @@ msgstr "無效的 MIDX 物件位置，MIDX 大概有問題"
 #: midx.c:448
 #, c-format
 msgid "bad pack-int-id: %u (%u total packs)"
-msgstr "錯的 pack-int-id：%u（共有 %u 個包）"
+msgstr "無效的 pack-int-id：%u（共有 %u 個封裝）"
 
 #: midx.c:504
 msgid "MIDX does not contain the BTMP chunk"
@@ -25164,15 +25162,15 @@ msgstr "MIDX 未包含 BTMP 區塊"
 #: midx.c:507
 #, c-format
 msgid "could not load bitmapped pack %<PRIu32>"
-msgstr "無法載入位圖化 (bitmapped) 的封裝 %<PRIu32>"
+msgstr "無法載入位圖化的封裝 %<PRIu32>"
 
 #: midx.c:573
 msgid "multi-pack-index stores a 64-bit offset, but off_t is too small"
-msgstr "多包索引儲存一個64位位移，但是 off_t 太小"
+msgstr "跨封裝檔案索引會儲存一個 64 位元位移，但是 off_t 太小"
 
 #: midx.c:577
 msgid "multi-pack-index large offset out of bounds"
-msgstr "多包索引的最大偏移超出邊界"
+msgstr "跨封裝檔案索引的最大偏移超出邊界"
 
 #: midx.c:592
 #, c-format
@@ -25182,11 +25180,11 @@ msgstr "無效的 pack-int-id：%<PRIu32>（共有 %<PRIu32> 個封裝）"
 #: midx.c:873
 #, c-format
 msgid "failed to clear multi-pack-index chain at %s"
-msgstr "無法清理位於 %s 的多包索引鏈"
+msgstr "無法清理位於 %s 的跨封裝檔案索引鏈"
 
 #: midx.c:940
 msgid "multi-pack-index file exists, but failed to parse"
-msgstr "有 multi-pack-index 檔案，但無法解析"
+msgstr "跨封裝檔案索引已存在，但無法解析"
 
 #: midx.c:948
 msgid "incorrect checksum"
@@ -25194,7 +25192,7 @@ msgstr "總和檢查碼不正確"
 
 #: midx.c:952
 msgid "Looking for referenced packfiles"
-msgstr "正在尋找引用的 packfile"
+msgstr "正在尋找引用的封裝檔案"
 
 #: midx.c:963
 msgid "the midx contains no oid"
@@ -25202,7 +25200,7 @@ msgstr "midx 沒有 oid"
 
 #: midx.c:973
 msgid "Verifying OID order in multi-pack-index"
-msgstr "正在驗證多包索引中的物件 ID 順序"
+msgstr "正在驗證跨封裝檔案索引中的物件 ID 順序"
 
 #: midx.c:984
 #, c-format
@@ -25211,7 +25209,7 @@ msgstr "物件 ID 查詢無序：oid[%d] = %s >= %s = oid[%d]"
 
 #: midx.c:1006
 msgid "Sorting objects by packfile"
-msgstr "透過 packfile 為物件排序"
+msgstr "透過封裝檔案為物件排序"
 
 #: midx.c:1014
 msgid "Verifying object offsets"
@@ -25225,7 +25223,7 @@ msgstr "為 oid[%d] = %s 載入包條目失敗"
 #: midx.c:1039
 #, c-format
 msgid "failed to load pack-index for packfile %s"
-msgstr "為 packfile %s 載入包索引失敗"
+msgstr "無法載入封裝檔案 %s 的索引"
 
 #: midx.c:1048
 #, c-format
@@ -25235,17 +25233,17 @@ msgstr "oid[%d] = %s 錯誤的物件位移：%<PRIx64> != %<PRIx64>"
 #: name-hash.c:554
 #, c-format
 msgid "unable to create lazy_dir thread: %s"
-msgstr "不能建立 lazy_dir 執行緒：%s"
+msgstr "無法建立 lazy_dir 執行緒：%s"
 
 #: name-hash.c:576
 #, c-format
 msgid "unable to create lazy_name thread: %s"
-msgstr "不能建立 lazy_name 執行緒：%s"
+msgstr "無法建立 lazy_name 執行緒：%s"
 
 #: name-hash.c:582
 #, c-format
 msgid "unable to join lazy_name thread: %s"
-msgstr "不能加入 lazy_name 執行緒：%s"
+msgstr "無法加入 lazy_name 執行緒：%s"
 
 #: notes-merge.c:288
 #, c-format
@@ -25265,12 +25263,12 @@ msgstr "您尚未結束備註合併（存在 %s）。"
 
 #: notes-utils.c:54
 msgid "Cannot commit uninitialized/unreferenced notes tree"
-msgstr "不能提交未初始化/未引用的註解樹"
+msgstr "無法提交未初始化/未引用的註解樹"
 
 #: notes-utils.c:116
 #, c-format
 msgid "Bad notes.rewriteMode value: '%s'"
-msgstr "壞的 notes.rewriteMode 值：「%s」"
+msgstr "notes.rewriteMode 的值無效：「%s」"
 
 #: notes-utils.c:128
 #, c-format
@@ -25284,7 +25282,7 @@ msgstr "拒絕向 %s（在 refs/notes/ 之外）寫入註解"
 #: notes-utils.c:158
 #, c-format
 msgid "Bad %s value: '%s'"
-msgstr "壞的 %s 值：「%s」"
+msgstr "%s 的值無效：「%s」"
 
 #: object-file-convert.c:87
 msgid "failed to decode tree entry"
@@ -25330,7 +25328,7 @@ msgstr "鬆散物件「%s」後面有垃圾資料"
 #: object-file.c:337 object-file.c:344 object-file.c:1041
 #, c-format
 msgid "unable to open %s"
-msgstr "不能開啟 %s"
+msgstr "無法開啟 %s"
 
 #: object-file.c:366
 #, c-format
@@ -25392,7 +25390,7 @@ msgstr "%s 的雜湊值不符合（預期 %s）"
 #: object-file.c:1187
 #, c-format
 msgid "unable to mmap %s"
-msgstr "不能 mmap %s"
+msgstr "無法將 %s 映射到記憶體"
 
 #: object-file.c:1192
 #, c-format
@@ -25417,7 +25415,7 @@ msgstr "無法解壓縮 %s 的內容"
 #: object-file.c:1250 wrapper.c:195
 #, c-format
 msgid "unable to create '%s'"
-msgstr "不能建立「%s」"
+msgstr "無法建立「%s」"
 
 #: object-file.c:1255
 #, c-format
@@ -25599,11 +25597,11 @@ msgstr "磁碟上存在「%s」路徑，但不在索引中"
 #: object-name.c:1694
 #, c-format
 msgid "path '%s' does not exist (neither on disk nor in the index)"
-msgstr "「%s」路徑不存在 (既不存在磁碟，也不存在索引)"
+msgstr "「%s」路徑不存在（既不存在磁碟，也不存在索引）"
 
 #: object-name.c:1707
 msgid "relative path syntax can't be used outside working tree"
-msgstr "相對路徑與法不能用在工作區外"
+msgstr "無法在工作區外使用相對路徑語法"
 
 #: object-name.c:1746
 #, c-format
@@ -25628,7 +25626,7 @@ msgstr "物件 %s 有未知的類型 id %d"
 #: object.c:319
 #, c-format
 msgid "unable to parse object: %s"
-msgstr "不能解析物件：%s"
+msgstr "無法解析物件：%s"
 
 #: object.c:351
 #, c-format
@@ -25705,7 +25703,7 @@ msgstr "無法 fdopen 取代鎖檔案"
 
 #: odb/source-files.c:139 odb/source-files.c:146
 msgid "unable to read alternates file"
-msgstr "無法讀取替代檔案"
+msgstr "無法讀取 alternates 檔案"
 
 #: odb/source-files.c:158
 msgid "unable to write alternates file"
@@ -25723,7 +25721,7 @@ msgstr "物件目錄 %s 不存在，檢查 .git/objects/info/alternates"
 #: odb/source-files.c:301
 #, c-format
 msgid "unable to normalize alternate object path: %s"
-msgstr "無法規範化備用物件路徑：%s"
+msgstr "無法正規化備用物件儲存區的路徑：%s"
 
 #: odb/source-files.c:338
 #, c-format
@@ -25733,12 +25731,12 @@ msgstr "無法讀取 alternates 檔案「%s」"
 #: odb/source-files.c:387
 #, c-format
 msgid "%s: ignoring alternate object stores, nesting too deep"
-msgstr "%s：忽略備用物件庫，嵌套太深"
+msgstr "%s：備用物件儲存區的巢狀層數過深，已忽略"
 
 #: odb/source-files.c:1078
 msgid ""
 "There are too many unreachable loose objects; run 'git prune' to remove them."
-msgstr "有太多無法取得的鬆散物件，執行「git prune」刪除它們。"
+msgstr "有太多不可達的鬆散物件，請執行「git prune」移除。"
 
 #: odb/source-files.c:1112
 #, c-format
@@ -25797,12 +25795,12 @@ msgstr "無法建立暫存檔"
 
 #: odb/source-loose.c:751
 msgid "unable to write loose object file"
-msgstr "不能寫鬆散物件檔案"
+msgstr "無法寫入鬆散物件檔案"
 
 #: odb/source-loose.c:814
 #, c-format
 msgid "unable to deflate new object %s (%d)"
-msgstr "不能壓縮新物件 %s（%d）"
+msgstr "無法壓縮新物件 %s（%d）"
 
 #: odb/source-loose.c:818
 #, c-format
@@ -25822,12 +25820,12 @@ msgstr "寫入串流物件 %<PRIuMAX> != %<PRIuMAX>"
 #: odb/source-loose.c:953
 #, c-format
 msgid "unable to stream deflate new object (%d)"
-msgstr "不能串流壓縮新物件 (%d)"
+msgstr "無法串流壓縮新物件（%d）"
 
 #: odb/source-loose.c:956
 #, c-format
 msgid "deflateEnd on stream object failed (%d)"
-msgstr "串流物件上的 deflateEnd 失敗 (%d)"
+msgstr "串流物件上的 deflateEnd 失敗（%d）"
 
 #: odb/source-loose.c:973
 #, c-format
@@ -25837,7 +25835,7 @@ msgstr "無法建立 %s 目錄"
 #: odb/source-loose.c:1071
 #, c-format
 msgid "%s: hash-path mismatch, found at: %s"
-msgstr "%s：雜湊路徑 (hash-path) 不符，找到的位置：%s"
+msgstr "%s：雜湊路徑不符，找到的位置：%s"
 
 #: odb/source-loose.c:1074
 #, c-format
@@ -25847,7 +25845,7 @@ msgstr "%s：物件損壞或遺失：%s"
 #: odb/source-loose.c:1101
 #, c-format
 msgid "bad sha1 file: %s"
-msgstr "壞的 sha1 檔案：%s"
+msgstr "無效的 SHA-1 物件檔名：%s"
 
 #: odb/source-loose.c:1122
 msgid "Checking object directory"
@@ -25865,12 +25863,12 @@ msgstr "打包物件 %s（儲存在 %s）已損壞"
 #: odb/source-packed.c:925
 #, c-format
 msgid "unable to load rev-index for pack '%s'"
-msgstr "無法讀取「%s」封裝的修訂版索引 (rev-index)"
+msgstr "無法讀取「%s」封裝的反向索引"
 
 #: odb/source-packed.c:930
 #, c-format
 msgid "invalid rev-index for pack '%s'"
-msgstr "「%s」封裝的修訂版索引 (rev-index) 無效"
+msgstr "「%s」封裝的反向索引無效"
 
 #: odb/transaction.c:13
 msgid "object database transaction already pending"
@@ -25957,11 +25955,11 @@ msgstr "ewah 位圖損壞：提交索引 %u 超出範圍"
 
 #: pack-bitmap.c:418
 msgid "corrupted bitmap pack index"
-msgstr "位圖包索引損壞"
+msgstr "位圖索引已損壞"
 
 #: pack-bitmap.c:424
 msgid "invalid XOR offset in bitmap pack index"
-msgstr "位圖包索引的 XOR 偏移無效"
+msgstr "位圖索引中的 XOR 偏移量無效"
 
 #: pack-bitmap.c:480 pack-bitmap.c:564
 msgid "cannot fstat bitmap file"
@@ -25973,7 +25971,7 @@ msgstr "總和檢查碼在 MIDX 和位圖中無符合項目"
 
 #: pack-bitmap.c:512
 msgid "multi-pack bitmap is missing required reverse index"
-msgstr "多包位圖缺少需要的反向索引"
+msgstr "跨封裝檔案的可達性位圖缺少必要的反向索引"
 
 #: pack-bitmap.c:518
 #, c-format
@@ -26146,11 +26144,11 @@ msgstr "無效的總和檢查碼"
 #: pack-revindex.c:348
 #, c-format
 msgid "invalid rev-index position at %<PRIu64>: %<PRIu32> != %<PRIu32>"
-msgstr "%<PRIu64> 位置的修訂版索引 (rev-index) 無效：%<PRIu32> != %<PRIu32>"
+msgstr "反向索引在 %<PRIu64> 處記錄的位置無效：%<PRIu32> != %<PRIu32>"
 
 #: pack-revindex.c:362
 msgid "multi-pack-index reverse-index chunk is the wrong size"
-msgstr "多包索引的反向索引區塊大小有誤"
+msgstr "跨封裝檔案索引的反向索引區塊大小有誤"
 
 #: pack-write.c:258
 msgid "cannot both write and verify reverse index"
@@ -26169,16 +26167,16 @@ msgstr "無法讓 %s 能夠寫入"
 #: pack-write.c:644
 #, c-format
 msgid "could not write '%s' promisor file"
-msgstr "無法寫入「%s」promisor 檔案"
+msgstr "無法寫入 .promisor 標記檔「%s」"
 
 #: packfile.c:625
 msgid "offset before end of packfile (broken .idx?)"
-msgstr "位移量在 packfile 結束之前（損壞的 .idx？）"
+msgstr "位移量在封裝檔案結束之前（損壞的 .idx？）"
 
 #: packfile.c:663
 #, c-format
 msgid "packfile %s cannot be mapped%s"
-msgstr "packfile %s 無法映射%s"
+msgstr "封裝檔案 %s 無法映射%s"
 
 #: packfile.c:1378
 #, c-format
@@ -26188,12 +26186,12 @@ msgstr "無法載入廢棄封裝「%s」的 .mtimes"
 #: packfile.c:1787
 #, c-format
 msgid "offset before start of pack index for %s (corrupt index?)"
-msgstr "位移量在 %s 的包索引開始之前（損壞的索引？）"
+msgstr "位移量在 %s 的封裝檔案索引開始之前（損壞的索引？）"
 
 #: packfile.c:1791
 #, c-format
 msgid "offset beyond end of pack index for %s (truncated index?)"
-msgstr "位移量越過了 %s 的包索引的結尾（被截斷的索引？）"
+msgstr "位移量越過了 %s 的封裝檔案索引的結尾（被截斷的索引？）"
 
 #: parse-options-cb.c:46
 #, c-format
@@ -26453,7 +26451,7 @@ msgstr "path-walk API 不支援 tree:%lu 過濾器"
 
 #: path-walk.c:631
 msgid "sparse filter cannot be combined with existing sparse patterns"
-msgstr "稀疏過濾器不能與既有稀疏模式一起使用"
+msgstr "稀疏過濾器無法與既有稀疏模式一起使用"
 
 #: path-walk.c:651
 #, c-format
@@ -26476,11 +26474,11 @@ msgstr "無法設置修訂版走訪"
 #: path.c:800
 #, c-format
 msgid "Could not make %s writable by group"
-msgstr "無法設定 %s 為群組可寫"
+msgstr "無法將 %s 設定為群組可寫"
 
 #: pathspec.c:181
 msgid "Escape character '\\' not allowed as last character in attr value"
-msgstr "跳脫字元「\\」不能作為屬性值的最後一個字元"
+msgstr "跳脫字元「\\」不得用作屬性值的最後一個字元"
 
 #: pathspec.c:199
 msgid "Only one 'attr:' specification is allowed."
@@ -26488,7 +26486,7 @@ msgstr "只允許一個「attr:」規格。"
 
 #: pathspec.c:202
 msgid "attr spec must not be empty"
-msgstr "屬性規格不能為空"
+msgstr "屬性規格不得為空"
 
 #: pathspec.c:244
 #, c-format
@@ -26561,11 +26559,11 @@ msgstr "某列不應該被括號括住：%s"
 
 #: pkt-line.c:97
 msgid "unable to write flush packet"
-msgstr "無法寫 flush 包"
+msgstr "無法寫入 flush 封包"
 
 #: pkt-line.c:104
 msgid "unable to write delim packet"
-msgstr "無法寫 delim 包"
+msgstr "無法寫入 delim 封包"
 
 #: pkt-line.c:111
 msgid "unable to write response end packet"
@@ -26573,7 +26571,7 @@ msgstr "無法寫入回應結尾封包"
 
 #: pkt-line.c:118
 msgid "flush packet write failed"
-msgstr "flush 包寫錯誤"
+msgstr "寫入 flush 封包失敗"
 
 #: pkt-line.c:158
 msgid "protocol error: impossibly long line"
@@ -26585,7 +26583,7 @@ msgstr "格式化包寫入錯誤"
 
 #: pkt-line.c:209 pkt-line.c:257
 msgid "packet write failed - data exceeds max packet size"
-msgstr "寫封包失敗：資料超過了包的最大長度"
+msgstr "寫入封包失敗：資料超過封包允許的最大長度"
 
 #: pkt-line.c:227
 #, c-format
@@ -26603,12 +26601,12 @@ msgstr "遠端意外掛斷了"
 #: pkt-line.c:431 pkt-line.c:433
 #, c-format
 msgid "protocol error: bad line length character: %.4s"
-msgstr "協定錯誤：錯誤的列長度字串：%.4s"
+msgstr "協定錯誤：無效的列長度字串：%.4s"
 
 #: pkt-line.c:448 pkt-line.c:450 pkt-line.c:456 pkt-line.c:458
 #, c-format
 msgid "protocol error: bad line length %d"
-msgstr "協定錯誤：錯誤的列長度 %d"
+msgstr "協定錯誤：無效的列長度 %d"
 
 #: pkt-line.c:510 sideband.c:360
 #, c-format
@@ -26626,7 +26624,7 @@ msgstr "無法建立執行緒 lstat：%s"
 
 #: pretty.c:1090
 msgid "unable to parse --pretty format"
-msgstr "不能解析 --pretty 格式"
+msgstr "無法解析 --pretty 格式"
 
 #: pretty.c:1553 pretty.c:1561
 #, c-format
@@ -26648,7 +26646,7 @@ msgstr "promisor-remote: 無法關閉 fetch 子處理程序的 stdin"
 #: promisor-remote.c:69
 #, c-format
 msgid "promisor remote name cannot begin with '/': %s"
-msgstr "promisor 遠端名稱不能以「/」開始：%s"
+msgstr "提供缺漏物件的遠端，其名稱不得以「/」開頭：%s"
 
 #: promisor-remote.c:332
 msgid "lazy fetching disabled; some objects may not be available"
@@ -26659,12 +26657,12 @@ msgstr "延後抓取已被停用；某些物件可能無法使用"
 msgid ""
 "too many nested lazy fetches (%d); is a promisor remote pointing at the "
 "repository itself?"
-msgstr "延後抓取的巢狀層數過多（%d）。是否有承諾者遠端指向版本庫本身？"
+msgstr "延後抓取的巢狀層數過多（%d）。是否有提供缺漏物件的遠端指向版本庫本身？"
 
 #: promisor-remote.c:371
 #, c-format
 msgid "could not fetch %s from promisor remote"
-msgstr "無法從承諾者遠端抓取 %s"
+msgstr "無法從提供缺漏物件的遠端抓取 %s"
 
 #: promisor-remote.c:428
 #, c-format
@@ -26676,13 +26674,13 @@ msgstr "不支援「%2$s」組態中的「%1$s」欄位"
 msgid ""
 "invalid remote name '%s' before '=' sign in '%s' from "
 "promisor.acceptFromServerUrl config"
-msgstr "promisor.acceptFromServerUrl 設定值「%2$s」中，等號前的遠端名稱「%1$s」無效"
+msgstr "promisor.acceptFromServerUrl 的值「%2$s」中，等號前的遠端名稱「%1$s」無效"
 
 #: promisor-remote.c:755 promisor-remote.c:766
 #, c-format
 msgid ""
 "invalid url pattern '%s' in '%s' from promisor.acceptFromServerUrl config"
-msgstr "promisor.acceptFromServerUrl 設定值「%2$s」中的 URL 模式「%1$s」無效"
+msgstr "promisor.acceptFromServerUrl 的值「%2$s」中的 URL 模式「%1$s」無效"
 
 #: promisor-remote.c:892
 #, c-format
@@ -26706,7 +26704,7 @@ msgstr "無法正規化宣告的 URL「%s」，將忽略此遠端"
 #: promisor-remote.c:955
 #, c-format
 msgid "Auto-creating promisor remote '%s' for URL '%s'\n"
-msgstr "正在為 URL「%2$s」自動建立承諾者遠端「%1$s」\n"
+msgstr "正在為 URL「%2$s」自動建立提供缺漏物件的遠端「%1$s」\n"
 
 #: promisor-remote.c:1020
 #, c-format
@@ -26730,7 +26728,9 @@ msgstr "遠端資訊的元素「%s」無效"
 msgid ""
 "server advertised a promisor remote without a name or URL: '%s', ignoring "
 "this remote"
-msgstr "伺服器公告了一個沒有名稱或 URL 的承諾者遠端：「%s」，將忽略此遠端"
+msgstr ""
+"伺服器公告了一個可提供缺漏物件的遠端，但缺少名稱或 URL，已忽略。公告內容："
+"「%s」"
 
 #: promisor-remote.c:1167
 #, c-format
@@ -26759,12 +26759,12 @@ msgstr "「%2$s」組態選項的值「%1$s」未知"
 #: promisor-remote.c:1415
 #, c-format
 msgid "accepted promisor remote '%s' not found"
-msgstr "找不到接受的承諾者遠端「%s」"
+msgstr "找不到先前接受的遠端「%s」，該遠端應提供缺漏物件"
 
 #: promisor-remote.c:1438
 #, c-format
 msgid "promisor remote '%s' advertised invalid filter '%s': %s"
-msgstr "承諾者遠端「%s」宣告了無效的篩選器「%s」：%s"
+msgstr "提供缺漏物件的遠端「%s」公告了無效的過濾器「%s」：%s"
 
 #: protocol-caps.c:153
 msgid "object-info: expected flush after arguments"
@@ -26887,7 +26887,7 @@ msgstr "無法解析「%s」的日誌"
 #: reachable.c:150
 #, c-format
 msgid "invalid extra cruft tip: '%s'"
-msgstr "無效的額外無用提交修訂版：「%s」"
+msgstr "額外指定要保留的廢棄物件 ID 無效：「%s」"
 
 #: reachable.c:179
 msgid "unable to enumerate additional recent objects"
@@ -26910,7 +26910,7 @@ msgstr "將不會新增檔案別名「%s」（「%s」已經存在於索引中�
 
 #: read-cache.c:855
 msgid "cannot create an empty blob in the object database"
-msgstr "不能在物件資料庫中建立空的資料物件"
+msgstr "無法在物件資料庫中建立空的資料物件"
 
 #: read-cache.c:876
 #, c-format
@@ -26957,16 +26957,16 @@ msgstr ""
 #: read-cache.c:1734
 #, c-format
 msgid "bad signature 0x%08x"
-msgstr "壞的簽名 0x%08x"
+msgstr "索引檔案的識別碼 0x%08x 無效"
 
 #: read-cache.c:1737
 #, c-format
 msgid "bad index version %d"
-msgstr "壞的索引版本 %d"
+msgstr "無效的索引版本 %d"
 
 #: read-cache.c:1752
 msgid "bad index file sha1 signature"
-msgstr "壞的索引檔案 sha1 簽名"
+msgstr "索引檔案的 SHA-1 總和檢查碼無效"
 
 #: read-cache.c:1786
 #, c-format
@@ -27021,7 +27021,7 @@ msgstr "%s：開啟索引檔案失敗"
 #: read-cache.c:2251
 #, c-format
 msgid "%s: cannot stat the open index"
-msgstr "%s：不能對開啟的索引執行 stat 動作"
+msgstr "%s：無法對開啟的索引執行 stat 動作"
 
 #: read-cache.c:2255
 #, c-format
@@ -27064,7 +27064,7 @@ msgstr "無法轉換成稀疏索引"
 #: read-cache.c:3309
 #, c-format
 msgid "unable to open git dir: %s"
-msgstr "不能開啟 git 目錄：%s"
+msgstr "無法開啟 git 目錄：%s"
 
 #: read-cache.c:3323
 #, c-format
@@ -27074,12 +27074,12 @@ msgstr "無法刪除：%s"
 #: read-cache.c:3355
 #, c-format
 msgid "cannot fix permission bits on '%s'"
-msgstr "不能修復「%s」的權限位"
+msgstr "無法修復「%s」的權限位"
 
 #: read-cache.c:3520
 #, c-format
 msgid "%s: cannot drop to stage #0"
-msgstr "%s：不能落到暫存區 #0"
+msgstr "%s：無法落到暫存區 #0"
 
 #: read-cache.c:4053
 #, c-format
@@ -27112,7 +27112,7 @@ msgstr "選項 rebase.missingCommitsCheck 缺少值。已忽略。"
 #, c-format
 msgid ""
 "unrecognized setting %s for option rebase.missingCommitsCheck. Ignoring."
-msgstr "無法辨識 rebase.missingCommitsCheck 的設定值「%s」，已忽略。"
+msgstr "無法辨識 rebase.missingCommitsCheck 的值「%s」，已忽略。"
 
 #: rebase-interactive.c:55
 msgid ""
@@ -27145,7 +27145,7 @@ msgstr ""
 "命令：\n"
 "p, pick <提交> = 使用提交\n"
 "r, reword <提交> = 使用提交，但改寫提交說明\n"
-"e, edit <提交> = 使用提交，但不直接修補 (amend) \n"
+"e, edit <提交> = 使用提交，然後暫停以便修補\n"
 "s, squash <提交> = 使用提交，但融合至上個提交\n"
 "f, fixup [-C | -c] <提交> = 跟「squash」相似，但除非傳入 -C，\n"
 "                   否則只保留上一個提交的日誌訊息。傳入 -C 表示只保留這個\n"
@@ -27163,7 +27163,7 @@ msgstr ""
 "                      以將這個引用更新為此處的新提交。\n"
 "                      <ref> 會在重定基底後更新。\n"
 "\n"
-"可以對這些列重新排序；執行順序由上到下。\n"
+"可以對這些列重新排序，執行順序由上到下。\n"
 
 #: rebase-interactive.c:83
 #, c-format
@@ -27631,12 +27631,12 @@ msgstr "拒絕更新偽引用「%s」"
 #: refs.c:1455
 #, c-format
 msgid "refusing to update reflog with bad name '%s'"
-msgstr "拒絕更新有錯誤名稱「%s」的 reflog"
+msgstr "拒絕更新名稱無效的引用日誌「%s」"
 
 #: refs.c:1457
 #, c-format
 msgid "refusing to update ref with bad name '%s'"
-msgstr "拒絕更新有錯誤名稱「%s」的引用"
+msgstr "拒絕更新名稱無效的引用「%s」"
 
 #: refs.c:1480
 msgid "refusing to force and skip creation of reflog"
@@ -27883,7 +27883,7 @@ msgstr "「%s」身份驗證失敗"
 #: remote-curl.c:530
 #, c-format
 msgid "unable to access '%s' with http.pinnedPubkey configuration: %s"
-msgstr "無法依 http.pinnedPubkey 之設定存取「%s」：%s"
+msgstr "無法依 http.pinnedPubkey  的組態存取「%s」：%s"
 
 #: remote-curl.c:535
 #, c-format
@@ -27920,7 +27920,7 @@ msgstr "無法還原 rpc post 資料 - 嘗試增加 http.postBuffer"
 #: remote-curl.c:794
 #, c-format
 msgid "remote-curl: bad line length character: %.4s"
-msgstr "remote-curl: 錯誤的列長度字串：%.4s"
+msgstr "remote-curl：無效的列長度字串：%.4s"
 
 #: remote-curl.c:796
 msgid "remote-curl: unexpected response end packet"
@@ -27934,12 +27934,12 @@ msgstr "RPC 失敗。%s"
 #: remote-curl.c:1027
 #, c-format
 msgid "cannot deflate request; zlib deflate error %d"
-msgstr "不能壓縮請求，zlib 壓縮錯誤 %d"
+msgstr "無法壓縮請求，zlib 壓縮錯誤 %d"
 
 #: remote-curl.c:1031
 #, c-format
 msgid "cannot deflate request; zlib end error %d"
-msgstr "不能壓縮請求，zlib 結束錯誤 %d"
+msgstr "無法壓縮請求，zlib 結束錯誤 %d"
 
 #: remote-curl.c:1082
 #, c-format
@@ -27949,7 +27949,7 @@ msgstr "收到了 %d 位元組長度的標頭"
 #: remote-curl.c:1084
 #, c-format
 msgid "%d bytes of body are still expected"
-msgstr "預期仍要有 %d 位元組的本文 (body)"
+msgstr "仍應收到 %d 位元組的本文"
 
 #: remote-curl.c:1176
 msgid "dumb http transport does not support shallow capabilities"
@@ -28028,7 +28028,7 @@ msgstr ""
 #: remote.c:504
 #, c-format
 msgid "config remote shorthand cannot begin with '/': %s"
-msgstr "設定的遠端短名稱不能以「/」開始：%s"
+msgstr "組態中的遠端簡稱不得以「/」開頭：%s"
 
 #: remote.c:550
 msgid "more than one receivepack given, using the first"
@@ -28041,12 +28041,12 @@ msgstr "提供了一個以上的 uploadpack，使用第一個"
 #: remote.c:610
 #, c-format
 msgid "unrecognized followRemoteHEAD value '%s' ignored"
-msgstr "無法辨識 followRemoteHEAD 的設定值「%s」，已忽略"
+msgstr "無法辨識 followRemoteHEAD 的值「%s」，已忽略"
 
 #: remote.c:784
 #, c-format
 msgid "unrecognized value transfer.credentialsInUrl: '%s'"
-msgstr "無法辨識 transfer.credentialsInUrl 的設定值：「%s」"
+msgstr "無法辨識 transfer.credentialsInUrl 的值「%s」"
 
 #: remote.c:800 remote.c:802
 #, c-format
@@ -28056,7 +28056,7 @@ msgstr "URL「%s」使用明文憑證"
 #: remote.c:904
 #, c-format
 msgid "Cannot fetch both %s and %s to %s"
-msgstr "不能同時取得 %s 和 %s 至 %s"
+msgstr "無法同時取得 %s 和 %s 至 %s"
 
 #: remote.c:908
 #, c-format
@@ -28144,7 +28144,7 @@ msgid ""
 "Did you mean to tag a new blob by pushing to\n"
 "'%s:refs/tags/%s'?"
 msgstr ""
-"引用規格的 <src> 是個資料 (blob) 物件。\n"
+"引用規格的 <src> 是資料物件。\n"
 "您是想透過推送至「%s:refs/tags/%s」\n"
 "為新資料物件貼上標籤嗎？"
 
@@ -28334,12 +28334,12 @@ msgstr "無法開啟 %s 的索引"
 #: repack-geometry.c:133
 #, c-format
 msgid "pack %s too large to consider in geometric progression"
-msgstr "%s 包太大，以致不能在等比數列中考慮"
+msgstr "%s 包太大，以致無法在等比數列中考慮"
 
 #: repack-geometry.c:167 repack-geometry.c:174 repack-geometry.c:179
 #, c-format
 msgid "pack %s too large to roll up"
-msgstr "%s 包太大，以致不能縮合"
+msgstr "%s 包太大，以致無法縮合"
 
 #: repack-midx.c:55
 #, c-format
@@ -28395,11 +28395,11 @@ msgstr "無法執行緻密化步驟 %<PRIuMAX>"
 
 #: repack-promisor.c:39
 msgid "could not start pack-objects to repack promisor objects"
-msgstr "無法開始 pack-objects 來重新打包 promisor 物件"
+msgstr "無法啟動 pack-objects 以重新封裝遠端承諾可提供的物件"
 
 #: repack-promisor.c:44
 msgid "failed to feed promisor objects to pack-objects"
-msgstr "無法將承諾者物件提供給 pack-objects"
+msgstr "無法將遠端承諾可提供的物件傳入 pack-objects"
 
 #: repack-promisor.c:64 repack.c:104
 msgid "repack: Expecting full hex object ID lines only from pack-objects."
@@ -28407,11 +28407,11 @@ msgstr "repack：期望來自 pack-objects 的完整十六進位物件 ID。"
 
 #: repack-promisor.c:89
 msgid "could not finish pack-objects to repack promisor objects"
-msgstr "無法結束 pack-objects 來重新打包 promisor 物件"
+msgstr "pack-objects 未能重新封裝遠端承諾可提供的物件"
 
 #: repack-promisor.c:142
 msgid "could not start pack-objects to repack promisor packs"
-msgstr "無法開始 pack-objects 來重新打包 promisor 封包"
+msgstr "無法啟動 pack-objects 以重新封裝帶有 .promisor 標記的封裝檔案"
 
 #: repack.c:78
 #, c-format
@@ -28436,7 +28436,7 @@ msgstr "無法刪除：%s"
 #: replace-object.c:22
 #, c-format
 msgid "bad replace ref name: %s"
-msgstr "錯誤的取代引用名稱：%s"
+msgstr "無效的取代引用名稱：%s"
 
 #: replace-object.c:31
 #, c-format
@@ -28468,7 +28468,7 @@ msgstr "傳入 %s 的引數必須是引用"
 msgid ""
 "'%s' cannot be used with multiple revision ranges because the ordering would "
 "be ill-defined"
-msgstr "「%s」不能與多個修訂版範圍一起使用，因為順序無法明確定義"
+msgstr "「%s」無法與多個修訂版範圍一起使用，因為順序無法明確定義"
 
 #: replay.c:236
 msgid "need some commits to replay"
@@ -28494,7 +28494,7 @@ msgstr "「--linearize」無法搭配多個分支使用"
 
 #: replay.c:426
 msgid "'--ref' cannot be used with multiple revision ranges"
-msgstr "「--ref」不能與多個修訂版本範圍一起使用"
+msgstr "「--ref」無法與多個修訂版範圍一起使用"
 
 #: repository.c:208
 msgid "compatibility hash algorithm support requires Rust"
@@ -28511,7 +28511,7 @@ msgstr "無法寫入 rerere 記錄"
 #: rerere.c:466
 #, c-format
 msgid "there were errors while writing '%s' (%s)"
-msgstr "寫入「%s」(%s) 時發生錯誤"
+msgstr "寫入「%s」（%s） 時發生錯誤"
 
 #: rerere.c:474 rerere.c:1097
 #, c-format
@@ -28580,7 +28580,7 @@ msgstr "忘記「%s」的解決方案\n"
 
 #: rerere.c:1362
 msgid "unable to open rr-cache directory"
-msgstr "不能開啟 rr-cache 目錄"
+msgstr "無法開啟 rr-cache 目錄"
 
 #: rerere.h:70
 msgid "update the index with reused conflict resolution if possible"
@@ -28652,7 +28652,7 @@ msgstr "-L 尚不支援所請求的差異格式"
 #: run-command.c:1258
 #, c-format
 msgid "cannot create async thread: %s"
-msgstr "不能建立 async 執行緒：%s"
+msgstr "無法建立 async 執行緒：%s"
 
 #: scalar.c:43 worktree.c:408
 #, c-format
@@ -28834,7 +28834,7 @@ msgstr ""
 
 #: scalar.c:714
 msgid "--all or <enlistment>, but not both"
-msgstr "--all 或 <enlistment> 但不能傳入兩者"
+msgstr "--all 或 <enlistment> 但無法傳入兩者"
 
 #: scalar.c:725
 #, c-format
@@ -28942,7 +28942,7 @@ msgstr "讀取遠端解包狀態時收到意外的 flush 包"
 #: send-pack.c:125
 #, c-format
 msgid "unable to parse remote unpack status: %s"
-msgstr "不能解析遠端解包狀態：%s"
+msgstr "無法解析遠端解包狀態：%s"
 
 #: send-pack.c:127
 #, c-format
@@ -29097,7 +29097,7 @@ msgstr "%s：無法寫入新索引檔案"
 
 #: sequencer.c:826
 msgid "unable to update cache tree"
-msgstr "不能更新快取樹"
+msgstr "無法更新快取樹"
 
 #: sequencer.c:850
 msgid "could not resolve HEAD commit"
@@ -29191,7 +29191,7 @@ msgid ""
 msgstr ""
 "您的姓名和信件位址皆根據您的使用者名稱和主機名稱自動設定。\n"
 "請檢查是否正確。您可以自行設定，這樣便不會再出現這個提示訊息。\n"
-"執行如下指令，在編輯器中遵循指引編輯您的設定檔案：\n"
+"執行如下指令，在編輯器中遵循指引編輯您的組態檔案：\n"
 "\n"
 "    git config --global --edit\n"
 "\n"
@@ -29232,7 +29232,7 @@ msgstr "無法解析新建立的提交"
 
 #: sequencer.c:1509
 msgid "unable to resolve HEAD after creating commit"
-msgstr "建立提交後，不能解析 HEAD"
+msgstr "建立提交後，無法解析 HEAD"
 
 #: sequencer.c:1511
 msgid "detached HEAD"
@@ -29241,7 +29241,7 @@ msgstr "分離 HEAD 指標"
 #  譯者：中文字串拼接，可刪除前導空格
 #: sequencer.c:1515
 msgid " (root-commit)"
-msgstr " (根提交)"
+msgstr " （根提交）"
 
 #: sequencer.c:1537 sequencer.c:5548
 msgid "could not parse HEAD"
@@ -29254,12 +29254,12 @@ msgstr "HEAD %s 不是一個提交！"
 
 #: sequencer.c:1598 sequencer.c:2589
 msgid "unable to parse commit author"
-msgstr "不能解析提交作者"
+msgstr "無法解析提交作者"
 
 #: sequencer.c:1642 sequencer.c:1763
 #, c-format
 msgid "unable to read commit message from '%s'"
-msgstr "不能從「%s」讀取提交說明"
+msgstr "無法從「%s」讀取提交說明"
 
 #: sequencer.c:1672 sequencer.c:1704
 #, c-format
@@ -29311,7 +29311,7 @@ msgstr "這是整合 %d 個提交的集合提交。"
 #: sequencer.c:2101 sequencer.c:2162
 #, c-format
 msgid "cannot write '%s'"
-msgstr "不能寫「%s」"
+msgstr "無法寫入「%s」"
 
 #: sequencer.c:2151
 msgid "need a HEAD to fixup"
@@ -29336,7 +29336,7 @@ msgstr "您的索引檔案未完成合併。"
 
 #: sequencer.c:2361
 msgid "cannot fixup root commit"
-msgstr "不能修復根提交"
+msgstr "無法修復根提交"
 
 #: sequencer.c:2380
 #, c-format
@@ -29351,14 +29351,14 @@ msgstr "提交 %s 沒有第 %d 個親代提交"
 #: sequencer.c:2402
 #, c-format
 msgid "cannot get commit message for %s"
-msgstr "不能得到 %s 的提交說明"
+msgstr "無法得到 %s 的提交說明"
 
 #. TRANSLATORS: The first %s will be a "todo" command like
 #. "revert" or "pick", the second %s a SHA1.
 #: sequencer.c:2421
 #, c-format
 msgid "%s: cannot parse parent commit %s"
-msgstr "%s：不能解析親代提交 %s"
+msgstr "%s：無法解析親代提交 %s"
 
 #: sequencer.c:2558
 #, c-format
@@ -29408,7 +29408,7 @@ msgid ""
 "'pick' does not take a merge commit. If you wanted to\n"
 "replay the merge, use 'merge -C' on the commit."
 msgstr ""
-"不能使用「pick」選擇一個合併提交。\n"
+"無法使用「pick」選擇一個合併提交。\n"
 "如果你想要重放這個合併，請對這個提交使用「merge -C」。"
 
 #. TRANSLATORS: 'reword' and 'merge -c' should not be
@@ -29451,7 +29451,7 @@ msgstr "無效的命令「%.*s」"
 #: sequencer.c:2856
 #, c-format
 msgid "missing arguments for %s"
-msgstr "缺少 %s 的參數"
+msgstr "缺少 %s 的引數"
 
 #: sequencer.c:2906
 #, c-format
@@ -29466,7 +29466,7 @@ msgstr "無效列 %d：%.*s"
 #: sequencer.c:2986
 #, c-format
 msgid "cannot '%s' without a previous commit"
-msgstr "沒有父提交的情況下不能「%s」"
+msgstr "沒有父提交的情況下無法「%s」"
 
 #: sequencer.c:3072
 msgid "cancelling a cherry picking in progress"
@@ -29491,11 +29491,11 @@ msgstr "沒有解析提交。"
 
 #: sequencer.c:3142
 msgid "cannot cherry-pick during a revert."
-msgstr "不能在還原提交中執行揀選。"
+msgstr "無法在還原提交中執行揀選。"
 
 #: sequencer.c:3144
 msgid "cannot revert during a cherry-pick."
-msgstr "不能在揀選中執行還原提交。"
+msgstr "無法在揀選中執行還原提交。"
 
 #: sequencer.c:3280
 msgid "trailers file contains empty line"
@@ -29551,16 +29551,16 @@ msgstr "揀選或還原動作並未進行"
 
 #: sequencer.c:3602 sequencer.c:3613
 msgid "cannot resolve HEAD"
-msgstr "不能解析 HEAD"
+msgstr "無法解析 HEAD"
 
 #: sequencer.c:3604 sequencer.c:3648
 msgid "cannot abort from a branch yet to be born"
-msgstr "不能從尚未建立的分支終止"
+msgstr "無法從尚未建立的分支終止"
 
 #: sequencer.c:3636
 #, c-format
 msgid "cannot read '%s': %s"
-msgstr "不能讀取「%s」：%s"
+msgstr "無法讀取「%s」：%s"
 
 #: sequencer.c:3637
 msgid "unexpected end of file"
@@ -29602,7 +29602,7 @@ msgstr ""
 
 #: sequencer.c:3890 sequencer.c:5301
 msgid "cannot read HEAD"
-msgstr "不能讀取 HEAD"
+msgstr "無法讀取 HEAD"
 
 #: sequencer.c:3916
 msgid "could not write commit message file"
@@ -29686,7 +29686,7 @@ msgstr "非法的標籤名稱：「%.*s」"
 
 #: sequencer.c:4134
 msgid "writing fake root commit"
-msgstr "寫偽根提交"
+msgstr "正在寫入偽根提交"
 
 #: sequencer.c:4139
 msgid "writing squash-onto"
@@ -29694,7 +29694,7 @@ msgstr "寫入 squash-onto"
 
 #: sequencer.c:4237
 msgid "cannot merge without a current revision"
-msgstr "沒有目前版本不能合併"
+msgstr "沒有目前版本無法合併"
 
 #: sequencer.c:4259
 #, c-format
@@ -29708,7 +29708,7 @@ msgstr "無可用合併：「%.*s」"
 
 #: sequencer.c:4280
 msgid "octopus merge cannot be executed on top of a [new root]"
-msgstr "章魚合併不能在一個新的根提交上執行"
+msgstr "章魚合併無法在一個 [新的根提交] 上執行"
 
 #: sequencer.c:4336
 #, c-format
@@ -29750,7 +29750,7 @@ msgstr ""
 
 #: sequencer.c:4800
 msgid "Cannot autostash"
-msgstr "無法 autostash"
+msgstr "無法自動貯存"
 
 #: sequencer.c:4803
 #, c-format
@@ -29765,7 +29765,7 @@ msgstr "無法建立「%s」的目錄"
 #: sequencer.c:4819
 #, c-format
 msgid "Created autostash: %s\n"
-msgstr "建立了 autostash：%s\n"
+msgstr "已建立自動貯存項目：%s\n"
 
 #: sequencer.c:4821
 msgid "could not reset --hard"
@@ -29774,12 +29774,12 @@ msgstr "無法 reset --hard"
 #: sequencer.c:4884
 #, c-format
 msgid "Applied autostash.\n"
-msgstr "已套用 autostash。\n"
+msgstr "已套用自動貯存。\n"
 
 #: sequencer.c:4896
 #, c-format
 msgid "cannot store %s"
-msgstr "不能儲存 %s"
+msgstr "無法儲存 %s"
 
 #: sequencer.c:4899
 #, c-format
@@ -29812,7 +29812,7 @@ msgstr ""
 
 #: sequencer.c:4974
 msgid "autostash reference is a symref"
-msgstr "autostash 引用是符號引用"
+msgstr "自動貯存引用是個符號引用"
 
 #: sequencer.c:5024
 msgid "could not detach HEAD"
@@ -29883,11 +29883,11 @@ msgstr "成功重定基底並更新 %s。\n"
 
 #: sequencer.c:5437
 msgid "cannot rebase: You have unstaged changes."
-msgstr "不能重定基底：您有未暫存的變更。"
+msgstr "無法重定基底：您有未暫存的變更。"
 
 #: sequencer.c:5453
 msgid "cannot amend non-existing commit"
-msgstr "不能修補不存在的提交"
+msgstr "無法修補不存在的提交"
 
 #: sequencer.c:5458
 #, c-format
@@ -29924,16 +29924,16 @@ msgstr "無法提交暫存的修改。"
 #: sequencer.c:5738
 #, c-format
 msgid "%s: can't cherry-pick a %s"
-msgstr "%s：不能揀選一個%s"
+msgstr "%s：無法揀選一個%s"
 
 #: sequencer.c:5743
 #, c-format
 msgid "%s: bad revision"
-msgstr "%s：錯誤的版本"
+msgstr "%s：無效的修訂版"
 
 #: sequencer.c:5792
 msgid "can't revert as initial commit"
-msgstr "不能作為初始提交還原提交"
+msgstr "無法作為初始提交還原提交"
 
 #: sequencer.c:6140 sequencer.c:6393
 #, c-format
@@ -29990,14 +29990,14 @@ msgid ""
 "Use '--' to separate paths from revisions, like this:\n"
 "'git <command> [<revision>...] -- [<file>...]'"
 msgstr ""
-"有歧義的參數「%s」：未知的版本或路徑不存在於工作區中。\n"
+"有歧義的引數「%s」：未知的版本或路徑不存在於工作區中。\n"
 "使用「--」來分隔版本和路徑，例如：\n"
 "「git <命令> [<版本>...] -- [<檔案>...]」"
 
 #: setup.c:286
 #, c-format
 msgid "option '%s' must come before non-option arguments"
-msgstr "選項「%s」必須在其他非選項參數之前"
+msgstr "選項「%s」必須在其他非選項引數之前"
 
 #: setup.c:305
 #, c-format
@@ -30006,13 +30006,13 @@ msgid ""
 "Use '--' to separate paths from revisions, like this:\n"
 "'git <command> [<revision>...] -- [<file>...]'"
 msgstr ""
-"有歧義的參數「%s」：可同時是版本和檔案\n"
+"有歧義的引數「%s」：可同時是版本和檔案\n"
 "使用「--」來分隔版本和路徑，例如：\n"
 "「git <命令> [<版本>...] -- [<檔案>...]」"
 
 #: setup.c:499
 msgid "unable to set up work tree using invalid config"
-msgstr "無法使用無效設定來建立工作區"
+msgstr "無法使用無效的組態來建立工作區"
 
 #: setup.c:669
 #, c-format
@@ -30032,7 +30032,7 @@ msgstr[0] "找到未知的儲存庫擴充元件："
 #: setup.c:911
 msgid "repo version is 0, but v1-only extension found:"
 msgid_plural "repo version is 0, but v1-only extensions found:"
-msgstr[0] "repo 版本是 0 (v0)，但找到只支援 v1 的擴充元件："
+msgstr[0] "repo 版本是 0 （v0），但找到只支援 v1 的擴充元件："
 
 #: setup.c:934
 #, c-format
@@ -30077,12 +30077,12 @@ msgstr "不是一個 git 版本庫：「%s」"
 #: setup.c:1196 setup.c:1198 setup.c:1223
 #, c-format
 msgid "cannot chdir to '%s'"
-msgstr "不能切換目錄到「%s」"
+msgstr "無法切換目錄到「%s」"
 
 #: setup.c:1315
 #, c-format
 msgid "failed to stat '%*s%s%s'"
-msgstr "取得「%*s%s%s」狀態（stat）失敗"
+msgstr "無法以 stat 取得「%*s%s%s」的檔案狀態"
 
 #: setup.c:1440 upload-pack.c:1360
 #, c-format
@@ -30114,12 +30114,12 @@ msgstr "不是一般檔案：「%s」"
 
 #: setup.c:1995
 msgid "Unable to read current working directory"
-msgstr "不能讀取目前工作目錄"
+msgstr "無法讀取目前工作目錄"
 
 #: setup.c:2005 setup.c:2011
 #, c-format
 msgid "cannot change to '%s'"
-msgstr "不能切換到「%s」"
+msgstr "無法切換到「%s」"
 
 #: setup.c:2016
 #, c-format
@@ -30166,22 +30166,22 @@ msgstr "fork 失敗"
 #: setup.c:2404
 #, c-format
 msgid "cannot stat template '%s'"
-msgstr "不能對範本「%s」呼叫 stat"
+msgstr "無法對模板「%s」呼叫 stat"
 
 #: setup.c:2409
 #, c-format
 msgid "cannot opendir '%s'"
-msgstr "不能開啟目錄「%s」"
+msgstr "無法開啟目錄「%s」"
 
 #: setup.c:2421
 #, c-format
 msgid "cannot readlink '%s'"
-msgstr "不能讀取連結「%s」"
+msgstr "無法讀取連結「%s」"
 
 #: setup.c:2423
 #, c-format
 msgid "cannot symlink '%s' '%s'"
-msgstr "不能自「%s」到「%s」建立符號連結"
+msgstr "無法自「%s」到「%s」建立符號連結"
 
 #: setup.c:2429
 #, c-format
@@ -30220,12 +30220,12 @@ msgstr "無法建立物件資料庫"
 #: setup.c:2789
 #, c-format
 msgid "unable to handle file type %d"
-msgstr "不能處理 %d 類型的檔案"
+msgstr "無法處理 %d 類型的檔案"
 
 #: setup.c:2792
 #, c-format
 msgid "unable to move %s to %s"
-msgstr "不能移動 %s 至 %s"
+msgstr "無法移動 %s 至 %s"
 
 #: setup.c:2899
 msgid "attempt to reinitialize repository with different hash"
@@ -30434,7 +30434,7 @@ msgstr "路徑規格「%s」在子模組「%.*s」中"
 #: submodule.c:444
 #, c-format
 msgid "bad --ignore-submodules argument: %s"
-msgstr "無效 --ignore-submodules 參數：%s"
+msgstr "無效 --ignore-submodules 引數：%s"
 
 #: submodule.c:862
 #, c-format
@@ -30502,7 +30502,7 @@ msgstr ""
 #: submodule.c:1899
 #, c-format
 msgid "'%s' not recognized as a git repository"
-msgstr "無法將「%s」識別為一個 git 版本庫"
+msgstr "無法將「%s」辨識為 Git 版本庫"
 
 #: submodule.c:1916
 #, c-format
@@ -30687,11 +30687,11 @@ msgstr "切換是否依稀疏模式剪除樹狀物件"
 #: t/helper/test-reach.c:163
 #, c-format
 msgid "commit %s is not marked reachable"
-msgstr "提交 %s 沒有標記為可以取得"
+msgstr "提交 %s 未標記為可達"
 
 #: t/helper/test-reach.c:173
 msgid "too many commits marked reachable"
-msgstr "太多提交標記為可以取得"
+msgstr "標記為可達的提交過多"
 
 #: t/helper/test-read-midx.c:52
 #, c-format
@@ -30772,7 +30772,7 @@ msgstr "每個執行緒的請求數"
 
 #: t/helper/test-simple-ipc.c:611
 msgid "ballast character"
-msgstr "穩定 (ballast) 字元"
+msgstr "穩定字元"
 
 #: t/helper/test-simple-ipc.c:612
 msgid "token"
@@ -30784,7 +30784,7 @@ msgstr "要傳送至伺服器的命令代符"
 
 #: t/helper/test-synthesize.c:504
 msgid "write a pack with a single reachable large blob"
-msgstr "寫入具單個可及的大資料物件的包"
+msgstr "寫入一個包含單一可達大型資料物件的封裝"
 
 #: t/helper/test-synthesize.c:519
 #, c-format
@@ -30926,7 +30926,7 @@ msgstr "無效的遠端服務路徑"
 #: transport-helper.c:707
 #, c-format
 msgid "can't connect to subservice %s"
-msgstr "不能連線到子服務 %s"
+msgstr "無法連線到子服務 %s"
 
 #: transport-helper.c:737 transport.c:534
 msgid "--negotiate-only requires protocol v2"
@@ -31030,7 +31030,7 @@ msgstr "讀取（%s）失敗"
 #: transport-helper.c:1492
 #, c-format
 msgid "write(%s) failed"
-msgstr "寫（%s）失敗"
+msgstr "write(%s) 失敗"
 
 #: transport-helper.c:1541
 #, c-format
@@ -31064,7 +31064,7 @@ msgstr "無法啟動執行緒來複製資料"
 #: transport.c:125
 #, c-format
 msgid "Would set upstream of '%s' to '%s' of '%s'\n"
-msgstr "將要設定「%1$s」的上游為「%3$s」的「%2$s」\n"
+msgstr "預計將「%1$s」的上游設定為「%3$s」的「%2$s」\n"
 
 #: transport.c:147
 #, c-format
@@ -31090,7 +31090,7 @@ msgstr "遠端不支援 object-info"
 
 #: transport.c:537
 msgid "server does not support wait-for-done"
-msgstr "伺服器不支援「等待完成」(wait-for-done) 功能"
+msgstr "伺服器不支援 wait-for-done 功能"
 
 #: transport.c:903
 msgid "could not parse transport.color.* config"
@@ -31149,7 +31149,7 @@ msgstr "正在終止。"
 
 #: transport.c:1553
 msgid "failed to push all needed submodules"
-msgstr "不能推送全部需要的子模組"
+msgstr "無法推送全部需要的子模組"
 
 #: transport.c:1701
 msgid "bundle-uri operation not supported by protocol"
@@ -31631,12 +31631,12 @@ msgstr "找不到 gitdir 檔案"
 #: worktree.c:977 worktree.c:988
 #, c-format
 msgid "unable to read gitdir file (%s)"
-msgstr "無法讀取 gitdir 檔案 (%s)"
+msgstr "無法讀取 gitdir 檔案（%s）"
 
 #: worktree.c:994
 #, c-format
 msgid "short read (expected %<PRIuMAX> bytes, read %<PRIuMAX>)"
-msgstr "讀取過短（預期有 %<PRIuMAX> 位元組，只讀到 %<PRIuMAX>）"
+msgstr "讀取的資料不足（預期 %<PRIuMAX> 位元組，只讀取了 %<PRIuMAX> 位元組）"
 
 #: worktree.c:1002
 msgid "invalid gitdir file"
@@ -31681,11 +31681,11 @@ msgstr "無法開啟「%s」進行讀寫"
 #: wrapper.c:480 wrapper.c:736
 #, c-format
 msgid "unable to access '%s'"
-msgstr "不能存取「%s」"
+msgstr "無法存取「%s」"
 
 #: wrapper.c:744
 msgid "unable to get current working directory"
-msgstr "不能取得目前工作目錄"
+msgstr "無法取得目前工作目錄"
 
 #: wrapper.c:942
 msgid "unable to get random bytes"
@@ -32186,7 +32186,7 @@ msgstr "未追蹤的檔案沒有列出%s"
 #  譯者：中文字串拼接，可刪除前導空格
 #: wt-status.c:2072
 msgid " (use -u option to show untracked files)"
-msgstr " （使用 -u 參數顯示未追蹤的檔案）"
+msgstr " （使用 -u 選項顯示未追蹤的檔案）"
 
 #: wt-status.c:2078
 msgid "No changes"
@@ -32262,7 +32262,7 @@ msgstr "領先 "
 #: wt-status.c:2802
 #, c-format
 msgid "cannot %s: You have unstaged changes."
-msgstr "不能%s：您有未暫存的變更。"
+msgstr "無法執行 %s：您有未暫存的變更。"
 
 #: wt-status.c:2808
 msgid "additionally, your index contains uncommitted changes."
@@ -32271,7 +32271,7 @@ msgstr "另外，您的索引中包含未提交的變更。"
 #: wt-status.c:2810
 #, c-format
 msgid "cannot %s: Your index contains uncommitted changes."
-msgstr "不能%s：您的索引中包含未提交的變更。"
+msgstr "無法執行 %s：您的索引中包含未提交的變更。"
 
 #: xdiff-interface.c:351
 #, c-format
@@ -32324,26 +32324,26 @@ msgstr "用法：$dashless $USAGE"
 #: git-sh-setup.sh:173
 #, sh-format
 msgid "Cannot chdir to $cdup, the toplevel of the working tree"
-msgstr "不能切換目錄到 $cdup，工作區的頂級目錄"
+msgstr "無法切換目錄到 $cdup，工作區的最上層目錄"
 
 #: git-sh-setup.sh:182 git-sh-setup.sh:189
 #, sh-format
 msgid "fatal: $program_name cannot be used without a working tree."
-msgstr "致命錯誤：$program_name 不能在沒有工作區的情況下使用。"
+msgstr "致命錯誤：$program_name 無法在沒有工作區的情況下使用。"
 
 #: git-sh-setup.sh:203
 msgid "Cannot rewrite branches: You have unstaged changes."
-msgstr "不能重寫分支：您有未暫存的變更。"
+msgstr "無法重寫分支：您有未暫存的變更。"
 
 #: git-sh-setup.sh:206
 #, sh-format
 msgid "Cannot $action: You have unstaged changes."
-msgstr "不能 $action：您有未暫存的變更。"
+msgstr "無法 $action：您有未暫存的變更。"
 
 #: git-sh-setup.sh:217
 #, sh-format
 msgid "Cannot $action: Your index contains uncommitted changes."
-msgstr "不能 $action：您的索引中包含未提交的變更。"
+msgstr "無法 $action：您的索引中包含未提交的變更。"
 
 #: git-sh-setup.sh:219
 msgid "Additionally, your index contains uncommitted changes."
@@ -32355,7 +32355,7 @@ msgstr "您需要在工作區的頂級目錄中執行這個指令。"
 
 #: git-sh-setup.sh:337
 msgid "Unable to determine absolute path of git directory"
-msgstr "不能確定 git 目錄的絕對路徑"
+msgstr "無法確定 git 目錄的絕對路徑"
 
 #: git-send-email.perl:168
 msgid "local zone differs from GMT by a non-minute interval\n"
@@ -32399,19 +32399,19 @@ msgid ""
 "git-send-email is configured with the sendemail.* options - note the 'e'.\n"
 "Set sendemail.forbidSendmailVariables to false to disable this check.\n"
 msgstr ""
-"致命錯誤：找到「sendmail」的設定選項\n"
+"致命錯誤：找到「sendmail」的組態選項\n"
 "git-send-email 已經以 sendemail.* 選項設定 - 注意裡面的「e」。\n"
 "請將 sendemail.forbidSendmailVariables 設為 false 停用此檢查。\n"
 
 #: git-send-email.perl:598 git-send-email.perl:824
 msgid "Cannot run git format-patch from outside a repository\n"
-msgstr "不能在版本庫之外執行 git format-patch\n"
+msgstr "無法在版本庫之外執行 git format-patch\n"
 
 #: git-send-email.perl:601
 msgid ""
 "`batch-size` and `relogin` must be specified together (via command-line or "
 "configuration option)\n"
-msgstr "`batch-size` 和 `relogin` 必須同時定義（透過命令列或者設定選項）\n"
+msgstr "`batch-size` 和 `relogin` 必須同時定義（透過命令列或者組態選項）\n"
 
 #: git-send-email.perl:614
 #, perl-format
@@ -32441,7 +32441,7 @@ msgstr "警告：不支援 `/file` 或 `|pipe` 重定向：%s\n"
 #: git-send-email.perl:694
 #, perl-format
 msgid "warning: sendmail line is not recognized: %s\n"
-msgstr "警告：不能識別的 sendmail 列：%s\n"
+msgstr "警告：無法辨識 sendmail 列：%s\n"
 
 #: git-send-email.perl:789
 #, perl-format
@@ -32491,10 +32491,11 @@ msgid ""
 "\n"
 "Clear the body content if you don't wish to send a summary.\n"
 msgstr ""
-"以「GIT:」開頭的列將被刪除。\n"
-"考慮包含一個整體的差異統計或者您正在寫的修補檔的目錄。\n"
+"以「GIT:」開頭的列將會被移除。\n"
+"請考慮為您正在撰寫的修補檔\n"
+"加入整體差異統計或目錄。\n"
 "\n"
-"如果您不想傳送摘要，清除內容。\n"
+"如果您不想傳送摘要，請清除內文。\n"
 
 #: git-send-email.perl:918
 #, perl-format
@@ -32559,7 +32560,7 @@ msgstr "（如果有）Message-ID 是否要被用作第一封信件的 In-Reply-
 #: git-send-email.perl:1190 git-send-email.perl:1198
 #, perl-format
 msgid "error: unable to extract a valid address from: %s\n"
-msgstr "錯誤：不能從 %s 中擷取一個有效的信件位址\n"
+msgstr "錯誤：無法從 %s 中擷取一個有效的信件位址\n"
 
 #. TRANSLATORS: Make sure to include [q] [d] [e] in your
 #. translation. The program will only accept English input
@@ -32592,8 +32593,8 @@ msgid ""
 "\n"
 msgstr ""
 "    以上的 CC 清單已經用修補檔提交說明中發現的位址進行展開。\n"
-"    預設 send-email 會給出提示。這個行為可以透過\n"
-"    sendemail.confirm 設定設定。\n"
+"    預設 send-email 會給出提示。這個行為由\n"
+"    sendemail.confirm 組態項目控制。\n"
 "\n"
 "    更多資訊，請執行「git send-email --help」。\n"
 "    要保持目前行為，但不顯示此訊息，請執行「git config --global\n"
@@ -32631,7 +32632,7 @@ msgstr "STARTTLS 失敗！%s"
 
 #: git-send-email.perl:1821
 msgid "Unable to initialize SMTP properly. Check config and use --smtp-debug."
-msgstr "無法正確地初始化 SMTP。檢查設定並使用 --smtp-debug。"
+msgstr "無法正確地初始化 SMTP。檢查組態並使用 --smtp-debug。"
 
 #: git-send-email.perl:1850
 #, perl-format
@@ -32706,7 +32707,7 @@ msgstr "錯誤：SMTP 連線埠「%s」無效\n"
 #: git-send-email.perl:2229
 #, perl-format
 msgid "(%s) Could not execute '%s'"
-msgstr "(%s) 不能執行「%s」"
+msgstr "(%s) 無法執行「%s」"
 
 #: git-send-email.perl:2231
 #, perl-format
@@ -32725,7 +32726,7 @@ msgstr "(%s) 新增 %s: %s 自：「%s」\n"
 
 #: git-send-email.perl:2329
 msgid "cannot send message as 7bit"
-msgstr "不能以 7bit 形式傳送訊息"
+msgstr "無法以 7bit 形式傳送訊息"
 
 #: git-send-email.perl:2337
 msgid "invalid transfer encoding"

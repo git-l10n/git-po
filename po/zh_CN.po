@@ -8915,7 +8915,7 @@ msgstr ""
 "    git refs migrate --ref-storage-format=reftable\n"
 "\n"
 "请注意，并非所有 Git 实现都支持这种新格式。因此，如果您使用 Git\n"
-"以外的工具访问此仓库，迁移到 reftables 可能不是一个可选项。\n"
+"以外的工具访问此仓库，迁移到 reftables 可能并不可行。\n"
 
 #: builtin/fetch.c
 #, c-format
@@ -10707,19 +10707,19 @@ msgstr "忽略 %s (%s)：提交说明正文为空"
 msgid ""
 "squashing %s (%s) would overwrite 'squash!' message, please combine them "
 "using '--edit'"
-msgstr "挤压 %s (%s) 将覆盖 'squash!' 提交说明，请使用 '--edit' 合并它们"
+msgstr "挤压 %s (%s) 将覆盖 'squash!' 提交说明，请使用 '--edit' 合并提交说明"
 
 #: builtin/history.c
 #, c-format
 msgid "cannot squash %s (%s) that does not target base commit without '--edit'"
-msgstr "无法挤压 %s (%s)，因为未使用 '--edit'，并且它未指向基础提交"
+msgstr "未使用 '--edit' 时，无法挤压未以基础提交为目标的 %s (%s)"
 
 #: builtin/history.c
 #, c-format
 msgid ""
 "squashing %s (%s) would discard its message, please combine them using '--"
 "edit'"
-msgstr "挤压 %s (%s) 将丢弃其提交说明，请使用 '--edit' 合并它们"
+msgstr "挤压 %s (%s) 将丢弃其提交说明，请使用 '--edit' 合并提交说明"
 
 #: builtin/history.c
 #, c-format
@@ -26600,7 +26600,7 @@ msgstr "已禁用延迟获取，某些对象可能不可用"
 msgid ""
 "too many nested lazy fetches (%d); is a promisor remote pointing at the "
 "repository itself?"
-msgstr "嵌套的延迟获取过多（%d）；是否有一个 promisor 远程仓库指向仓库自身？"
+msgstr "嵌套的延迟获取过多（%d）；是否有一个承诺者远程指向仓库自身？"
 
 #: promisor-remote.c
 #, c-format
@@ -28139,7 +28139,7 @@ msgstr "推送目标 '%s' 至远程 '%s' 没有本地跟踪分支"
 
 #: remote.c
 msgid "cannot resolve 'simple' push to a single destination"
-msgstr "无法将 'simple' 推送解析至单一目标"
+msgstr "无法确定 'simple' 推送的单一目标"
 
 #: remote.c
 #, c-format
@@ -28559,7 +28559,7 @@ msgstr "%s 存在但为符号引用"
 
 #: revision.c
 msgid "--merge requires an ongoing merge, cherry-pick, revert or rebase"
-msgstr "--merge 需要一个正在进行的合并、挑拣、还原或变基操作"
+msgstr "--merge 需要一个正在进行的合并、拣选、还原或变基操作"
 
 #: revision.c
 #, c-format

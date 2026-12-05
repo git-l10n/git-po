@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Git\n"
 "Report-Msgid-Bugs-To: Git Mailing List <git@vger.kernel.org>\n"
-"POT-Creation-Date: 2026-09-27 15:58+0800\n"
-"PO-Revision-Date: 2026-09-20 12:43+0100\n"
+"POT-Creation-Date: 2026-12-07 14:17+0000\n"
+"PO-Revision-Date: 2026-12-07 16:44+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: none\n"
 "Language: ga\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n==2 ? 1 : 2;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, c-format
 msgid "Huh (%s)?"
@@ -401,8 +401,8 @@ msgstr ""
 #, c-format
 msgid "Apply mode change to index and worktree%s [y,n,q,a,d%s,?]? "
 msgstr ""
-"Cuir athrú mód i bhfeidhm ar an innéacs agus ar an gcrann oibre%s [y,n,q,a,"
-"d%s,?]? "
+"Cuir athrú mód i bhfeidhm ar an innéacs agus ar an gcrann oibre%s "
+"[y,n,q,a,d%s,?]? "
 
 #, c-format
 msgid "Apply deletion to index and worktree%s [y,n,q,a,d%s,?]? "
@@ -412,14 +412,14 @@ msgstr ""
 #, c-format
 msgid "Apply addition to index and worktree%s [y,n,q,a,d%s,?]? "
 msgstr ""
-"Cuir an breiseán i bhfeidhm ar innéacs agus ar chrann oibre%s [y,n,q,a,"
-"d%s,?]? "
+"Cuir an breiseán i bhfeidhm ar innéacs agus ar chrann oibre%s "
+"[y,n,q,a,d%s,?]? "
 
 #, c-format
 msgid "Apply this hunk to index and worktree%s [y,n,q,a,d%s,?]? "
 msgstr ""
-"Cuir an píosa seo i bhfeidhm ar innéacs agus ar chrann oibre%s [y,n,q,a,"
-"d%s,?]? "
+"Cuir an píosa seo i bhfeidhm ar innéacs agus ar chrann oibre%s "
+"[y,n,q,a,d%s,?]? "
 
 msgid ""
 "y - apply this hunk to index and worktree\n"
@@ -702,10 +702,11 @@ msgstr "Ní thagraíonn athbhreithniú do thiomantas"
 #, c-format
 msgid ""
 "\n"
-"Disable this message with \"git config set advice.%s false\""
+"Disable this message with \"git config set --global advice.%s false\""
 msgstr ""
 "\n"
-"Díchumasaigh an teachtaireacht seo le \"git config set advice.%s false\""
+"Díchumasaigh an teachtaireacht seo le \"git config set --global advice.%s "
+"false\""
 
 #, c-format
 msgid "%shint:%s%.*s%s\n"
@@ -994,12 +995,32 @@ msgid "git diff header lacks filename information (line %d)"
 msgstr "tá easpa eolais ainm comhaid ar cheanntásc git diff (líne %d)"
 
 #, c-format
+msgid "git diff header has \"---\" before \"new file mode\" at %s:%d"
+msgstr "tá \"---\" i gceanntásc git diff roimh \"new file mode\" ag %s:%d"
+
+#, c-format
+msgid "git diff header has \"---\" before \"new file mode\" (line %d)"
+msgstr "tá \"---\" i gceanntásc git diff roimh \"new file mode\" (líne %d)"
+
+#, c-format
+msgid "git diff header has \"+++\" before \"deleted file mode\" at %s:%d"
+msgstr "tá \"+++\" i gceanntásc git diff roimh \"deleted file mode\" ag %s:%d"
+
+#, c-format
+msgid "git diff header has \"+++\" before \"deleted file mode\" (line %d)"
+msgstr "tá \"+++\" i gceanntásc git diff roimh \"deleted file mode\" (líne %d)"
+
+#, c-format
 msgid "recount: unexpected line: %.*s"
 msgstr "atháireamh: líne gan choinne: %.*s"
 
 #, c-format
 msgid "patch fragment without header at %s:%d: %.*s"
 msgstr "blúire paiste gan cheanntásc ag %s:%d: %.*s"
+
+#, c-format
+msgid "corrupt patch: empty \"diff --git\" header at %s:%d"
+msgstr "paiste truaillithe: ceanntásc \"diff --git\" folamh ag %s:%d"
 
 msgid "new file depends on old contents"
 msgstr "braitheann comhad nua ar shean-ábhar"
@@ -1470,8 +1491,11 @@ msgid "path is not valid UTF-8: %s"
 msgstr "níl cosán bailí UTF-8: %s"
 
 #, c-format
-msgid "path too long (%d chars, SHA1: %s): %s"
-msgstr "cosán rófhada (%d chars, SHA1: %s): %s"
+msgid "path too long (%d char, SHA1: %s): %s"
+msgid_plural "path too long (%d chars, SHA1: %s): %s"
+msgstr[0] "cosán rófhada (%d carachtar, SHA1: %s): %s"
+msgstr[1] "cosán rófhada (%d carachtar, SHA1: %s): %s"
+msgstr[2] "cosán rófhada (%d carachtar, SHA1: %s): %s"
 
 #, c-format
 msgid "timestamp too large for this system: %<PRIuMAX>"
@@ -1515,14 +1539,6 @@ msgstr "ní réad crann: %s"
 #, c-format
 msgid "failed to unpack tree object %s"
 msgstr "theip ar réad crann %s a dhíphacáil"
-
-#, c-format
-msgid "File not found: %s"
-msgstr "Níor aimsíodh an comhad: %s"
-
-#, c-format
-msgid "Not a regular file: %s"
-msgstr "Ní comhad rialta: %s"
 
 #, c-format
 msgid "unclosed quote: '%s'"
@@ -1599,6 +1615,14 @@ msgstr "tá %s ag teastáil don rogha '%s'"
 
 msgid "Unexpected option --output"
 msgstr "Rogha gan choinne --output"
+
+#, c-format
+msgid "File not found: %s"
+msgstr "Níor aimsíodh an comhad: %s"
+
+#, c-format
+msgid "Not a regular file: %s"
+msgstr "Ní comhad rialta: %s"
 
 #, c-format
 msgid "extra command line parameter '%s'"
@@ -2879,6 +2903,10 @@ msgid "must end with a color"
 msgstr "caithfidh deireadh a chur le dath"
 
 #, c-format
+msgid "missing value for '%s'"
+msgstr "luach ar iarraidh do '%s'"
+
+#, c-format
 msgid "unknown value for config '%s': %s"
 msgstr "luach anaithnid do chumraíocht '%s': %s"
 
@@ -2887,6 +2915,14 @@ msgid ""
 "\"histogram\""
 msgstr ""
 "glacann difr-algartam rogha le “myers”, “íosta”, “foighne” agus “histogram”"
+
+#, c-format
+msgid "ignoring overly large ignore-revs blob '%s'"
+msgstr "ag déanamh neamhairde de bhloba 'ignore-revs' atá ró-mhór '%s'"
+
+#, c-format
+msgid "ignoring overly large ignore-revs file '%s'"
+msgstr "ag neamhaird de chomhad 'ignore-revs' atá ró-mhór '%s'"
 
 #, c-format
 msgid "cannot find revision %s to ignore"
@@ -3343,11 +3379,11 @@ msgid "--dry-run requires --delete-merged"
 msgstr "Teastaíonn --delete-merged ó --dry-run"
 
 msgid ""
-"branch with --recurse-submodules can only be used if submodule."
-"propagateBranches is enabled"
+"branch with --recurse-submodules can only be used if "
+"submodule.propagateBranches is enabled"
 msgstr ""
-"ní féidir brainse le --recurse-submodules a úsáid ach amháin má tá submodule."
-"propagateBranches cumasaithe"
+"ní féidir brainse le --recurse-submodules a úsáid ach amháin má tá "
+"submodule.propagateBranches cumasaithe"
 
 msgid "--recurse-submodules can only be used to create branches"
 msgstr "Ní féidir --recurse-submodules a úsáid ach chun brainsí a chruthú"
@@ -3994,7 +4030,10 @@ msgstr "Aistrithe go brainse '%s'\n"
 
 #, c-format
 msgid " ... and %d more.\n"
-msgstr " ... agus %d níos mó.\n"
+msgid_plural " ... and %d more.\n"
+msgstr[0] " ... agus %d eile.\n"
+msgstr[1] " ... agus %d eile.\n"
+msgstr[2] " ... agus %d eile.\n"
 
 #, c-format
 msgid ""
@@ -4114,7 +4153,10 @@ msgstr "níl ach tagairt amháin ag súil leis"
 
 #, c-format
 msgid "only one reference expected, %d given."
-msgstr "níl ach tagairt amháin ag súil leis, %d tugtha."
+msgid_plural "only one reference expected, %d given."
+msgstr[0] "gan ach tagairt amháin ag súil leis, %d tugtha."
+msgstr[1] "gan ach tagairt amháin ag súil leis, %d tugtha."
+msgstr[2] "gan ach tagairt amháin ag súil leis, %d tugtha."
 
 #, c-format
 msgid "invalid reference: %s"
@@ -4569,7 +4611,7 @@ msgid "cannot repack to clean up"
 msgstr "ní féidir athphacáil chun glanadh"
 
 msgid "cannot unlink temporary alternates file"
-msgstr "ní féidir le comhad malartacha sealadacha a dhínascadh"
+msgstr "ní féidir le comhad 'alternates' sealadacha a dhínascadh"
 
 msgid "don't clone shallow repository"
 msgstr "ná clóin stór éadomhain"
@@ -4658,8 +4700,11 @@ msgstr "gitdir"
 msgid "separate git dir from working tree"
 msgstr "git dir ar leithligh ó chrann oibre"
 
-msgid "specify the reference format to use"
-msgstr "sonraigh an fhormáid tagartha le húsáid"
+msgid "specify the reference storage format to use"
+msgstr "sonraigh an fhormáid stórála tagartha atá le húsáid"
+
+msgid "specify the object storage format to use"
+msgstr "sonraigh an fhormáid stórála réad atá le húsáid"
 
 msgid "key=value"
 msgstr "eochair=luach"
@@ -4703,6 +4748,10 @@ msgstr "Ní mór duit stór a shonrú le clónú."
 #, c-format
 msgid "unknown ref storage format '%s'"
 msgstr "formáid stórála tagartha anaithnid '%s'"
+
+#, c-format
+msgid "unknown object storage format '%s'"
+msgstr "formáid stórála réad anaithnid '%s'"
 
 #, c-format
 msgid "repository '%s' does not exist"
@@ -4775,6 +4824,17 @@ msgstr "tá stóras foinse éadrom, diúltaigh clóin."
 
 msgid "source repository is shallow, ignoring --local"
 msgstr "tá stóras foinse éadrom, ag neamhaird a dhéanamh ar --local"
+
+msgid "cannot perform local clone with non-default object storage format"
+msgstr ""
+"ní féidir clón áitiúil a dhéanamh le formáid stórála réad nach í an fhormáid "
+"réamhshocraithe í"
+
+msgid ""
+"falling back to non-local clone because of non-default object storage format"
+msgstr ""
+"ag dul ar ais chuig clónáil neamh-áitiúil mar gheall ar fhormáid stórála "
+"réad nach í an fhormáid réamhshocraithe í"
 
 msgid "--local is ignored"
 msgstr "--local déantar neamhaird de"
@@ -4862,6 +4922,10 @@ msgstr "an eolaire réada chun an graf a stóráil"
 
 msgid "if the commit-graph is split, only verify the tip file"
 msgstr "má tá an graf coimite scoilte, ní fhíoraigh ach an comhad leid"
+
+#, c-format
+msgid "could not find object directory matching %s"
+msgstr "ní fhéadfaí eolaire réada a fháil a mheaitseáil %s"
 
 #, c-format
 msgid "Could not open commit-graph '%s'"
@@ -5631,8 +5695,14 @@ msgid "missing value to set to the variable '%s'"
 msgstr "luach atá ar iarraidh le socrú don athróg '%s'"
 
 #, c-format
-msgid "did you mean \"git config set %s %s\"?"
-msgstr "an bhfuil i gceist agat \"git config set %s %s\"?"
+msgid ""
+"did you mean:\n"
+"\n"
+"\tgit config set %s"
+msgstr ""
+"An é seo a bhí i gceist agat:\n"
+"\n"
+"\tgit config set %s"
 
 #, c-format
 msgid "missing value to set to a variable with an invalid name '%s'"
@@ -6931,6 +7001,12 @@ msgid "unknown --signed-tags mode '%s'"
 msgstr "mód anaithnid --signed-tags '%s'"
 
 #, c-format
+msgid "option '%s' forbidden in input without --allow-unsafe-features"
+msgstr ""
+"tá an rogha '%s' toirmiscthe san ionchur mura n-úsáidtear --allow-unsafe-"
+"features"
+
+#, c-format
 msgid "feature '%s' forbidden in input without --allow-unsafe-features"
 msgstr "feature '%s' forbidden in input without --allow-unsafe-features"
 
@@ -7063,6 +7139,9 @@ msgstr "git fetch --all [<options>]"
 
 msgid "fetch.parallel cannot be negative"
 msgstr "ní féidir fetch.parallel a bheith diúltach"
+
+msgid "missing value for 'fetch.followRemoteHEAD'"
+msgstr "luach ar iarraidh le haghaidh 'fetch.followRemoteHEAD'"
 
 #, c-format
 msgid "unrecognized fetch.followRemoteHEAD value '%s' ignored"
@@ -7212,29 +7291,31 @@ msgid ""
 "migrate your repository to use the 'reftable' backend with the\n"
 "following command:\n"
 "\n"
-"    git refs migrate --ref-format=reftable\n"
+"    git refs migrate --ref-storage-format=reftable\n"
 "\n"
 "Please keep in mind that not all implementations of Git support this\n"
 "new format yet. So if you use tools other than Git to access this\n"
 "repository it may not be an option to migrate to reftables.\n"
 msgstr ""
-"Tá tú ar chóras comhad neamhíogair ó thaobh cás de, agus tá tagairtí sa "
-"chianrialtán a bhfuil tú\n"
-"ag iarraidh a fháil uaidh nach bhfuil ach difríocht idir iad ó thaobh cás "
-"de. Ní\n"
-"bhfuil sé indéanta tagairtí den sórt sin a stóráil leis an gcúlra 'comhaid'. "
-"Is féidir leat\n"
-"seo a ghlacadh mar atá, agus sa chás sin ní bheidh tú in ann\n"
-"gach tagairt chianrialtán a stóráil ar dhiosca. Nó is féidir leat\n"
-"do stór a aistriú chun an cúlra 'reftable' a úsáid leis an\n"
-"ordú seo a leanas:\n"
+"Tá tú ar chóras comhad nach ndéanann idirdhealú idir litreacha móra agus "
+"litreacha beaga,\n"
+"agus tá tagairtí ag an gcianstóras atá tú ag iarraidh a fháil nach bhfuil "
+"éagsúil ach ó thaobh\n"
+"ceannlitrithe de. Ní féidir na tagairtí sin a stóráil go léir leis an "
+"inneall 'files'. Is féidir glacadh\n"
+"leis seo mar atá, agus sa chás sin ní bheidh tú in ann na tagairtí cianda go "
+"léir a stóráil ar an\n"
+"diosca. Nó is féidir leat do stóras a aistriú chun an t-inneall 'reftable' a "
+"úsáid leis an ordú seo\n"
+"a leanas: \n"
 "\n"
-"git refs migrate --ref-format=reftable\n"
+"    git refs migrate --ref-storage-format=reftable\n"
 "\n"
-"Coinnigh i gcuimhne nach dtacaíonn gach cur i bhfeidhm de Git leis an\n"
-"formáid nua seo go fóill. Mar sin, mura n-úsáideann tú uirlisí seachas Git "
-"chun rochtain a fháil ar an\n"
-"stórra seo, b'fhéidir nach rogha é aistriú chuig reftables.\n"
+"Tabhair faoi deara, áfach, nach dtacaíonn gach feidhmiú de Git leis an "
+"bhformáid nua seo go fóill.\n"
+"Dá bhrí sin, má úsáideann tú uirlisí seachas Git chun rochtain a fháil ar an "
+"stóras seo, seans nach\n"
+"mbeidh sé indéanta duit aistriú chuig reftables.\n"
 
 #, c-format
 msgid ""
@@ -7444,8 +7525,8 @@ msgid "%s needs one or more %s"
 msgstr "Teastaíonn %s ceann amháin nó níos mó de %s"
 
 msgid ""
-"--filter can only be used with the remote configured in extensions."
-"partialclone"
+"--filter can only be used with the remote configured in "
+"extensions.partialclone"
 msgstr ""
 "--filter Ní féidir ach an scagaire a úsáid ach leis an iargúlta cumraithe in "
 "extensions.partialclone"
@@ -7524,8 +7605,8 @@ msgstr "ní phriontáil ach scríbhneoirí nach bhfuil an tiomantas"
 msgid "read reference patterns from stdin"
 msgstr "léigh patrúin tagartha ó stdin"
 
-msgid "also include HEAD ref and pseudorefs"
-msgstr "san áireamh freisin HEAD ref agus pseudorefs"
+msgid "also include root refs"
+msgstr "cuir tagairtí fréimhe san áireamh freisin"
 
 msgid "cannot use --start-after with custom sort options"
 msgstr "ní féidir --start-after a úsáid le roghanna sórtála saincheaptha"
@@ -7614,8 +7695,11 @@ msgid "Checking %s"
 msgstr "Seiceáil %s"
 
 #, c-format
-msgid "Checking connectivity (%d objects)"
-msgstr "Ag seiceáil nascachta (%d réad)"
+msgid "Checking connectivity (%d object)"
+msgid_plural "Checking connectivity (%d objects)"
+msgstr[0] "Ag seiceáil nascachta (%d réad)"
+msgstr[1] "Ag seiceáil nascachta (%d réad)"
+msgstr[2] "Ag seiceáil nascachta (%d réad)"
 
 #, c-format
 msgid "%s: object corrupt or missing"
@@ -7948,8 +8032,8 @@ msgstr "Theip ar 'git multi-pack-index repack'"
 msgid ""
 "skipping incremental-repack task because core.multiPackIndex is disabled"
 msgstr ""
-"ag scipeáil an tasc athphacála incriminteach mar go bhfuil core."
-"multiPackIndex díchumasaithe"
+"ag scipeáil an tasc athphacála incriminteach mar go bhfuil "
+"core.multiPackIndex díchumasaithe"
 
 #, c-format
 msgid "task '%s' failed"
@@ -8465,28 +8549,38 @@ msgstr "'git help config' le haghaidh tuilleadh faisnéise"
 
 msgid ""
 "git history drop <commit> [--dry-run] [--update-refs=(branches|head)] [--"
-"empty=(drop|keep|abort)]"
+"empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 msgstr ""
-"git history drop <tiomantas> [--dry-run] [--update-refs=(branches|head)] [--"
-"empty=(drop|keep|abort)]"
+"git history drop <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 
 msgid ""
 "git history fixup <commit> [--dry-run] [--update-refs=(branches|head)] [--"
-"reedit-message] [--empty=(drop|keep|abort)]"
+"reedit-message] [--empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 msgstr ""
 "git history fixup <commit> [--dry-run] [--update-refs=(branches|head)] [--"
-"reedit-message] [--empty=(drop|keep|abort)]"
-
-msgid "git history reword <commit> [--dry-run] [--update-refs=(branches|head)]"
-msgstr ""
-"git history reword <commit> [--dry-run] [--update-refs=(brainsí|ceann)]"
+"reedit-message] [--empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 
 msgid ""
-"git history split <commit> [--dry-run] [--update-refs=(branches|head)] [--] "
-"[<pathspec>...]"
+"git history reword <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<key-id>]]"
 msgstr ""
-"git history split <commit> [--dry-run] [--update-refs=(brainsí|ceann)] [--] "
-"[<sonraíocht cosáin>...]"
+"git history reword <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<key-id>]]"
+
+msgid ""
+"git history split <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<key-id>]] [--] [<pathspec>...]"
+msgstr ""
+"git history split <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<key-id>]] [--] [<pathspec>...]"
+
+msgid ""
+"git history squash [--dry-run] [--update-refs=(branches|head)] [--[no-]edit] "
+"[--[no-]gpg-sign[=<key-id>]] <revision-range>"
+msgstr ""
+"git history squash [--dry-run] [--update-refs=(branches|head)] [--[no-]edit] "
+"[--[no-]gpg-sign[=<key-id>]] <revision-range>"
 
 #, c-format
 msgid ""
@@ -8506,6 +8600,9 @@ msgstr "ní fhéadfaí scríobh chuig '%s'"
 msgid "Aborting commit as launching the editor failed.\n"
 msgstr ""
 "Ag cur deireadh leis an tiomnú mar theip ar an eagarthóir a sheoladh.\n"
+
+msgid "GPG-sign rewritten commits"
+msgstr "Sínigh na tiomantais athscríofa le GPG"
 
 #, c-format
 msgid "unable to parse parent commit %s"
@@ -8544,10 +8641,6 @@ msgstr "theip ar an tagairt '%s' a nuashonrú: %s"
 #, c-format
 msgid "failed to commit ref transaction: %s"
 msgstr "theip ar an idirbheart tagartha a dhéanamh: %s"
-
-#, c-format
-msgid "unable to parse parent of %s"
-msgstr "ní féidir tuismitheoir %s a pharsáil"
 
 #, c-format
 msgid ""
@@ -8656,6 +8749,95 @@ msgstr "tá an t-ordú ag súil le comité"
 
 msgid "cannot split up merge commit"
 msgstr "ní féidir an tiomantas cumasc a roinnt"
+
+#, c-format
+msgid "ignoring %s (%s): message body is empty"
+msgstr "ag neamhaird ar %s (%s): tá corp an teachtaireachta folamh"
+
+#, c-format
+msgid ""
+"squashing %s (%s) would overwrite 'squash!' message, please combine them "
+"using '--edit'"
+msgstr ""
+"má dhéantar %s (%s) a chomhdhlúthú, scríobhfar thar an teachtaireacht "
+"'squash!'; déan iad a chomhdhlúthú trí '--edit' a úsáid, le do thoil"
+
+#, c-format
+msgid "cannot squash %s (%s) that does not target base commit without '--edit'"
+msgstr ""
+"ní féidir comhdhlúthú a dhéanamh ar %s (%s) nach bhfuil dírithe ar an "
+"mbunthiomantas gan '--edit'"
+
+#, c-format
+msgid ""
+"squashing %s (%s) would discard its message, please combine them using '--"
+"edit'"
+msgstr ""
+"dá ndéanfaí %s (%s) a chomhdhlúthú, chaillfí a theachtaireacht; déan iad a "
+"chomhdhlúthú trí '--edit' a úsáid, le do thoil"
+
+#, c-format
+msgid "cannot squash %s (%s): its target is not being squashed"
+msgstr "ní féidir %s (%s) a chomhdhlúthú: níl a sprioc á comhdhlúthú"
+
+msgid "ignoring rev-list options that would change how the range is walked"
+msgstr ""
+"ag neamhaird ar roghanna rev-list a d’athródh an chaoi a ndéantar an raon a "
+"thrasnú"
+
+msgid "not a '<base>..<tip>' revision range"
+msgstr "ní raon athbhreithnithe '<bhonn>..<barr>' é"
+
+msgid "cannot squash down to root commit"
+msgstr "ní féidir comhdhlúthú síos go dtí an tiomantas fréimhe"
+
+msgid "cannot parse commit"
+msgstr "ní féidir an tiomantas a pharsáil"
+
+#, c-format
+msgid "parent %s of commit %s is outside the revision range"
+msgstr ""
+"tá tuismitheoir %s an tiomantais %s lasmuigh de raon na n-athbhreithnithe"
+
+msgid "the revision range is empty"
+msgstr "tá an raon athbhreithnithe folamh"
+
+msgid "the revision range contains more than one tip commit"
+msgstr "tá níos mó ná tiomantas barr amháin sa raon athbhreithnithe"
+
+msgid "the revision range holds a single commit; nothing to squash"
+msgstr ""
+"tá tiomantas amháin sa raon athbhreithnithe; níl aon rud le comhdhlúthú"
+
+msgid "could not filter refs"
+msgstr "níorbh fhéidir tagairtí a scagadh"
+
+#, c-format
+msgid ""
+"the following branches cannot be rewritten as descendants of the squashed "
+"commit:%s"
+msgstr ""
+"ní féidir na brainsí seo a athscríobh mar shliocht an tiomantais "
+"chomhdhlúite:%s"
+
+msgid ""
+"Use --update-refs=head to rewrite only the current branch and leave such "
+"branches untouched."
+msgstr ""
+"Úsáid --update-refs=head chun an brainse reatha amháin a athscríobh, agus na "
+"brainsí eile a fhágáil gan athrú."
+
+msgid "could not prepare the squash message"
+msgstr "níorbh fhéidir an teachtaireacht chomhdhlúthaithe a ullmhú"
+
+msgid "edit the commit message"
+msgstr "athraigh an teachtaireacht tiomanta"
+
+msgid "command expects a revision range"
+msgstr "tá raon athbhreithnithe ag teastáil ón ordú"
+
+msgid "failed writing squashed commit"
+msgstr "theip ar an tiomantas comhdhlúite a scríobh"
 
 msgid "cannot resolve HEAD commit"
 msgstr "ní féidir an tiomantas HEAD a réiteach"
@@ -8995,15 +9177,16 @@ msgstr "fsck earráid i rudaí pacáiste"
 msgid ""
 "git init [-q | --quiet] [--bare] [--template=<template-directory>]\n"
 "         [--separate-git-dir <git-dir>] [--object-format=<format>]\n"
-"         [--ref-format=<format>]\n"
+"         [--ref-storage-format=<format>] [--object-storage-format=<format>]\n"
 "         [-b <branch-name> | --initial-branch=<branch-name>]\n"
 "         [--shared[=<permissions>]] [<directory>]"
 msgstr ""
-"git init [-q | --quiet] [--bare] [--template=<template-directory>]\n"
-"         [--separate-git-dir <git-dir>] [--object-format=<format>]\n"
-"         [--ref-format=<format>]\n"
-"         [-b <branch-name> | --initial-branch=<branch-name>]\n"
-"         [--shared[=<permissions>]] [<directory>]"
+"git init [-q | --quiet] [--bare] [--template=<eolaire-teimpléid>]\n"
+"         [--separate-git-dir <eolaire-git>] [--object-format=<formáid>]\n"
+"         [--ref-storage-format=<formáid>] [--object-storage-"
+"format=<formáid>]\n"
+"         [-b <ainm-brainse> | --initial-branch=<ainm-brainse>]\n"
+"         [--shared[=<ceadanna>]] [<eolaire>]"
 
 msgid "permissions"
 msgstr "ceadanna"
@@ -9042,6 +9225,22 @@ msgstr "Ní féidir rochtain a fháil ar chrann oibre '%s'"
 
 msgid "--separate-git-dir incompatible with bare repository"
 msgstr "--separate-git-dir neamhoiriúnach le stór lom"
+
+#, c-format
+msgid "Reinitialized existing shared Git repository in %s%s\n"
+msgstr "Stórlann Git roinnte atá ann cheana a athsheoladh i %s%s\n"
+
+#, c-format
+msgid "Reinitialized existing Git repository in %s%s\n"
+msgstr "Aththionscnaíodh stór Git atá ann cheana i %s%s\n"
+
+#, c-format
+msgid "Initialized empty shared Git repository in %s%s\n"
+msgstr "Stórlann Git roinnte folamh tosaithe i %s%s\n"
+
+#, c-format
+msgid "Initialized empty Git repository in %s%s\n"
+msgstr "Stórlann Git folamh tosaithe i %s%s\n"
 
 msgid ""
 "git interpret-trailers [--in-place] [--trim-empty]\n"
@@ -9447,6 +9646,12 @@ msgstr "athruithe a thaispeá <rev>int i gcoinne i litir chlúdaigh nó"
 msgid "show changes against <refspec> in cover letter or single patch"
 msgstr "athruithe a thaispeá <refspec>int i gcoinne i litir chlúdaigh nó"
 
+msgid "note"
+msgstr "nóta"
+
+msgid "override notes behavior for the range diff"
+msgstr "sáraigh iompar na nótaí don raon difríochta"
+
 msgid "percentage by which creation is weighted"
 msgstr "céatadán faoina n-ualaítear an cruthú"
 
@@ -9615,11 +9820,13 @@ msgstr ""
 msgid ""
 "git ls-remote [--branches] [--tags] [--refs] [--upload-pack=<exec>]\n"
 "              [-q | --quiet] [--exit-code] [--get-url] [--sort=<key>]\n"
-"              [--symref] [<repository> [<patterns>...]]"
+"              [--symref] [--show-object-format]\n"
+"              [<repository> [<patterns>...]]"
 msgstr ""
 "git ls-remote [--branches] [--tags] [--refs] [--upload-pack=<exec>]\n"
-"              [-q | --quiet] [--exit-code] [--get-url] [--sort=<key>]\n"
-"              [--symref] [<repository> [<patterns>...]]"
+"              [-q | --quiet] [--exit-code] [--get-url] [--sort=<eochair>]\n"
+"              [--symref] [--show-object-format]\n"
+"              [<stór> [<patrúin>...]]"
 
 msgid "do not print remote URL"
 msgstr "ná priontáil URL iargúlta"
@@ -9650,6 +9857,9 @@ msgstr "imeacht le cód imeachta 2 mura bhfaightear aon aifeanna meaitseála"
 
 msgid "show underlying ref in addition to the object pointed by it"
 msgstr "taispeáint an tagairt bhunúsach i dteannta leis an réad a thug sé"
+
+msgid "show the object format used by the remote repository"
+msgstr "taispeáin an fhormáid réada a úsáideann an stór cianda"
 
 msgid "git ls-tree [<options>] <tree-ish> [<path>...]"
 msgstr "git ls-tree [<options>] <tree-ish> [<path>...]"
@@ -10849,8 +11059,8 @@ msgstr ""
 
 msgid "disabling bitmap writing, packs are split due to pack.packSizeLimit"
 msgstr ""
-"scríobh bitmap a dhíchumasú, roinntear pacáistí mar gheall ar pack."
-"packSizeLimit"
+"scríobh bitmap a dhíchumasú, roinntear pacáistí mar gheall ar "
+"pack.packSizeLimit"
 
 msgid "Writing objects"
 msgstr "Rudaí a scríobh"
@@ -12476,8 +12686,10 @@ msgstr "ní féidir nuashonrú athbhlagála a chur sa scuaine: %s"
 msgid "cannot commit reflog update: %s"
 msgstr "ní féidir nuashonrú athbhlagála a dhéanamh: %s"
 
-msgid "git refs migrate --ref-format=<format> [--no-reflog] [--dry-run]"
-msgstr "git refs migrate --ref-format=<format> [--no-reflog] [--dry-run]"
+msgid ""
+"git refs migrate --ref-storage-format=<format> [--no-reflog] [--dry-run]"
+msgstr ""
+"git refs migrate --ref-storage-format=<formáid> [--no-reflog] [--dry-run]"
 
 msgid "git refs verify [--strict] [--verbose]"
 msgstr "git refs verify [--strict] [--verbose]"
@@ -12509,8 +12721,8 @@ msgstr ""
 msgid "git refs rename [--message=<reason>] <old-ref> <new-ref>"
 msgstr "git refs rename [--message=<cúis>] <sean-tagairt> <tagairt-nua>"
 
-msgid "specify the reference format to convert to"
-msgstr "sonraigh an fhormáid tagartha le tiontú"
+msgid "specify the reference storage format to convert to"
+msgstr "sonraigh an fhormáid stórála tagartha le tiontú chuici"
 
 msgid "perform a non-destructive dry-run"
 msgstr "rith tirim neamh-millteach a dhéanamh"
@@ -12518,8 +12730,8 @@ msgstr "rith tirim neamh-millteach a dhéanamh"
 msgid "drop reflogs entirely during the migration"
 msgstr "titim athfhóga go hiomlán le linn na himirce"
 
-msgid "missing --ref-format=<format>"
-msgstr "ar iarraidh --ref-format=<format>"
+msgid "missing --ref-storage-format=<format>"
+msgstr "--ref-storage-format=<formáid> ar iarraidh"
 
 #, c-format
 msgid "repository already uses '%s' format"
@@ -12598,6 +12810,42 @@ msgstr "níl an tagairt ann: '%s'"
 #, c-format
 msgid "reference already exists: '%s'"
 msgstr "tá an tagairt ann cheana féin: '%s'"
+
+msgid "Reference database"
+msgstr "Bunachar sonraí tagartha"
+
+msgid "migrate the reference database to a different format"
+msgstr "aistrigh an bunachar sonraí tagartha go formáid eile"
+
+msgid "verify the consistency of the reference database"
+msgstr "fíoraigh comhsheasmhacht an bhunachair sonraí tagartha"
+
+msgid "optimize the reference database"
+msgstr "optamaigh an bunachar sonraí tagartha"
+
+msgid "Reading references"
+msgstr "Tagairtí a léamh"
+
+msgid "list references"
+msgstr "liostaigh tagairtí"
+
+msgid "check whether a reference exists"
+msgstr "seiceáil an bhfuil tagairt ann"
+
+msgid "Writing references"
+msgstr "Tagairtí a scríobh"
+
+msgid "create a new reference"
+msgstr "cruthaigh tagairt nua"
+
+msgid "delete a reference"
+msgstr "scrios tagairt"
+
+msgid "update an existing reference"
+msgstr "nuashonraigh tagairt atá ann cheana"
+
+msgid "rename a reference"
+msgstr "athainmnigh tagairt"
 
 msgid ""
 "git remote add [-t <branch>] [-m <master>] [-f] [--tags | --no-tags] [--"
@@ -12767,8 +13015,8 @@ msgid ""
 msgstr ""
 "Tá tagairtí contrártha sa\n"
 "tagarmharc sprice nua ag an gcianrialtán atá tú ag iarraidh a athainmniú. Is "
-"dóichí gur mar gheall ar iarracht a dhéanamh cianrialtán a neadú ann féin, e."
-"g. trí 'tuismitheoir' a athainmniú go 'tuismitheoir/leanbh'\n"
+"dóichí gur mar gheall ar iarracht a dhéanamh cianrialtán a neadú ann féin, "
+"e.g. trí 'tuismitheoir' a athainmniú go 'tuismitheoir/leanbh'\n"
 "nó trí chianrialtán a dhí-neadú, e.g. an bealach eile.\n"
 "\n"
 "Más amhlaidh atá, is féidir leat é seo a réiteach tríd an\n"
@@ -13573,6 +13821,9 @@ msgstr ""
 msgid "register clean resolutions in index"
 msgstr "rúin glan a chlárú san innéacs"
 
+msgid "skip gc while another process holds the lock"
+msgstr "scipeáil gc fad is atá an glas i seilbh próisis eile"
+
 msgid "'git rerere forget' without paths is deprecated"
 msgstr "Tá 'git rerere dearmad' gan cosáin scothaithe"
 
@@ -13692,6 +13943,10 @@ msgid "Could not write new index file."
 msgstr "Ní fhéadfaí comhad innéacs nua a scríobh."
 
 #, c-format
+msgid "unknown --connectivity-check mode '%s'"
+msgstr "mód anaithnid --connectivity-check '%s'"
+
+#, c-format
 msgid "unable to get disk usage of %s"
 msgstr "ní féidir úsáid diosca %s a fháil"
 
@@ -13711,6 +13966,9 @@ msgstr "ní thacaíonn rev-list le taispeáint nótaí"
 #, c-format
 msgid "marked counting and '%s' cannot be used together"
 msgstr "comhaireamh marcáilte agus ní féidir '%s' a úsáid le chéile"
+
+msgid "connectivity check failed"
+msgstr "Theip ar an seiceáil nascachta"
 
 msgid "git rev-parse --parseopt [<options>] -- [<args>...]"
 msgstr "git rev-parse --parseopt [<options>] -- [<args>...]"
@@ -13839,9 +14097,6 @@ msgstr "scipeáil tiomantas reatha agus lean ar aghaidh"
 
 msgid "don't automatically commit"
 msgstr "ná tiomantas go huathoibríoch"
-
-msgid "edit the commit message"
-msgstr "athraigh an teachtaireacht tiomanta"
 
 msgid "parent-number"
 msgstr "uimhir tuismitheora"
@@ -14506,15 +14761,11 @@ msgstr ""
 msgid "cannot apply a stash in the middle of a merge"
 msgstr "ní féidir stash a chur i bhfeidhm i lár cumaisc"
 
-#, c-format
-msgid "could not generate diff %s^!."
-msgstr "ní fhéadfaí diff %s^ a ghiniúint!."
+msgid "index merge failed"
+msgstr "theip ar chumasc innéacs"
 
 msgid "conflicts in index. Try without --index."
 msgstr "coinbhleachtaí in innéacs. Bain triail as gan --index."
-
-msgid "could not save index tree"
-msgstr "ní fhéadfadh crann innéacs a shábháil"
 
 #, c-format
 msgid "Merging %s with %s"
@@ -14616,11 +14867,11 @@ msgstr ""
 msgid "Did you forget to 'git add'?"
 msgstr "Ar ndearna tú dearmad 'git add'?"
 
-msgid "No local changes to save"
-msgstr "Níl aon athruithe áitiúla le sábháil"
-
 msgid "Cannot initialize stash"
 msgstr "Ní féidir stash a thionscnamh"
+
+msgid "No local changes to save"
+msgstr "Níl aon athruithe áitiúla le sábháil"
 
 msgid "Cannot save the current status"
 msgstr "Ní féidir an stádas reatha a shábháil"
@@ -14775,9 +15026,9 @@ msgid ""
 "ensure it is set, for example by running something like: 'git config "
 "submodule.%s.gitdir .git/modules/%s'"
 msgstr ""
-"theip ar chumraíocht réamhshocraithe bhailí a shocrú do 'submodule.%s."
-"gitdir'. Cinntigh go bhfuil sé socraithe, mar shampla trí rud éigin cosúil "
-"le: 'git config submodule.%s.gitdir .git/modules/%s' a rith"
+"theip ar chumraíocht réamhshocraithe bhailí a shocrú do 'submodule."
+"%s.gitdir'. Cinntigh go bhfuil sé socraithe, mar shampla trí rud éigin "
+"cosúil le: 'git config submodule.%s.gitdir .git/modules/%s' a rith"
 
 #, c-format
 msgid "Failed to register url for submodule path '%s'"
@@ -15799,6 +16050,15 @@ msgstr "comhpháirt"
 
 msgid "which URL component to extract"
 msgstr "cén comhpháirt URL atá le baint amach"
+
+msgid "git var [-z] -l"
+msgstr "git var [-z] -l"
+
+msgid "git var [-z] <variable>..."
+msgstr "git var [-z] <athróg>..."
+
+msgid "list all variables"
+msgstr "liostaigh na hathróga go léir"
 
 msgid "git verify-commit [-v | --verbose] [--raw] <commit>..."
 msgstr "git verify-commit [-v | --verbose] [--raw] <commit>..."
@@ -16902,6 +17162,9 @@ msgstr "Brabhsálaí stór Git"
 msgid "Map author/committer names and/or E-Mail addresses"
 msgstr "Léarscáil ainmneacha údar/coistí agus/nó seoltaí rí"
 
+msgid "Guide to handling merge conflicts"
+msgstr "Treoir maidir le coinbhleachtaí cumaisc a láimhseáil"
+
 msgid "Defining submodule properties"
 msgstr "Airíonna fomhodúil a shainiú"
 
@@ -16932,14 +17195,14 @@ msgstr "Leagan Amach Stórála Git"
 msgid "Specifying revisions and ranges for Git"
 msgstr "Athbhreithnithe agus raonta a shonrú do Git"
 
+msgid "Git's security boundary"
+msgstr "Teorainn slándála Git"
+
 msgid "Mounting one repository inside another"
 msgstr "Stóra amháin a chur isteach taobh istigh de cheann"
 
-msgid "A tutorial introduction to Git"
-msgstr "Réamhrá teagaisc ar Git"
-
-msgid "A tutorial introduction to Git: part two"
-msgstr "Réamhrá teagaisc ar Git: cuid a dara"
+msgid "Introduction to Git for beginners"
+msgstr "Réamhrá ar Git do thosaitheoirí"
 
 msgid "Git web interface (web frontend to Git repositories)"
 msgstr "Comhéadan gréasáin Git (tosaigh gréasáin chuig stórais Git)"
@@ -17137,11 +17400,11 @@ msgstr ""
 
 #, c-format
 msgid ""
-"attempting to write a commit-graph, but 'commitGraph."
-"changedPathsVersion' (%d) is not supported"
+"attempting to write a commit-graph, but 'commitGraph.changedPathsVersion' "
+"(%d) is not supported"
 msgstr ""
-"ag iarraidh commit-graph a scríobh, ach tá 'commitGraph."
-"changedPathsVersion' (%d) ní thacaítear leis"
+"ag iarraidh commit-graph a scríobh, ach tá 'commitGraph.changedPathsVersion' "
+"(%d) ní thacaítear leis"
 
 msgid "too many commits to write graph"
 msgstr "an iomarca gealltanais graf a scríobh"
@@ -17735,6 +17998,10 @@ msgid "no multi-line comment allowed: '%s'"
 msgstr "níl aon trácht illíne ceadaithe: '%s'"
 
 #, c-format
+msgid "file %s unwritable"
+msgstr "ní féidir scríobh chuig an gcomhad %s"
+
+#, c-format
 msgid "could not lock config file %s"
 msgstr "ní fhéadfaí comhad cumraíochta %s a ghlasáil"
 
@@ -17773,10 +18040,6 @@ msgstr "ainm rannán neamhbhailí: %s"
 #, c-format
 msgid "refusing to work with overly long line in '%s' on line %<PRIuMAX>"
 msgstr "diúltú oibriú le líne rófhada i '%s' ar líne%<PRIuMAX>"
-
-#, c-format
-msgid "missing value for '%s'"
-msgstr "luach ar iarraidh do '%s'"
 
 msgid "the remote end hung up upon initial contact"
 msgstr "crochadh an deireadh iargúlta ar an teagmháil tosaigh"
@@ -17823,6 +18086,17 @@ msgstr "paicéad neamhbhailí"
 #, c-format
 msgid "protocol error: unexpected '%s'"
 msgstr "earráid prótacal: '%s' gan choinne"
+
+#, c-format
+msgid "remote advertised invalid symref-target '%s', ignoring"
+msgstr ""
+"d'fhógair an taobh iargúlta sprioc-thagairt shiombalach neamhbhailí '%s'; á "
+"neamhaird"
+
+#, c-format
+msgid "remote advertised invalid ref name '%s', ignoring"
+msgstr ""
+"d’fhógair an taobh iargúlta ainm tagartha neamhbhailí '%s'; á neamhaird"
 
 #, c-format
 msgid "unknown object format '%s' specified by server"
@@ -17932,6 +18206,10 @@ msgstr "cosc ar ainm cosán aisteach '%s'"
 
 msgid "unable to fork"
 msgstr "ní féidir forc a dhéanamh"
+
+#, c-format
+msgid "unknown transfer.connectivityCheck algorithm '%s', using 'full'"
+msgstr "algartam transfer.connectivityCheck anaithnid '%s', ag úsáid 'full'"
 
 msgid "Could not run 'git rev-list'"
 msgstr "Ní fhéadfaí 'git rev-list' a reáchtáil"
@@ -18164,8 +18442,11 @@ msgid "island regex from config has too many capture groups (max=%d)"
 msgstr "tá an iomarca grúpaí gabhála ag an oileán regex ó config (max = %d)"
 
 #, c-format
-msgid "Marked %d islands, done.\n"
-msgstr "Oileáin %d marcáilte, déanta.\n"
+msgid "Marked %d island, done.\n"
+msgid_plural "Marked %d islands, done.\n"
+msgstr[0] "Marcáladh %d oileán, críochnaithe.\n"
+msgstr[1] "Marcáladh %d oileán, críochnaithe.\n"
+msgstr[2] "Marcáladh %d oileán, críochnaithe.\n"
 
 #, c-format
 msgid "invalid --%s value '%s'"
@@ -18352,6 +18633,10 @@ msgstr "modh neamhbhailí '%s' i --color-moved-ws"
 #, c-format
 msgid "invalid argument to %s"
 msgstr "argóint neamhbhailí chuig %s"
+
+#, c-format
+msgid "invalid argument to --follow: '%s'"
+msgstr "argóint neamhbhailí le --follow: '%s'"
 
 #, c-format
 msgid "invalid regex given to -I: '%s'"
@@ -18545,6 +18830,9 @@ msgstr "díchumasaigh braite athainmnithe"
 
 msgid "use empty blobs as rename source"
 msgstr "bain úsáid as blobs folamh mar fhoinse athainmnithe"
+
+msgid "merges"
+msgstr "cumaisc"
 
 msgid "continue listing the history of a file beyond renames"
 msgstr "leanúint ar aghaidh ag liostáil stair chomhaid thar athainmneacha"
@@ -18865,6 +19153,10 @@ msgid "must be one of nothing, matching, simple, upstream or current"
 msgstr ""
 "caithfidh sé a bheith ar cheann de rud ar bith, meaitseálach, simplí, suas "
 "srutha nó reatha"
+
+#, c-format
+msgid "value for '%s' exceeds maximum of %d"
+msgstr "tá an luach do '%s' níos mó ná an t-uasmhéid de %d"
 
 #, c-format
 msgid "too many args to run %s"
@@ -19365,8 +19657,8 @@ msgid ""
 "given pattern contains NULL byte (via -f <file>). This is only supported "
 "with -P under PCRE v2"
 msgstr ""
-"tá byte NULL (trí -f<file>) i bpatrún tugtha. Ní thacaítear leis seo ach le -"
-"P faoi PCRE v2"
+"tá byte NULL (trí -f<file>) i bpatrún tugtha. Ní thacaítear leis seo ach le "
+"-P faoi PCRE v2"
 
 #, c-format
 msgid "'%s': unable to read %s"
@@ -19532,8 +19824,8 @@ msgid ""
 msgstr ""
 "Rinneadh neamhaird ar an gcroca '%s' toisc nach bhfuil sé socraithe mar "
 "infheidhmithe.\n"
-"Is féidir leat an rabhadh seo a dhíchumasú le `git config set advice."
-"ignoredHook false `."
+"Is féidir leat an rabhadh seo a dhíchumasú le `git config set "
+"advice.ignoredHook false `."
 
 #, c-format
 msgid "hook.jobs must be an integer, ignoring: '%s'"
@@ -19587,8 +19879,8 @@ msgid ""
 "so this setting will be ignored"
 msgstr ""
 "Tá hook.%s.jobs socraithe ach is cosúil gur ainm cairdiúil don hook é '%s', "
-"ní ainm imeachta; úsáideann hook.<event>.jobs ainm an imeachta (e.g. hook."
-"post-receive.jobs), mar sin déanfar neamhaird den socrú seo"
+"ní ainm imeachta; úsáideann hook.<event>.jobs ainm an imeachta (e.g. "
+"hook.post-receive.jobs), mar sin déanfar neamhaird den socrú seo"
 
 #, c-format
 msgid "disabled hook '%s' has no command configured"
@@ -19604,8 +19896,8 @@ msgstr ""
 
 #, c-format
 msgid ""
-"hook '%s' is not marked as parallel=true, running in parallel anyway due to -"
-"j%u"
+"hook '%s' is not marked as parallel=true, running in parallel anyway due to "
+"-j%u"
 msgstr ""
 "níl hook '%s' marcáilte mar parallel=true, ag rith go comhthreomhar ar aon "
 "nós mar gheall ar -j%u"
@@ -19674,15 +19966,16 @@ msgstr ""
 "iarradh moill níos mó ná http.maxRetryTime (%ld > %ld soicind) sa fhreagra"
 
 #, c-format
-msgid ""
-"configured http.retryAfter exceeds http.maxRetryTime (%ld > %ld seconds)"
-msgstr ""
-"tá an http.retryAfter cumraithe níos mó ná http.maxRetryTime (%ld > %ld "
-"soicind)"
+msgid "http.retryAfter exceeds http.maxRetryTime (%ld > %ld seconds)"
+msgstr "sáraíonn http.retryAfter http.maxRetryTime (%ld > %ld soicind)"
 
 #, c-format
 msgid "rate limited, waiting %ld seconds before retry"
 msgstr "ráta teoranta, ag fanacht %ld soicind roimh athiarracht"
+
+#, c-format
+msgid "HTTP %ld, waiting %ld seconds before retry"
+msgstr "HTTP %ld, ag fanacht %ld soicind roimh iarracht eile"
 
 #, c-format
 msgid ""
@@ -19883,12 +20176,16 @@ msgid "unable to create temporary object directory"
 msgstr "ní féidir eolaire réada sealadach a chruthú"
 
 #, c-format
-msgid "could not write loose object index %s"
-msgstr "ní fhéadfaí innéacs réad scaoilte %s a scrí"
-
-#, c-format
 msgid "failed to write loose object index %s"
 msgstr "theip ar innéacs réad scaoilte %s a scríobh"
+
+#, c-format
+msgid "unable to read loose object index %s"
+msgstr "ní féidir innéacs réad scaoilte %s a léamh"
+
+#, c-format
+msgid "unable to lock %s"
+msgstr "ní féidir %s a ghlasáil"
 
 #, c-format
 msgid "unexpected line: '%s'"
@@ -19903,6 +20200,10 @@ msgstr "braithíodh CRLF a luaitear"
 #, c-format
 msgid "unable to format message: %s"
 msgstr "ní féidir teachtaireacht a fhormáidiú: %s"
+
+#, c-format
+msgid "unable to close %s"
+msgstr "ní féidir %s a dhúnadh"
 
 #, c-format
 msgid "invalid marker-size '%s', expecting an integer"
@@ -20252,9 +20553,6 @@ msgstr "tá an pacáiste roghnaithe '%s' in éag"
 msgid "no pack files to index."
 msgstr "gan aon phacáiste comhaid le hinnéacs."
 
-msgid "refusing to write multi-pack .bitmap without any objects"
-msgstr "diúltú a scríobh il-pacáiste.bitmap gan aon rudaí"
-
 msgid "unable to create temporary MIDX layer"
 msgstr "ní féidir ciseal MIDX sealadach a chruthú"
 
@@ -20387,6 +20685,10 @@ msgstr ""
 
 msgid "multi-pack-index large offset out of bounds"
 msgstr "innéacs il-phacáiste fhritháireamh mór as teorainneacha"
+
+#, c-format
+msgid "bad pack-int-id: %<PRIu32> (%<PRIu32> total packs)"
+msgstr "pack-int-id neamhbhailí: %<PRIu32> (%<PRIu32> pacáistí san iomlán)"
 
 #, c-format
 msgid "failed to clear multi-pack-index chain at %s"
@@ -20576,8 +20878,27 @@ msgstr "ní féidir cineál a pharsáil ó cheanntásc '%s' de %s"
 msgid "unable to unpack contents of %s"
 msgstr "ní féidir ábhar %s a dhíphacáil"
 
+#, c-format
+msgid "unable to create '%s'"
+msgstr "ní féidir '%s' a chruthú"
+
+#, c-format
+msgid "unable to write '%s'"
+msgstr "ní féidir '%s' a scríobh"
+
+#, c-format
+msgid "unable to close '%s'"
+msgstr "ní féidir '%s' a dhúnadh"
+
+msgid "unable to lock packfiles"
+msgstr "ní féidir comhaid phacáiste a ghlasáil"
+
 msgid "unable to migrate temporary objects"
 msgstr "ní féidir réada sealadacha a aistriú"
+
+#, c-format
+msgid "unable to create temporary object directory in %s"
+msgstr "ní féidir eolaire sealadach do réada a chruthú i %s"
 
 #. TRANSLATORS: This is a line of ambiguous object
 #. output shown when we cannot look up or parse the
@@ -20756,18 +21077,6 @@ msgid "hash mismatch %s"
 msgstr "neamhoiriúnú hash %s"
 
 #, c-format
-msgid "object directory %s does not exist; check .git/objects/info/alternates"
-msgstr "níl an eolaire réada %s ann; seiceáil .git/objects/info/alternates"
-
-#, c-format
-msgid "unable to normalize alternate object path: %s"
-msgstr "ní féidir cosán réada malartach a normalú: %s"
-
-#, c-format
-msgid "%s: ignoring alternate object stores, nesting too deep"
-msgstr "%s: neamhaird a dhéanamh ar stórais rudaí malartacha, neadú ró-"
-
-#, c-format
 msgid "path '%s' does not exist"
 msgstr "níl cosán '%s' ann"
 
@@ -20786,10 +21095,6 @@ msgstr "tá stóras tagartha '%s' éadomhain"
 #, c-format
 msgid "reference repository '%s' is grafted"
 msgstr "tá stór tagartha '%s' grapháilte"
-
-#, c-format
-msgid "could not find object directory matching %s"
-msgstr "ní fhéadfaí eolaire réada a fháil a mheaitseáil %s"
 
 #, c-format
 msgid "invalid line while parsing alternate refs: %s"
@@ -20819,13 +21124,32 @@ msgid "primary object source does not support generating packfiles"
 msgstr "ní thacaíonn an fhoinse réad bunúsach le giniúint comhad pacáiste"
 
 msgid "unable to fdopen alternates lockfile"
-msgstr "ní féidir comhad glasála malartacha fdopen a úsáid"
+msgstr "ní féidir comhad glasála 'alternates' fdopen a úsáid"
 
 msgid "unable to read alternates file"
-msgstr "ní féidir comhad malartach a léamh"
+msgstr "ní féidir an comhad 'alternates' a léamh"
 
-msgid "unable to move new alternates file into place"
-msgstr "ní féidir comhad malartach nua a bhogadh ina áit"
+msgid "unable to write alternates file"
+msgstr "ní féidir an comhad 'alternates' a scríobh"
+
+msgid "unable to commit alternates file"
+msgstr "ní féidir an comhad 'alternates' a thiomnú"
+
+#, c-format
+msgid "object directory %s does not exist; check .git/objects/info/alternates"
+msgstr "níl an eolaire réada %s ann; seiceáil .git/objects/info/alternates"
+
+#, c-format
+msgid "unable to normalize alternate object path: %s"
+msgstr "ní féidir cosán réada malartach a normalú: %s"
+
+#, c-format
+msgid "unable to read alternates file '%s'"
+msgstr "ní féidir comhad 'alternates' %s' a léamh"
+
+#, c-format
+msgid "%s: ignoring alternate object stores, nesting too deep"
+msgstr "%s: neamhaird a dhéanamh ar stórais rudaí malartacha, neadú ró-"
 
 msgid ""
 "There are too many unreachable loose objects; run 'git prune' to remove them."
@@ -20940,14 +21264,14 @@ msgstr "innéacs rev-neamhbhailí do phacáiste '%s'"
 msgid "object database transaction already pending"
 msgstr "idirbheart bunachair sonraí réad atá ar feitheamh cheana féin"
 
-msgid "failed to start ODB transaction"
-msgstr "theip ar thús idirbhirt ODB"
+msgid "failed to start object transaction"
+msgstr "theip ar thús idirbhirt réada"
 
-msgid "failed to commit ODB transaction"
-msgstr "theip ar an idirbheart ODB a dheimhniú"
+msgid "failed to commit object transaction"
+msgstr "theip ar an idirbheart réada a thiomnú"
 
-msgid "failed to finalize ODB transaction"
-msgstr "theip ar thabhairt críche do idirbheart ODB"
+msgid "failed to finalize object transaction"
+msgstr "theip ar idirbheart réada a thabhairt chun críche"
 
 #, c-format
 msgid "duplicate entry when writing bitmap index: %s"
@@ -21327,6 +21651,13 @@ msgstr " <%s>"
 msgid "..."
 msgstr "..."
 
+msgid "-NUM"
+msgstr "-NUMBER"
+
+#, c-format
+msgid "opposite of --no-%s"
+msgstr "os coinne de --no-%s"
+
 #, c-format
 msgid "usage: %s"
 msgstr "úsáid: %s"
@@ -21364,13 +21695,6 @@ msgstr "%*s%s"
 #, c-format
 msgid "    %s"
 msgstr "    %s"
-
-msgid "-NUM"
-msgstr "-NUMBER"
-
-#, c-format
-msgid "opposite of --no-%s"
-msgstr "os coinne de --no-%s"
 
 msgid "expiry-date"
 msgstr "dáta éaga"
@@ -21568,10 +21892,6 @@ msgstr "ní féidir formáid --pretty a pharsáil"
 msgid "%s is not supported by this command"
 msgstr "ní thacaíonn an t-ordú seo le %s"
 
-msgid "lazy fetching disabled; some objects may not be available"
-msgstr ""
-"tarraingt leisciúil míchumasaithe; b'fhéidir nach mbeidh roinnt rudaí ar fáil"
-
 msgid "promisor-remote: unable to fork off fetch subprocess"
 msgstr "gealltó-iargúlta: ní féidir leis an bhfophróiseas faighte a fhorc"
 
@@ -21585,6 +21905,18 @@ msgstr "gealltó-iargúlta: ní fhéadfaí stdin a dhúnadh chun fophróiseas a 
 msgid "promisor remote name cannot begin with '/': %s"
 msgstr "ní féidir ainm iargúlta gealltanaí tosú le '/': %s"
 
+msgid "lazy fetching disabled; some objects may not be available"
+msgstr ""
+"tarraingt leisciúil míchumasaithe; b'fhéidir nach mbeidh roinnt rudaí ar fáil"
+
+#, c-format
+msgid ""
+"too many nested lazy fetches (%d); is a promisor remote pointing at the "
+"repository itself?"
+msgstr ""
+"an iomarca tarraingtí leisciúla neadaithe (%d); an bhfuil an t-iargúlta "
+"gealltanach dírithe ar an stór féin?"
+
 #, c-format
 msgid "could not fetch %s from promisor remote"
 msgstr "ní fhéadfaí %s a fháil ó iargúlta gealltanach"
@@ -21595,8 +21927,8 @@ msgstr "réimse neamhthacaithe '%s' i gcumraíocht '%s'"
 
 #, c-format
 msgid ""
-"invalid remote name '%s' before '=' sign in '%s' from promisor."
-"acceptFromServerUrl config"
+"invalid remote name '%s' before '=' sign in '%s' from "
+"promisor.acceptFromServerUrl config"
 msgstr ""
 "ainm cianda neamhbhailí '%s' roimh an gcomhartha '=' in '%s' ón gcumraíocht "
 "promisor.acceptFromServerUrl"
@@ -21605,8 +21937,8 @@ msgstr ""
 msgid ""
 "invalid url pattern '%s' in '%s' from promisor.acceptFromServerUrl config"
 msgstr ""
-"patrún URL neamhbhailí '%s' in '%s' ó chumraíocht promisor."
-"acceptFromServerUrl"
+"patrún URL neamhbhailí '%s' in '%s' ó chumraíocht "
+"promisor.acceptFromServerUrl"
 
 #, c-format
 msgid ""
@@ -21804,6 +22136,10 @@ msgid "unable to enumerate additional recent objects"
 msgstr "ní féidir réada breise le déanaí a liostú"
 
 #, c-format
+msgid "index entry path is too long (%<PRIuMAX> bytes)"
+msgstr "tá cosán iontrála an innéacs rófhada (%<PRIuMAX> beart)"
+
+#, c-format
 msgid "remove '%s'\n"
 msgstr "bain '%s'\n"
 
@@ -21972,6 +22308,9 @@ msgstr ""
 "Is féidir leat é seo a shocrú le 'git rebase --edit-todo' agus ansin 'git "
 "rebase --continue' a rith.\n"
 "Nó is féidir leat an rebase a chur le 'git rebase --abort'.\n"
+
+msgid "missing value for option rebase.missingCommitsCheck. Ignoring."
+msgstr "luach ar iarraidh don rogha rebase.missingCommitsCheck. Ag neamhaird."
 
 #, c-format
 msgid ""
@@ -22929,6 +23268,9 @@ msgstr ""
 "níl aon bhrainse rianaithe áitiúil ag ceann scríbe brúite '%s' ar iargúlta "
 "'%s'"
 
+msgid "cannot resolve 'simple' push to a single destination"
+msgstr "ní féidir brú 'simplí' a réiteach chuig ceann scríbe amháin"
+
 #, c-format
 msgid "branch '%s' has no remote for pushing"
 msgstr "níl aon iargúlta ag brainse '%s' chun brú"
@@ -22939,9 +23281,6 @@ msgstr "ní chuimsíonn '%s' brú refspections do '%s'"
 
 msgid "push has no destination (push.default is 'nothing')"
 msgstr "níl aon cheann scríbe ag brú (is é 'rud ar bith' push.default)"
-
-msgid "cannot resolve 'simple' push to a single destination"
-msgstr "ní féidir brú 'simplí' a réiteach chuig ceann scríbe amháin"
 
 #, c-format
 msgid "couldn't find remote ref %s"
@@ -23042,6 +23381,10 @@ msgid "  (use \"git branch --unset-upstream\" to fixup)\n"
 msgstr " (bain úsáid as \"git branch --unset-upstream\" chun é a dheisiú)\n"
 
 #, c-format
+msgid "'%s' is not a valid refname"
+msgstr "Ní athainm bailí é '%s'"
+
+#, c-format
 msgid "cannot parse expected object name '%s'"
 msgstr "ní féidir ainm réad a bhfuil súil leis '%s' a pharsáil"
 
@@ -23084,12 +23427,12 @@ msgstr ""
 msgid "unexpected MIDX output: '%s'"
 msgstr "aschur MIDX gan choinne: '%s'"
 
+msgid "too many objects in MIDX compaction step"
+msgstr "an iomarca réad i gcéim chomhdhlúthaithe MIDX"
+
 #, c-format
 msgid "could not load pack %<PRIu32> from MIDX"
 msgstr "níorbh fhéidir pacáiste %<PRIu32> a luchtú ó MIDX"
-
-msgid "too many objects in MIDX compaction step"
-msgstr "an iomarca réad i gcéim chomhdhlúthaithe MIDX"
 
 #, c-format
 msgid "could not find preferred pack for MIDX %s"
@@ -23189,10 +23532,6 @@ msgstr "ní féidir '--linearize' a úsáid le brainsí iomadúla"
 msgid "'--ref' cannot be used with multiple revision ranges"
 msgstr "Ní féidir '--ref' a úsáid le raonta athbhreithnithe iolracha"
 
-#, c-format
-msgid "'%s' is not a valid refname"
-msgstr "Ní athainm bailí é '%s'"
-
 msgid "compatibility hash algorithm support requires Rust"
 msgstr "éilíonn tacaíocht algartam hais comhoiriúnachta Rust"
 
@@ -23221,6 +23560,10 @@ msgstr "theip ar scríobh '%s'"
 #, c-format
 msgid "Staged '%s' using previous resolution."
 msgstr "'%s 'céim ag baint úsáide as réiteach roimhe seo."
+
+#, c-format
+msgid "could not copy resolution for '%s'"
+msgstr "níorbh fhéidir an réiteach a chóipeáil le haghaidh '%s'"
 
 #, c-format
 msgid "Recorded resolution for '%s'."
@@ -23282,12 +23625,9 @@ msgstr "taifid réitigh a chealú `%s` atá ar iarraidh"
 msgid "%s exists but is a symbolic ref"
 msgstr "Tá %s ann ach is tagairt siombalach é"
 
-msgid ""
-"--merge requires one of the pseudorefs MERGE_HEAD, CHERRY_PICK_HEAD, "
-"REVERT_HEAD or REBASE_HEAD"
+msgid "--merge requires an ongoing merge, cherry-pick, revert or rebase"
 msgstr ""
-"Teastaíonn --merge ceann de na pseudorefs MERGE_HEAD, CHERRY_PICK_HEAD, "
-"REVERT_HEAD nó REBASE_HEAD"
+"Éilíonn --merge go mbeadh cumasc, pioc silíní, aisiompú nó athbhunú ar siúl"
 
 #, c-format
 msgid "could not get commit for --ancestry-path argument %s"
@@ -24526,8 +24866,8 @@ msgid "failed to stat '%*s%s%s'"
 msgstr "theip ar '%*s%s%s' a thaispeáint"
 
 #, c-format
-msgid "safe.directory '%s' not absolute"
-msgstr "níl safe.directory '%s' iomlán"
+msgid "%s '%s' not absolute"
+msgstr "níl %s '%s' absalóideach"
 
 #, c-format
 msgid ""
@@ -24576,6 +24916,10 @@ msgstr "ní féidir stór lom '%s' a úsáid (safe.bareRepository is '%s')"
 #, c-format
 msgid "unknown ref storage format: '%s'"
 msgstr "formáid stórála tagartha anaithnid: '%s'"
+
+#, c-format
+msgid "unknown object storage format: '%s'"
+msgstr "formáid stórála réad anaithnid: '%s'"
 
 #, c-format
 msgid ""
@@ -24643,34 +24987,49 @@ msgstr "ní féidir %s a bhogadh go %s"
 msgid "attempt to reinitialize repository with different hash"
 msgstr "iarracht a dhéanamh stór a aththionsú le hash difriúil"
 
+#, c-format
+msgid "unknown ref storage format specified via command line: '%s'"
+msgstr ""
+"sonraíodh formáid stórála tagartha anaithnid tríd an líne ordaithe: '%s'"
+
+#, c-format
+msgid "unknown ref storage format specified via %s: '%s'"
+msgstr "formáid stórála tagartha anaithnid sonraithe trí %s: '%s'"
+
+#, c-format
+msgid "unknown object storage format specified via command line: '%s'"
+msgstr "formáid stórála réad anaithnid sonraithe tríd an líne ordaithe: '%s'"
+
+#, c-format
+msgid "unknown object storage format specified via %s: '%s'"
+msgstr "formáid stórála réad anaithnid sonraithe trí %s: '%s'"
+
 msgid ""
 "attempt to reinitialize repository with different reference storage format"
 msgstr ""
 "iarracht a dhéanamh stór a aththionsú le formáid stórála tagartha difriúil"
+
+msgid ""
+"attempt to reinitialize repository with different reference storage payload"
+msgstr ""
+"déan iarracht an stór a thionscnamh arís le hualach sonraí stórála tagartha "
+"éagsúil"
+
+msgid "attempt to reinitialize repository with different object storage format"
+msgstr "déan iarracht an stór a aththionscnamh le formáid stórála réad éagsúil"
+
+msgid ""
+"attempt to reinitialize repository with different object storage payload"
+msgstr ""
+"déan iarracht an stór a thionscnamh arís le hualach sonraí réada éagsúil"
 
 #, c-format
 msgid "%s already exists"
 msgstr "Tá %s ann cheana féin"
 
 #, c-format
-msgid "Reinitialized existing shared Git repository in %s%s\n"
-msgstr "Stórlann Git roinnte atá ann cheana a athsheoladh i %s%s\n"
-
-#, c-format
-msgid "Reinitialized existing Git repository in %s%s\n"
-msgstr "Aththionscnaíodh stór Git atá ann cheana i %s%s\n"
-
-#, c-format
-msgid "Initialized empty shared Git repository in %s%s\n"
-msgstr "Stórlann Git roinnte folamh tosaithe i %s%s\n"
-
-#, c-format
-msgid "Initialized empty Git repository in %s%s\n"
-msgstr "Stórlann Git folamh tosaithe i %s%s\n"
-
-#, c-format
-msgid "unrecognized value for '%s': '%s'"
-msgstr "luach anaithnid do '%s': '%s'"
+msgid "unrecognized value for '%s': '%.*s'"
+msgstr "luach neamhaitheanta le haghaidh '%s': '%.*s'"
 
 #, c-format
 msgid "index entry is a directory, but not sparse (%08x)"
@@ -24934,8 +25293,9 @@ msgstr ""
 "'%s' go\n"
 "'%s'\n"
 
-msgid "could not start ls-files in .."
-msgstr "ní fhéadfaí ls-files a thosú i.."
+#, c-format
+msgid "could not start ls-files in %s"
+msgstr "níorbh fhéidir ls-files a thosú i %s"
 
 #, c-format
 msgid "ls-tree returned unexpected return code %d"
@@ -24945,8 +25305,8 @@ msgstr "d’fhill an crann ls cód fillte gan choinne %d"
 msgid ""
 "the 'submodule.%s.gitdir' config does not exist for module '%s'. Please "
 "ensure it is set, for example by running something like: 'git config "
-"submodule.%s.gitdir .git/modules/%s'. For details see the extensions."
-"submodulePathConfig documentation."
+"submodule.%s.gitdir .git/modules/%s'. For details see the "
+"extensions.submodulePathConfig documentation."
 msgstr ""
 "níl an chumraíocht 'submodule.%s.gitdir' ann don mhodúl '%s'. Cinntigh go "
 "bhfuil sé socraithe, mar shampla trí rud éigin cosúil le: 'git config "
@@ -25024,6 +25384,9 @@ msgstr "an iomarca gealltanais atá marcáilte inrochtana"
 #, c-format
 msgid "could not find MIDX with checksum %s"
 msgstr "níorbh fhéidir MIDX a aimsiú le suim seiceála %s"
+
+msgid "failed to load pack entry"
+msgstr "theip ar iontráil an phacáiste a luchtú"
 
 msgid "could not determine MIDX preferred pack"
 msgstr "ní fhéadfaí pacáiste is fearr MIDX a chinneadh"
@@ -25394,6 +25757,20 @@ msgstr "ní fhéadfaí liosta bundle-uri a fógraíodh ag freastalaí a aisghab"
 
 msgid "operation not supported by protocol"
 msgstr "oibriú nach dtacaíonn prótacal"
+
+#, c-format
+msgid "missing %s object %s"
+msgstr "réad %s ar iarraidh %s"
+
+#, c-format
+msgid "unable to read %s object %s"
+msgstr "ní féidir réad %s a léamh %s"
+
+msgid "exceeded maximum allowed tree depth"
+msgstr "sáraíodh an doimhneacht chrainn uasta cheadaithe"
+
+msgid "cycle detected in incoming commit graph"
+msgstr "timthriall braite sa ghraf tiomantais isteach"
 
 msgid "too-short tree object"
 msgstr "réad crann ró-ghearr"
@@ -25830,10 +26207,6 @@ msgid "could not setenv '%s'"
 msgstr "ní fhéadfaí '%s' a shocrú"
 
 #, c-format
-msgid "unable to create '%s'"
-msgstr "ní féidir '%s' a chruthú"
-
-#, c-format
 msgid "could not open '%s' for reading and writing"
 msgstr "ní fhéadfaí '%s' a oscailt le haghaidh léamh agus scríbhneoireachta"
 
@@ -26004,8 +26377,8 @@ msgstr ""
 msgid "You have unmerged paths."
 msgstr "Tá cosáin neamh-chumasaithe agat."
 
-msgid "  (fix conflicts and run \"git commit\")"
-msgstr " (coinbhleachtaí a shocrú agus reáchtáil “git commit”)"
+msgid "  (fix conflicts and run \"git merge --continue\")"
+msgstr "  (deisigh coinbhleachtaí agus rith \"git merge --continue\")"
 
 msgid "  (use \"git merge --abort\" to abort the merge)"
 msgstr ""
@@ -26014,8 +26387,8 @@ msgstr ""
 msgid "All conflicts fixed but you are still merging."
 msgstr "Socraíodh gach coinbhleacht ach tá tú fós ag cumasc."
 
-msgid "  (use \"git commit\" to conclude merge)"
-msgstr "  (bain úsáid as “git commit” chun cumasc a thabhairt i gcrích)"
+msgid "  (use \"git merge --continue\" to conclude the merge)"
+msgstr "  (bain úsáid as \"git merge --continue\" chun an cumasc a chríochnú)"
 
 msgid "You are in the middle of an am session."
 msgstr "Tá tú i lár seisiún am."
@@ -26750,31 +27123,3 @@ msgstr "Ag scipeáil %s leis an iarmhír chúltaca '%s'.\n"
 #, perl-format
 msgid "Do you really want to send %s? [y|N]: "
 msgstr "An bhfuil tú ag iarraidh %s a sheoladh i ndáiríre? [y|N]: "
-
-#~ msgid "cannot do a partial commit during a revert."
-#~ msgstr "ní féidir tiomantas páirteach a dhéanamh le linn aisiompaithe."
-
-#~ msgid "cannot do a partial commit during an am session."
-#~ msgstr "ní féidir tiomantas páirteach a dhéanamh le linn seisiúin am."
-
-#~ msgid ""
-#~ "cannot do a partial commit while resolving conflicts during a rebase."
-#~ msgstr ""
-#~ "ní féidir tiomantas páirteach a dhéanamh agus coinbhleachtaí á réiteach "
-#~ "le linn athbhunaithe (rebase)."
-
-#~ msgid "The now-empty commit has been dropped -- cannot amend."
-#~ msgstr ""
-#~ "Tá an tiomantas, atá folamh anois, curtha ar ceal -- ní féidir é a leasú."
-
-#~ msgid "You are in the middle of a revert -- cannot amend."
-#~ msgstr ""
-#~ "Tá tú i mbun aisiompaithe faoi láthair -- ní féidir leasú a dhéanamh."
-
-#~ msgid "You are in the middle of an am session -- cannot amend."
-#~ msgstr "Tá tú i lár seisiúin am -- ní féidir leasú a dhéanamh."
-
-#~ msgid "You are resolving conflicts during a rebase -- cannot amend."
-#~ msgstr ""
-#~ "Tá tú ag réiteach coinbhleachtaí le linn rebase -- ní féidir leasú a "
-#~ "dhéanamh."

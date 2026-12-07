@@ -32,7 +32,7 @@ msgstr ""
 "Project-Id-Version: Git\n"
 "Report-Msgid-Bugs-To: Git Mailing List <git@vger.kernel.org>\n"
 "POT-Creation-Date: 2026-12-02 14:04+0800\n"
-"PO-Revision-Date: 2026-12-04 07:16+0000\n"
+"PO-Revision-Date: 2026-12-07 17:49+0000\n"
 "Last-Translator: Yi-Jyun Pan <pan93412@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://weblate.slat.org/"
 "projects/git-po/git-cli/zh_Hant/>\n"
@@ -12288,7 +12288,7 @@ msgstr[0] "無法處理 %d 條以上的基礎。忽略 %s。"
 
 #: builtin/merge-recursive.c:74
 msgid "not handling anything other than two heads merge."
-msgstr "無法處理兩個頭合併之外的任何動作。"
+msgstr "只支援合併兩個提交。"
 
 #: builtin/merge-recursive.c:83 builtin/merge-recursive.c:85
 #, c-format
@@ -13343,7 +13343,7 @@ msgstr "從標準輸入讀取物件"
 
 #: builtin/notes.c:591
 msgid "load rewriting config for <command> (implies --stdin)"
-msgstr "重新載入 <命令> 的組態（隱含 --stdin）"
+msgstr "載入 <command> 的註解改寫組態（隱含 --stdin）"
 
 #: builtin/notes.c:609
 msgid "too few arguments"
@@ -15886,9 +15886,9 @@ msgid ""
 "\t%s:%d\n"
 "now names the non-existent remote '%s'"
 msgstr ""
-"位於下述位置的 %s 組態項目 remote.pushDefault：\n"
+"下列位置的 %s 組態項目 remote.pushDefault：\n"
 "\t%s:%d\n"
-"現命名成不存在的遠端分支「%s」"
+"現在指定了不存在的遠端「%s」"
 
 #: builtin/remote.c:848
 msgid ""
@@ -16515,8 +16515,8 @@ msgid ""
 "while '%s' points to a replacement object of type '%s'."
 msgstr ""
 "物件必須屬於同一類型。\n"
-"「%s」指向「%s」類型的取代物件\n"
-"而「%s」指向「%s」類型的取代物件。"
+"「%s」指向被取代的物件，類型為「%s」\n"
+"「%s」指向用於取代的物件，類型為「%s」。"
 
 #: builtin/replace.c:241
 #, c-format
@@ -17115,11 +17115,11 @@ msgid ""
 "\n"
 "Run \"git rev-parse --parseopt -h\" for more information on the first usage."
 msgstr ""
-"git rev-parse --parseopt [<選項>] -- [<引數>...]\n"
-"   或者：git rev-parse --sq-quote [<引數>...]\n"
-"   或者：git rev-parse [<選項>] [<引數>...]\n"
+"git rev-parse --parseopt [<options>] -- [<args>...]\n"
+"   or: git rev-parse --sq-quote [<arg>...]\n"
+"   or: git rev-parse [<options>] [<arg>...]\n"
 "\n"
-"初次使用時執行「git rev-parse --parseopt -h」來取得更多資訊。"
+"如需第一種用法的詳細說明，請執行「git rev-parse --parseopt -h」。"
 
 #: builtin/rev-parse.c:761
 msgid "--resolve-git-dir requires an argument"
@@ -17895,7 +17895,7 @@ msgstr "使用 NUL 字元終止輸入和輸出檔案"
 
 #: builtin/sparse-checkout.c:1143
 msgid "when used with --rules-file interpret patterns as cone mode patterns"
-msgstr "與 --rules-file 搭配使用時，將 patterns （模式） 解釋為 cone 模式的 patterns"
+msgstr "搭配 --rules-file 時，依 cone 模式解析規則檔"
 
 #: builtin/sparse-checkout.c:1145
 msgid "use patterns in <file> instead of the current ones."
@@ -22326,7 +22326,9 @@ msgstr "如果使用 %2$s 編碼，禁止在「%1$s」中使用 BOM"
 msgid ""
 "The file '%s' contains a byte order mark (BOM). Please use UTF-%.*s as "
 "working-tree-encoding."
-msgstr "檔案「%s」包含位元組順序標記（BOM）。請使用 UTF-%.*s 作為工作區編碼。"
+msgstr ""
+"檔案「%s」包含位元組順序標記（BOM）。請將 working-tree-encoding 設定為 UTF-"
+"%.*s。"
 
 #: convert.c:303
 #, c-format
@@ -22339,8 +22341,8 @@ msgid ""
 "The file '%s' is missing a byte order mark (BOM). Please use UTF-%sBE or UTF-"
 "%sLE (depending on the byte order) as working-tree-encoding."
 msgstr ""
-"檔案「%s」缺少一個位元組順序標記（BOM）。請使用 UTF-%sBE or UTF-%sLE（取決於"
-"字節序）作為工作區編碼。"
+"檔案「%s」缺少位元組順序標記（BOM）。請依位元組順序，將 working-tree-"
+"encoding 設定為 UTF-%sBE 或 UTF-%sLE。"
 
 #: convert.c:423 convert.c:494
 #, c-format
@@ -23037,7 +23039,7 @@ msgstr "忽略列尾的空白字元變更"
 
 #: diff.c:6178
 msgid "ignore carrier-return at the end of line"
-msgstr "忽略列尾的Enter符（CR）"
+msgstr "忽略列尾的歸位字元（CR）"
 
 #: diff.c:6181
 msgid "ignore changes whose lines are all blank"
@@ -25577,8 +25579,8 @@ msgid ""
 "path '%s' is in the index, but not at stage %d\n"
 "hint: Did you mean ':%d:%s'?"
 msgstr ""
-"「%s」路徑在索引，但不在 %d 暫存區\n"
-"提示：你在說「:%d:%s」嗎？"
+"路徑「%s」在索引中，但索引階段 %d 沒有這個路徑\n"
+"提示：您是指「:%d:%s」嗎？"
 
 #: object-name.c:1684
 #, c-format
@@ -25586,8 +25588,8 @@ msgid ""
 "path '%s' is in the index, but not '%s'\n"
 "hint: Did you mean ':%d:%s' aka ':%d:./%s'?"
 msgstr ""
-"「%s」路徑在索引，但不是「%s」\n"
-"提示：你在說「:%d:%s」，即「:%d:%s」嗎？"
+"路徑「%s」在索引中，但索引中沒有「%s」\n"
+"提示：您是指「:%d:%s」，也就是「:%d:./%s」嗎？"
 
 #: object-name.c:1692
 #, c-format
@@ -26555,7 +26557,7 @@ msgstr "路徑規格「%s」位於符號連結中"
 #: pathspec.c:707
 #, c-format
 msgid "line is badly quoted: %s"
-msgstr "某列不應該被括號括住：%s"
+msgstr "這一列的引號格式有誤：%s"
 
 #: pkt-line.c:97
 msgid "unable to write flush packet"
@@ -26887,7 +26889,7 @@ msgstr "無法解析「%s」的日誌"
 #: reachable.c:150
 #, c-format
 msgid "invalid extra cruft tip: '%s'"
-msgstr "額外指定要保留的廢棄物件 ID 無效：「%s」"
+msgstr "掛鉤指定要額外保留的末端物件 ID 無效：「%s」"
 
 #: reachable.c:179
 msgid "unable to enumerate additional recent objects"
@@ -27001,7 +27003,7 @@ msgstr "合併檔案「%s」有多個暫存條目"
 #: read-cache.c:1926
 #, c-format
 msgid "unordered stage entries for '%s'"
-msgstr "「%s」的未排序暫存條目"
+msgstr "「%s」的索引項目未依階段排序"
 
 #: read-cache.c:2185
 #, c-format
@@ -27079,7 +27081,7 @@ msgstr "無法修復「%s」的權限位"
 #: read-cache.c:3520
 #, c-format
 msgid "%s: cannot drop to stage #0"
-msgstr "%s：無法落到暫存區 #0"
+msgstr "%s：無法改為索引階段 #0"
 
 #: read-cache.c:4053
 #, c-format
@@ -30772,7 +30774,7 @@ msgstr "每個執行緒的請求數"
 
 #: t/helper/test-simple-ipc.c:611
 msgid "ballast character"
-msgstr "穩定字元"
+msgstr "填充字元"
 
 #: t/helper/test-simple-ipc.c:612
 msgid "token"
@@ -30829,7 +30831,7 @@ msgstr "鍵「%2$s」的未知取值「%1$s」"
 #: trailer.c:766
 #, c-format
 msgid "empty trailer token in trailer '%.*s'"
-msgstr "簽名「%.*s」的鍵為空"
+msgstr "結尾資訊「%.*s」的鍵為空"
 
 #: trailer.c:796 trailer.c:1306
 msgid "empty --trailer argument"
@@ -32592,13 +32594,13 @@ msgid ""
 "    run 'git config --global sendemail.confirm auto'.\n"
 "\n"
 msgstr ""
-"    以上的 CC 清單已經用修補檔提交說明中發現的位址進行展開。\n"
-"    預設 send-email 會給出提示。這個行為由\n"
-"    sendemail.confirm 組態項目控制。\n"
+"    上方的副本清單已加入修補檔提交說明中的其他位址。\n"
+"    遇到這種情況時，send-email 預設會在寄出前要求確認。\n"
+"    此行為由 sendemail.confirm 組態項目控制。\n"
 "\n"
-"    更多資訊，請執行「git send-email --help」。\n"
-"    要保持目前行為，但不顯示此訊息，請執行「git config --global\n"
-"    sendemail.confirm auto」。\n"
+"    如需詳細資訊，請執行「git send-email --help」。\n"
+"    若想維持目前行為，並且不再看到這則訊息，請執行：\n"
+"    git config --global sendemail.confirm auto\n"
 "\n"
 
 #. TRANSLATORS: Make sure to include [y] [n] [e] [q] [a] in your

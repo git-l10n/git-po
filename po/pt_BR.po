@@ -1,8 +1,8 @@
 # Brazilian Portuguese translations for Git.
 # Traduções para português do Brasil do pacote Git.
-# Copyright (C) 2026 Daniel Pereira <danielmaraboo@gmail.com>
+# Copyright (C) 2026 Daniel Pereira <daniel.pereira@linux.dev>
 # This file is distributed under the same license as the Git package.
-# Daniel Pereira <danielmaraboo@gmail.com>, 2026.
+# Daniel Pereira <daniel.pereira@linux.dev>, 2026.
 #
 # Glossário / Glossary of Git terms used in this translation.
 #
@@ -75,7 +75,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: Git Mailing List <git@vger.kernel.org>\n"
 "POT-Creation-Date: 2026-12-16 21:15-0300\n"
 "PO-Revision-Date: 2026-12-16 21:17-0300\n"
-"Last-Translator: Daniel Pereira <danielmaraboo@gmail.com>\n"
+"Last-Translator: Daniel Pereira <daniel.pereira@linux.dev>\n"
 "Language-Team: Brazilian Portuguese\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"

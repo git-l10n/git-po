@@ -21,7 +21,6 @@
 el.po	-filter
 is.po	-filter
 it.po	-filter
-ko.po	-filter
 pl.po	-filter
 pt_PT.po	-filter
 
@@ -31,5 +30,6 @@ pt_PT.po	-filter
 # the .po file is not updated from the POT via make po-update.
 ca.po	filter=gettext-no-line-number
 id.po	filter=gettext-no-line-number
+ko.po	filter=gettext-no-line-number
 zh_CN.po	filter=gettext-no-line-number
 zh_TW.po	filter=gettext-no-line-number
